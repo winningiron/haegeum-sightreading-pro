@@ -28,36 +28,22 @@
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>5</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
       </note>
       <note>
-        <grace slash="yes" />
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <type>eighth</type>
-        <notations>
-          <slur type="start" placement="above" number="2" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>5</octave>
         </pitch>
         <duration>12</duration>
         <type>quarter</type>
-        <notations>
-          <slur type="stop" placement="above" number="2" />
-        </notations>
       </note>
       <note>
         <pitch>
-          <step>A</step>
+          <step>B</step>
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
@@ -72,66 +58,7 @@
 
       <note>
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>9</duration>
-        <type>eighth</type>
-        <dot />
-        <beam number="1">begin</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>16th</type>
-        <beam number="1">continue</beam>
-        <beam number="2">backward hook</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>12</duration>
-        <type>quarter</type>
-        <notations>
-          <slur type="start" placement="above" number="1" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
           <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <notations>
-          <slur type="stop" placement="above" number="1" />
-        </notations>
-      </note>
-
-    </measure>
-    <measure number="3">
-
-
-
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>18</duration>
@@ -139,162 +66,18 @@
         <dot />
       </note>
       <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
-      </note>
-      <note>
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
-        <beam number="1">end</beam>
-      </note>
-
-    </measure>
-    <measure number="4">
-
-
-
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <notations>
-          <articulations>
-            <staccato />
-          </articulations>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
         <beam number="1">begin</beam>
-        <notations>
-          <slur type="start" placement="above" number="1" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <tie type="start" />
-        <type>eighth</type>
-        <beam number="1">end</beam>
-        <notations>
-          <tied type="start" />
-          <slur type="stop" placement="above" number="1" />
-        </notations>
-      </note>
-
-    </measure>
-    <measure number="5">
-
-
-
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>12</duration>
-        <tie type="stop" />
-        <type>quarter</type>
-        <notations>
-          <tied type="stop" />
-          <technical><down-bow /></technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <accidental>flat</accidental>
-      </note>
-      <note>
-        <grace slash="yes" />
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <type>eighth</type>
-        <notations>
-          <slur type="start" placement="above" number="2" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>18</duration>
-        <type>quarter</type>
-        <dot />
-        <notations>
-          <slur type="stop" placement="above" number="2" />
-        </notations>
-      </note>
-
-    </measure>
-    <measure number="6">
-
-
-
+      <notations><slur type="start" placement="below" number="1" /></notations></note>
       <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
-      <notations><slur type="start" placement="above" number="1" /></notations></note>
-      <note>
-        <pitch>
-          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
@@ -311,62 +94,24 @@
         <duration>6</duration>
         <type>eighth</type>
         <beam number="1">end</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>9</duration>
-        <type>eighth</type>
-        <dot />
-        <beam number="1">begin</beam>
         <notations>
-          <slur type="stop" placement="above" number="1" />
-          <articulations>
-            <staccato />
-          </articulations>
+          <slur type="stop" placement="below" number="1" />
         </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>16th</type>
-        <beam number="1">continue</beam>
-        <beam number="2">backward hook</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
       </note>
 
     </measure>
-    <measure number="7">
-      <print new-system="yes" />
+    <measure number="3">
+
 
 
       <note>
         <pitch>
-          <step>G</step>
+          <step>E</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>18</duration>
+        <duration>12</duration>
         <type>quarter</type>
-        <dot />
-      </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
       </note>
       <note>
         <pitch>
@@ -375,43 +120,65 @@
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
-        <beam number="1">begin</beam>
-        <notations>
-          <slur type="start" placement="above" number="1" />
-        </notations>
       </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <tie type="start" />
-        <type>eighth</type>
-        <beam number="1">end</beam>
-        <notations>
-          <tied type="start" />
-          <slur type="stop" placement="above" number="1" />
-        </notations>
-      </note>
-
-    </measure>
-    <measure number="8">
-
-
-
       <note>
         <pitch>
           <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>18</duration>
-        <tie type="stop" />
         <type>quarter</type>
         <dot />
+      </note>
+
+    </measure>
+    <measure number="4">
+
+
+
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+      </note>
+
+    </measure>
+    <measure number="5">
+
+
+
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <type>quarter</type>
         <notations>
-          <tied type="stop" />
+          <technical><down-bow /></technical>
         </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
       </note>
       <note>
         <pitch>
@@ -421,8 +188,129 @@
         <duration>12</duration>
         <type>quarter</type>
         <notations>
-          <slur type="start" placement="above" number="1" />
+          <slur type="start" placement="below" number="1" />
         </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <notations>
+          <slur type="stop" placement="below" number="1" />
+        </notations>
+      </note>
+
+    </measure>
+    <measure number="6">
+
+
+
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <type>quarter</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <notations>
+          <slur type="start" placement="below" number="1" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+        <notations>
+          <slur type="stop" placement="below" number="1" />
+        </notations>
+      </note>
+
+    </measure>
+    <measure number="7">
+      <print new-system="yes" />
+
+
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">begin</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">end</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+      </note>
+
+    </measure>
+    <measure number="8">
+
+
+
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">begin</beam>
+      <notations><slur type="start" placement="above" number="1" /></notations></note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">continue</beam>
+        <notations>
+          </notations>
       </note>
       <note>
         <pitch>
@@ -430,12 +318,21 @@
           <octave>5</octave>
         </pitch>
         <duration>6</duration>
-        <tie type="start" />
         <type>eighth</type>
+        <beam number="1">end</beam>
         <notations>
-          <tied type="start" />
           <slur type="stop" placement="above" number="1" />
         </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
       </note>
 
     </measure>
@@ -449,87 +346,15 @@
           <octave>5</octave>
         </pitch>
         <duration>18</duration>
-        <tie type="stop" />
         <type>quarter</type>
         <dot />
         <notations>
-          <tied type="stop" />
           <technical><down-bow /></technical>
         </notations>
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
-      <notations><slur type="start" placement="above" number="1" /></notations></note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">continue</beam>
-        <notations>
-          </notations>
-      </note>
-      <note>
-        <pitch>
           <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
-        <notations>
-          <slur type="stop" placement="above" number="1" />
-        </notations>
-      </note>
-
-    </measure>
-    <measure number="10">
-
-
-
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>9</duration>
-        <type>eighth</type>
-        <dot />
-        <beam number="1">begin</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>16th</type>
-        <beam number="1">continue</beam>
-        <beam number="2">backward hook</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
           <octave>5</octave>
         </pitch>
         <duration>12</duration>
@@ -537,7 +362,8 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>E</step>
+          <alter>-1</alter>
           <octave>5</octave>
         </pitch>
         <duration>6</duration>
@@ -545,7 +371,7 @@
       </note>
 
     </measure>
-    <measure number="11">
+    <measure number="10">
 
 
 
@@ -564,21 +390,47 @@
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
-        <notations>
-          <articulations>
-            <staccato />
-          </articulations>
-        </notations>
-      </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
       </note>
       <note>
         <pitch>
-          <step>B</step>
-          <alter>-1</alter>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <type>quarter</type>
+        <notations>
+          <slur type="start" placement="above" number="1" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <notations>
+          <slur type="stop" placement="above" number="1" />
+        </notations>
+      </note>
+
+    </measure>
+    <measure number="11">
+
+
+
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
@@ -587,8 +439,18 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
@@ -602,55 +464,39 @@
 
       <note>
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>9</duration>
-        <type>eighth</type>
-        <dot />
-        <beam number="1">begin</beam>
-      <notations><slur type="start" placement="above" number="1" /></notations></note>
-      <note>
-        <pitch>
           <step>F</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
-        <duration>3</duration>
-        <type>16th</type>
-        <beam number="1">continue</beam>
-        <beam number="2">backward hook</beam>
-        <notations>
-          </notations>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
       </note>
       <note>
         <pitch>
           <step>C</step>
-          <octave>5</octave>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">begin</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
         <beam number="1">end</beam>
-        <notations>
-          <slur type="stop" placement="above" number="1" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
       </note>
 
     </measure>
@@ -660,45 +506,39 @@
 
       <note>
         <pitch>
-          <step>E</step>
+          <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>18</duration>
         <type>quarter</type>
+        <dot />
         <notations>
           <technical><down-bow /></technical>
         </notations>
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
         <type>quarter</type>
         <notations>
-          <slur type="start" placement="above" number="1" />
+          <slur type="start" placement="below" number="1" />
         </notations>
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>E</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
         <notations>
-          <slur type="stop" placement="above" number="1" />
+          <slur type="stop" placement="below" number="1" />
         </notations>
       </note>
 
@@ -709,20 +549,21 @@
 
       <note>
         <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
+        <beam number="1">begin</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
@@ -731,30 +572,16 @@
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
-        <beam number="1">begin</beam>
-      <notations><slur type="start" placement="above" number="1" /></notations></note>
+        <beam number="1">end</beam>
+      </note>
       <note>
         <pitch>
           <step>F</step>
           <octave>4</octave>
         </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">continue</beam>
-        <notations>
-          </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
-        <notations>
-          <slur type="stop" placement="above" number="1" />
-        </notations>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
       </note>
 
     </measure>
@@ -764,38 +591,14 @@
 
       <note>
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>12</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
+          <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
         <beam number="1">begin</beam>
-        <notations>
-          <slur type="start" placement="above" number="1" />
-        </notations>
-      </note>
+      <notations><slur type="start" placement="below" number="1" /></notations></note>
       <note>
         <pitch>
           <step>G</step>
@@ -803,9 +606,30 @@
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" placement="above" number="1" />
+          </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+        <notations>
+          <slur type="stop" placement="below" number="1" />
         </notations>
       </note>
 
@@ -825,42 +649,26 @@
       </note>
       <note>
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <grace slash="yes" />
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <type>eighth</type>
-        <notations>
-          <slur type="start" placement="above" number="2" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <type>quarter</type>
-        <notations>
-          <slur type="stop" placement="above" number="2" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
           <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
+        <notations>
+          <slur type="start" placement="below" number="1" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+        <notations>
+          <slur type="stop" placement="below" number="1" />
+        </notations>
       </note>
 
     </measure>
@@ -870,11 +678,12 @@
 
       <note>
         <pitch>
-          <step>D</step>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>18</duration>
         <type>quarter</type>
+        <dot />
         <notations>
           <technical><down-bow /></technical>
         </notations>
@@ -882,44 +691,25 @@
       <note>
         <pitch>
           <step>G</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
+        <duration>12</duration>
+        <type>quarter</type>
         <notations>
-          <slur type="start" placement="above" number="1" />
+          <slur type="start" placement="below" number="1" />
         </notations>
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">continue</beam>
-        <notations>
-          <slur type="stop" placement="above" number="1" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
+          <step>E</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
-        <accidental>natural</accidental>
-        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" placement="below" number="1" />
+        </notations>
       </note>
 
     </measure>
@@ -929,35 +719,40 @@
 
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
+          <step>G</step>
+          <octave>4</octave>
         </pitch>
         <duration>12</duration>
         <type>quarter</type>
       </note>
       <note>
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <type>quarter</type>
         <notations>
           <slur type="start" placement="above" number="1" />
-          <articulations>
-            <staccato />
-          </articulations>
         </notations>
       </note>
       <note>
         <pitch>
-          <step>F</step>
-          <octave>5</octave>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
         </pitch>
-        <duration>18</duration>
-        <type>quarter</type>
-        <dot />
+        <duration>6</duration>
+        <type>eighth</type>
         <notations>
           <slur type="stop" placement="above" number="1" />
         </notations>
@@ -970,29 +765,7 @@
 
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>12</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>6</duration>
@@ -1001,13 +774,30 @@
       </note>
       <note>
         <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
         <beam number="1">end</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
       </note>
 
     </measure>
@@ -1021,44 +811,19 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>18</duration>
         <type>quarter</type>
+        <dot />
       </note>
       <note>
         <pitch>
           <step>F</step>
           <octave>4</octave>
         </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
+        <duration>18</duration>
         <tie type="start" />
-        <type>eighth</type>
-        <beam number="1">end</beam>
+        <type>quarter</type>
+        <dot />
         <notations>
           <tied type="start" />
         </notations>
@@ -1071,59 +836,52 @@
 
       <note>
         <pitch>
-          <step>G</step>
+          <step>F</step>
           <octave>4</octave>
         </pitch>
-        <duration>12</duration>
+        <duration>6</duration>
         <tie type="stop" />
-        <type>quarter</type>
+        <tie type="start" /><type>eighth</type>
+        <beam number="1">begin</beam>
         <notations>
-          <tied type="stop" />
+          <tied type="start" /><tied type="stop" />
           <technical><down-bow /></technical>
-        </notations>
+        <slur type="start" placement="below" number="1" /></notations>
       </note>
       <note>
         <pitch>
           <step>F</step>
-          <octave>5</octave>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <tie type="stop" /><type>eighth</type>
+        <beam number="1">continue</beam>
+      <notations><tied type="stop" /></notations></note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
-      </note>
-      <note>
-        <grace slash="yes" />
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <type>eighth</type>
+        <beam number="1">end</beam>
         <notations>
-          <slur type="start" placement="above" number="2" />
-        </notations>
+          </notations>
       </note>
       <note>
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
-        <duration>12</duration>
-        <type>quarter</type>
-        <notations>
-          <slur type="stop" placement="above" number="2" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
+        <duration>18</duration>
         <tie type="start" />
-        <type>eighth</type>
+        <type>quarter</type>
+        <dot />
         <notations>
           <tied type="start" />
+          <slur type="stop" placement="below" number="1" />
         </notations>
       </note>
 
@@ -1134,9 +892,9 @@
 
       <note>
         <pitch>
-          <step>B</step>
+          <step>E</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>12</duration>
         <tie type="stop" />
@@ -1149,40 +907,27 @@
         <pitch>
           <step>A</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
+        <notations>
+          <slur type="start" placement="below" number="1" />
+        </notations>
       </note>
       <note>
         <pitch>
           <step>G</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
-        <duration>9</duration>
-        <type>eighth</type>
+        <duration>18</duration>
+        <tie type="start" />
+        <type>quarter</type>
         <dot />
-        <beam number="1">begin</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>16th</type>
-        <beam number="1">continue</beam>
-        <beam number="2">backward hook</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
+        <notations>
+          <tied type="start" />
+          <slur type="stop" placement="below" number="1" />
+        </notations>
       </note>
 
     </measure>
@@ -1192,43 +937,45 @@
 
       <note>
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <tie type="stop" />
+        <type>quarter</type>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
         </pitch>
         <duration>12</duration>
         <type>quarter</type>
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
+          <step>A</step>
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start" />
         <type>eighth</type>
-        <beam number="1">begin</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
+        <notations>
+          <tied type="start" />
+        </notations>
       </note>
 
     </measure>
@@ -1238,37 +985,40 @@
 
       <note>
         <pitch>
-          <step>E</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
-        <duration>18</duration>
+        <duration>12</duration>
+        <tie type="stop" />
         <type>quarter</type>
-        <dot />
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
       <note>
-        <grace slash="yes" />
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
+          <step>G</step>
+          <octave>4</octave>
         </pitch>
+        <duration>6</duration>
         <type>eighth</type>
-        <notations>
-          <slur type="start" placement="above" number="2" />
-        </notations>
       </note>
       <note>
         <pitch>
           <step>D</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
-        <duration>18</duration>
+        <duration>12</duration>
         <type>quarter</type>
-        <dot />
-        <notations>
-          <slur type="stop" placement="above" number="2" />
-        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
       </note>
 
     </measure>
@@ -1278,30 +1028,38 @@
 
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
+          <step>F</step>
+          <octave>4</octave>
         </pitch>
-        <duration>18</duration>
+        <duration>12</duration>
         <type>quarter</type>
-        <dot />
         <notations>
           <technical><down-bow /></technical>
         </notations>
       </note>
       <note>
         <pitch>
-          <step>F</step>
-          <octave>5</octave>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
         </pitch>
         <duration>12</duration>
         <type>quarter</type>
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>A</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
@@ -1317,63 +1075,10 @@
           <step>D</step>
           <octave>5</octave>
         </pitch>
-        <duration>9</duration>
-        <type>eighth</type>
+        <duration>18</duration>
+        <type>quarter</type>
         <dot />
-        <beam number="1">begin</beam>
       </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>16th</type>
-        <beam number="1">continue</beam>
-        <beam number="2">backward hook</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <accidental>flat</accidental>
-        <beam number="1">end</beam>
-      </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
-      </note>
-
-    </measure>
-    <measure number="27">
-
-
-
       <note>
         <pitch>
           <step>E</step>
@@ -1385,44 +1090,52 @@
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
       </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
-        <notations>
-          <slur type="start" placement="above" number="1" />
-        </notations>
-      </note>
+
+    </measure>
+    <measure number="27">
+
+
+
       <note>
         <pitch>
           <step>A</step>
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
+        <duration>12</duration>
+        <type>quarter</type>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
         <duration>6</duration>
         <type>eighth</type>
-        <beam number="1">end</beam>
-        <notations>
-          <slur type="stop" placement="above" number="1" />
-          <articulations>
-            <staccato />
-          </articulations>
-        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <type>quarter</type>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
       </note>
 
     </measure>
@@ -1446,93 +1159,14 @@
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>18</duration>
-        <type>quarter</type>
-        <dot />
-      </note>
-
-    </measure>
-    <measure number="29">
-
-
-
-      <note>
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>18</duration>
-        <type>quarter</type>
-        <dot />
-        <notations>
-          <technical><down-bow /></technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>18</duration>
-        <type>quarter</type>
-        <dot />
-      </note>
-
-    </measure>
-    <measure number="30">
-
-
-
-      <note>
-        <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
         <notations>
           <slur type="start" placement="above" number="1" />
         </notations>
       </note>
       <note>
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>18</duration>
-        <type>quarter</type>
-        <dot />
-        <notations>
-          <slur type="stop" placement="above" number="1" />
-        </notations>
-      </note>
-
-    </measure>
-    <measure number="31">
-      <print new-system="yes" />
-
-
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>5</octave>
         </pitch>
         <duration>12</duration>
         <type>quarter</type>
@@ -1546,16 +1180,116 @@
         <duration>6</duration>
         <type>eighth</type>
         <notations>
-          <articulations>
-            <staccato />
-          </articulations>
+          <slur type="stop" placement="above" number="1" />
+        </notations>
+      </note>
+
+    </measure>
+    <measure number="29">
+
+
+
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+        <notations>
+          <technical><down-bow /></technical>
         </notations>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
         <duration>6</duration>
         <type>eighth</type>
+        <beam number="1">begin</beam>
+      <notations><slur type="start" placement="below" number="1" /></notations></note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">continue</beam>
+        <notations>
+          </notations>
       </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" placement="below" number="1" />
+        </notations>
+      </note>
+
+    </measure>
+    <measure number="30">
+
+
+
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">begin</beam>
+      <notations><slur type="start" placement="below" number="1" /></notations></note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">continue</beam>
+        <notations>
+          </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" placement="below" number="1" />
+        </notations>
+      </note>
+
+    </measure>
+    <measure number="31">
+      <print new-system="yes" />
+
+
       <note>
         <pitch>
           <step>A</step>
@@ -1573,7 +1307,26 @@
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
         <beam number="1">end</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
       </note>
 
     </measure>
@@ -1586,40 +1339,20 @@
           <step>D</step>
           <octave>5</octave>
         </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
         <duration>12</duration>
         <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
         <notations>
           <slur type="start" placement="above" number="1" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">continue</beam>
-        <notations>
-          <slur type="stop" placement="above" number="1" />
         </notations>
       </note>
       <note>
@@ -1630,7 +1363,9 @@
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
-        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" placement="above" number="1" />
+        </notations>
       </note>
 
     </measure>
@@ -1640,8 +1375,7 @@
 
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>18</duration>
@@ -1652,26 +1386,25 @@
         </notations>
       </note>
       <note>
-        <grace slash="yes" />
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <type>eighth</type>
-        <notations>
-          <slur type="start" placement="above" number="2" />
-        </notations>
-      </note>
-      <note>
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
-        <duration>18</duration>
+        <duration>12</duration>
         <type>quarter</type>
-        <dot />
         <notations>
-          <slur type="stop" placement="above" number="2" />
+          <slur type="start" placement="above" number="1" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <notations>
+          <slur type="stop" placement="above" number="1" />
         </notations>
       </note>
 
@@ -1686,39 +1419,9 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>9</duration>
-        <type>eighth</type>
-        <dot />
-        <beam number="1">begin</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>16th</type>
-        <beam number="1">continue</beam>
-        <beam number="2">backward hook</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>12</duration>
+        <duration>18</duration>
         <type>quarter</type>
+        <dot />
       </note>
       <note>
         <pitch>
@@ -1726,8 +1429,9 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
       </note>
 
     </measure>
@@ -1737,33 +1441,24 @@
 
       <note>
         <pitch>
-          <step>F</step>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>12</duration>
         <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" placement="below" number="1" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -1774,9 +1469,9 @@
         <duration>6</duration>
         <tie type="start" />
         <type>eighth</type>
-        <beam number="1">end</beam>
         <notations>
           <tied type="start" />
+          <slur type="stop" placement="below" number="1" />
         </notations>
       </note>
 
@@ -1791,39 +1486,22 @@
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>9</duration>
+        <duration>18</duration>
         <tie type="stop" />
-        <type>eighth</type>
+        <type>quarter</type>
         <dot />
-        <beam number="1">begin</beam>
         <notations>
           <tied type="stop" />
         </notations>
       </note>
       <note>
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>16th</type>
-        <beam number="1">continue</beam>
-        <beam number="2">backward hook</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
-        <beam number="1">end</beam>
-      </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
+        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -1832,11 +1510,11 @@
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
-        <beam number="1">begin</beam>
+        <beam number="1">continue</beam>
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>G</step>
           <octave>4</octave>
         </pitch>
         <duration>6</duration>
@@ -1853,48 +1531,31 @@
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">begin</beam>
+        <duration>18</duration>
+        <type>quarter</type>
+        <dot />
         <notations>
           <technical><down-bow /></technical>
-        <slur type="start" placement="above" number="1" /></notations>
+        </notations>
       </note>
       <note>
         <pitch>
-          <step>F</step>
-          <octave>5</octave>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
         </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">continue</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
-        <notations>
-          </notations>
+        <duration>12</duration>
+        <type>quarter</type>
       </note>
       <note>
         <pitch>
           <step>D</step>
           <octave>5</octave>
         </pitch>
-        <duration>18</duration>
-        <tie type="start" />
-        <type>quarter</type>
-        <dot />
-        <notations>
-          <tied type="start" />
-          <slur type="stop" placement="above" number="1" />
-        </notations>
+        <duration>6</duration>
+        <type>eighth</type>
       </note>
 
     </measure>
@@ -1904,46 +1565,6 @@
 
       <note>
         <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>9</duration>
-        <tie type="stop" />
-        <type>eighth</type>
-        <dot />
-        <beam number="1">begin</beam>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>16th</type>
-        <beam number="1">continue</beam>
-        <beam number="2">backward hook</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
-      </note>
-      <note>
-        <rest />
-        <duration>6</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
@@ -1953,13 +1574,35 @@
       </note>
       <note>
         <pitch>
-          <step>B</step>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>eighth</type>
+        <beam number="1">continue</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>5</octave>
         </pitch>
         <duration>6</duration>
         <type>eighth</type>
         <beam number="1">end</beam>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>18</duration>
+        <tie type="start" />
+        <type>quarter</type>
+        <dot />
+        <notations>
+          <tied type="start" />
+        </notations>
       </note>
 
     </measure>
@@ -1969,37 +1612,44 @@
 
       <note>
         <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>5</octave>
         </pitch>
-        <duration>18</duration>
+        <duration>12</duration>
+        <tie type="stop" />
         <type>quarter</type>
-        <dot />
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
         <duration>6</duration>
         <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <type>quarter</type>
       </note>
       <note>
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>5</octave>
         </pitch>
         <duration>6</duration>
+        <tie type="start" />
         <type>eighth</type>
-        <beam number="1">begin</beam>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>eighth</type>
-        <beam number="1">end</beam>
+        <notations>
+          <tied type="start" />
+        </notations>
       </note>
 
     </measure>
@@ -2009,22 +1659,16 @@
       <direction placement="below"><direction-type><dynamics><p /></dynamics></direction-type></direction>
       <note>
         <pitch>
-          <step>C</step>
+          <step>E</step>
+          <alter>-1</alter>
           <octave>5</octave>
         </pitch>
         <duration>18</duration>
+        <tie type="stop" />
         <type>quarter</type>
         <dot />
-      </note>
-      <note>
-        <grace slash="yes" />
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <type>eighth</type>
         <notations>
-          <slur type="start" placement="above" number="2" />
+          <tied type="stop" />
         </notations>
       </note>
       <note>
@@ -2037,7 +1681,6 @@
         <type>quarter</type>
         <dot />
         <notations>
-          <slur type="stop" placement="above" number="2" />
           <fermata />
         </notations>
       </note>
