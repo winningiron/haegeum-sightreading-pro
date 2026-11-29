@@ -197,7 +197,7 @@ body.live footer,body.live .collapse-btn,body.live .mock-summary{display:none}
    상단은 한 줄(모바일 두 줄) 컴팩트 헤더, 악보가 바로 아래 전면,
    재생·속도·메트로놈·마디·단 이동은 하단 고정 독, 나머지 설정은 접이식.
    ======================================================================== */
-.viewer{display:flex;flex-direction:column;gap:8px;padding:10px 12px 0;margin-top:8px;
+.viewer{display:flex;flex-direction:column;gap:8px;padding:10px 12px 0;margin-top:8px;background:var(--bg);
   scroll-margin-top:calc(var(--topbar-h,80px) + 8px)}
 .viewer-bar{position:sticky;top:var(--topbar-h,80px);z-index:18;display:flex;align-items:center;gap:10px;
   flex-wrap:nowrap;margin:-10px -12px 0;padding:8px 12px;background:var(--surface);

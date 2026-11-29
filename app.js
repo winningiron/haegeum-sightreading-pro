@@ -790,7 +790,7 @@ function alignViewerToTop(){
   const tb = document.querySelector(".topbar");
   const h = tb ? tb.getBoundingClientRect().height : 80;
   document.documentElement.style.setProperty("--topbar-h", Math.round(h) + "px");
-  $("viewer").style.scrollMarginTop = (h ? Math.round(h) + 12 : 0) + "px";
+  $("viewer").style.scrollMarginTop = (h ? Math.round(h) : 0) + "px";
   $("viewer").scrollIntoView({block:"start"});
 }
 window.addEventListener("resize", ()=>{
