@@ -5,20 +5,25 @@
    - 200곡 격상: pieces.json version 5 → hspro-v6
    - 4단계(슬러 재조판·피아노 샘플·헤어핀·혼합 묶음): version 6 → hspro-v7
    - 2026-11-29 결함 수정(타이·장식음 타임라인, 마디 박스 x0, 실전 테스트):
-     version 7 → hspro-v8. 마디 박스·피아노 샘플도 캐시 대상에 넣었다. */
-const CACHE_NAME = "hspro-v8";
+     version 7 → hspro-v8. 마디 박스·피아노 샘플도 캐시 대상에 넣었다.
+   - 같은 날 재배포: 캐시를 미리 채울 때(CORE addAll) 브라우저 HTTP 캐시의
+     옛 index.html/app.js를 집어 오는 일이 있어, 선캐시 URL에 ?v=9를 붙여
+     네트워크에서 새 파일을 받게 했다(캐시 조회는 ignoreSearch라서 요청 URL의
+     ?v= 와 상관없이 매칭된다). 캐시 이름도 hspro-v9으로 올렸다. */
+const CACHE_NAME = "hspro-v9";
 const PIANO = [
   "A3", "C4", "Ds4", "Fs4", "A4", "C5", "Ds5", "Fs5", "A5", "C6"
 ].map(function (n) { return "./assets/piano/" + n + ".mp3"; });
+const V = "?v=9";   // 선캐시용 캐시 버스터 (HTTP 캐시의 옛 껍데기를 피한다)
 const CORE = [
-  "./",
-  "./index.html",
-  "./app.js",
-  "./styles.css",
-  "./manifest.json",
-  "./favicon.ico",
-  "./scores/pieces.json"
-].concat(PIANO);
+  "./" + V,
+  "./index.html" + V,
+  "./app.js" + V,
+  "./styles.css" + V,
+  "./manifest.json" + V,
+  "./favicon.ico" + V,
+  "./scores/pieces.json" + V
+].concat(PIANO.map(function (p) { return p + V; }));
 
 self.addEventListener("install", function (event) {
   event.waitUntil(
