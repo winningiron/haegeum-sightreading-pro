@@ -722,6 +722,19 @@ function renderList(){
       s.textContent = t;
       tags.appendChild(s);
     });
+    // 마디별 혼합 묶음(7/8=2+3+2 등)을 카드에서 바로 보이게 한다
+    const gbm = p.grouping_by_measure || {};
+    const gset = [];
+    Object.keys(gbm).forEach(function(k){
+      const s = gbm[k].join("+");
+      if(gset.indexOf(s) < 0) gset.push(s);
+    });
+    if(gset.length){
+      const s = document.createElement("span");
+      s.className = "tag group-tag";
+      s.textContent = "묶음 " + gset.slice(0,3).join(" · ");
+      tags.appendChild(s);
+    }
     if(pr.done){
       const s = document.createElement("span");
       s.className = "tag done-tag";
@@ -2113,6 +2126,7 @@ function afterPiecesLoaded(){
             tempo: x.tempo ?? (x.tempos ? (x.tempos["1"] ?? x.tempos[1]) : undefined) ?? fb.tempo ?? 80,
             tonic: x.tonic||t[0], tonicLabel: x.tonicLabel||t[1],
             grouping: x.grouping||fb.grouping||{},
+            grouping_by_measure: x.grouping_by_measure||fb.grouping_by_measure||{},
             tags: x.tags||fb.tags||[]
           };
         });

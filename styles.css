@@ -269,3 +269,4 @@ body.focus.show-audio .audio-panel{display:flex;max-height:40vh}
   .dock-play{padding:8px 12px}
   .sys-nav{padding:6px 8px}
 }
+.tag.group-tag{background:var(--teal-dim);border-color:var(--teal);color:#eafff8}
