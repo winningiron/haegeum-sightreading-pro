@@ -237,7 +237,7 @@ const tuneName = () => "A4=" + a4 + "Hz";
 /* ---- 3단계: 캐시 버스팅 — pieces.json의 version을 자산 URL에 붙인다 ----
    pieces.json을 읽기 전에는 기본값 3을 쓰고, 읽은 뒤에는 그 version을 쓴다.
    PNG/PDF/timeline/measure-boxes/썸네일 URL이 모두 assetUrl()을 경유한다. */
-const ASSET_VERSION_DEFAULT = "7";
+const ASSET_VERSION_DEFAULT = "11";
 let assetVersion = ASSET_VERSION_DEFAULT;
 function assetUrl(path){ return path + "?v=" + encodeURIComponent(assetVersion); }
 
@@ -356,9 +356,15 @@ function renderGrouping(tl){
   if(!el) return;
   const g = (tl && tl.groupings) || (current && current.grouping) || {};
   const txt = groupingText(g);
+  const gbm = (current && current.grouping_by_measure) || {};
+  const nMixed = Object.keys(gbm).length;
   if(txt){
     el.textContent = "강세 그룹핑: " + txt +
-      " · 메트로놈 강(마디 첫 박·1568Hz) · 중강(그룹 첫 박·1245Hz) · 약박(1046Hz)";
+      (nMixed ? " · 마디별 혼합 묶음 " + nMixed + "곳" : "") +
+      " · 메트로놈 강 1568Hz · 중강 1245Hz";
+  }else if(nMixed){
+    el.textContent = "강세 그룹핑: 마디별 혼합 묶음 " + nMixed +
+      "곳 · 메트로놈 강 1568Hz · 중강 1245Hz";
   }else{
     el.textContent = "강세: 마디 첫 박 1568Hz(강) · 나머지 1046Hz(약)";
   }
@@ -756,8 +762,10 @@ function openSong(no, fromMock){
   }).catch(()=>{ $("countInLabel").textContent = "예비박: 타임라인 준비 중"; });
   loadMeasureBoxes(p.no);
   $("viewer").hidden = false;
+  document.body.classList.add("viewing");
   $("mockSummary").hidden = true;
-  $("viewerTitle").textContent = p.no+"번 · "+p.title+" — "+p.level+" · "+p.keyLabel+" · "+p.meters+" · "+p.measures+"마디 · ♩="+p.tempo;
+  $("viewerTitle").textContent = p.no+"번 · "+p.title;
+  $("viewerMeta").textContent = p.level+" · "+p.keyLabel+" · "+p.meters+" · "+p.measures+"마디 · ♩="+p.tempo;
   $("scoreImg").src = assetUrl("scores/"+pad(p.no)+".png");
   $("scoreImg").alt = p.no+"번 "+p.title+" 악보";
   $("pdfLink").href = assetUrl("scores/"+pad(p.no)+".pdf");
@@ -781,7 +789,8 @@ function openSong(no, fromMock){
 function alignViewerToTop(){
   const tb = document.querySelector(".topbar");
   const h = tb ? tb.getBoundingClientRect().height : 80;
-  $("viewer").style.scrollMarginTop = Math.round(h + 14) + "px";
+  document.documentElement.style.setProperty("--topbar-h", Math.round(h) + "px");
+  $("viewer").style.scrollMarginTop = (h ? Math.round(h) + 12 : 0) + "px";
   $("viewer").scrollIntoView({block:"start"});
 }
 window.addEventListener("resize", ()=>{
@@ -1133,8 +1142,9 @@ function updateMetroLabel(){
   for(const m of metro.tl.measure_starts){
     if(m.start <= pos + 0.001 && m.m <= metro.toM) cur = m;
   }
-  $("metroBtn").textContent =
-    "메트로놈 ON · " + cur.beats + "/" + cur.beat_type + " · " +
+  // 하단 독이 좁으므로 버튼에는 상태만, 자세한 값은 지금 재생 중 표시에 남긴다.
+  $("metroBtn").textContent = "메트로놈 ON";
+  $("metroBtn").title = cur.beats + "/" + cur.beat_type + " · " +
     metroTempoLabel(cur) + " · " + cur.m + "마디";
 }
 function metroTick(){
@@ -1223,7 +1233,7 @@ function stopPlayer(){
   player.playing = false;
   player.curM = 0;
   $("nowPlaying").textContent = "재생 중이 아닙니다.";
-  $("playBtn").textContent = "▶ 재생 (예비박부터)";
+  $("playBtn").textContent = "▶ 재생";
   clearMeasureHighlight();
   maybeReleaseWakeLock();
 }
@@ -1384,8 +1394,10 @@ function scrollToSystem(si){
   if(document.body.classList.contains("focus")){
     wrap.scrollTo({top: Math.max(0, y - 10), behavior: "smooth"});
   }else{
-    stage.scrollIntoView({block: "start"});
-    window.scrollBy({top: y - 80, behavior: "smooth"});
+    // 악보 카드의 화면상 위치 + 단 위치로 스크롤한다(고정 독에 마지막 단이 가리지 않게 -70)
+    const wr = wrap.getBoundingClientRect();
+    const top = window.scrollY + wr.top + y - 70;
+    window.scrollTo({top: Math.max(0, top), behavior: "smooth"});
   }
 }
 /* 클릭 지점 → 마디 번호. 슬러·헤어핀이 이웃 마디까지 뻗어 잉크 박스가 겹치므로
@@ -1603,8 +1615,8 @@ function mockFinish(){
 function setFocus(on){
   document.body.classList.toggle("focus", on);
   if(!on) document.body.classList.remove("show-audio");
-  $("focusBtn").textContent = on ? "집중 뷰 나가기" : "집중 연습 뷰";
-  $("audioToggle").textContent = document.body.classList.contains("show-audio") ? "오디오 설정 닫기" : "오디오 설정";
+  $("focusBtn").textContent = on ? "집중 뷰 나가기" : "집중 연습";
+  $("audioToggle").textContent = document.body.classList.contains("show-audio") ? "⋯ 설정 닫기" : "⋯ 설정";
   if(on) requestWakeLock(); else maybeReleaseWakeLock();
 }
 /* ---- 진도 되돌리기 / 초기화 ---- */
@@ -1838,7 +1850,7 @@ $("mockSummaryClose").onclick = ()=>{
   try{ history.replaceState(null, "", location.pathname + location.search); }catch(e){}
 };
 $("mockSummaryRetry").onclick = ()=>{ $("mockSummary").hidden = true; startMock(); };
-$("closeViewer").onclick = ()=>{ endLiveTest(true); $("liveResult").hidden = true; stopMetro(); stopDrone(); stopStrings(); stopPlayer(); stopMic(); hideReadTimer(); setFocus(false); $("viewer").hidden = true; try{ history.replaceState(null, "", location.pathname + location.search); }catch(e){} };
+$("closeViewer").onclick = ()=>{ endLiveTest(true); $("liveResult").hidden = true; stopMetro(); stopDrone(); stopStrings(); stopPlayer(); stopMic(); hideReadTimer(); setFocus(false); document.body.classList.remove("viewing", "show-audio"); $("viewer").hidden = true; try{ history.replaceState(null, "", location.pathname + location.search); }catch(e){} };
 $("playBtn").onclick = async ()=>{
   if(player.playing){ stopPlayer(); return; }
   const a = parseInt($("loopA").value)||1, b = parseInt($("loopB").value)||0;
@@ -1923,8 +1935,10 @@ $("focusBtn").onclick = ()=>{
 $("audioToggle").onclick = ()=>{
   const b = document.body;
   b.classList.toggle("show-audio");
-  $("audioToggle").textContent = b.classList.contains("show-audio") ? "오디오 설정 닫기" : "오디오 설정";
+  $("audioToggle").textContent = b.classList.contains("show-audio") ? "⋯ 설정 닫기" : "⋯ 설정";
 };
+$("songPrevBtn").onclick = ()=>stepSong(-1);
+$("songNextBtn").onclick = ()=>stepSong(1);
 $("doneCheck").onchange = e=>{ if(!current) return; pushUndo(current.no); progress[current.no] = Object.assign({}, progress[current.no], {done:e.target.checked}); saveProgress(); };
 $("countBtn").onclick = ()=>{
   if(!current) return;
