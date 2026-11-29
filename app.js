@@ -823,7 +823,7 @@ function fmtClock(sec){
 function liveLockControls(lock){
   ["playBtn", "metroBtn", "readBtn", "liveTestInSong", "droneBtn", "tonicBtn",
    "midiStringBtn", "highStringBtn", "tuneSeqBtn", "tuneBothBtn", "micBtn",
-   "firstNoteBtn"].forEach(function(id){
+   "firstNoteBtn", "liveTestBtn", "mockBtn"].forEach(function(id){
     const el = $(id); if(el) el.disabled = !!lock;
   });
 }
@@ -1856,7 +1856,14 @@ $("firstNoteBtn").onclick = async ()=>{
   if(n){ const ctx = ensureAudio(); try{ await loadPianoSamples(); }catch(e){} pianoNoteAt(n.freq*tuneRatio(), ctx.currentTime+0.05, 1.2, n.midi); $("nowPlaying").textContent = "첫 음: "+n.m+"마디 (MIDI "+n.midi+") 미리 듣는 중 · "+tuneName(); }
 };
 $("readBtn").onclick = ()=>startReadTimer(30);
-$("readSkip").onclick = hideReadTimer;
+$("readSkip").onclick = ()=>{
+  // 실전 테스트 읽기 단계에서 ✕를 누르면 바로 시작한다(멈춘 화면이 남지 않게)
+  if(liveTest.on && liveTest.phase === "read"){
+    stopReadTimer(); hideReadTimer(); chime(); liveStartClock();
+    return;
+  }
+  hideReadTimer();
+};
 /* 실전 테스트 */
 $("liveTestBtn").onclick = ()=>startLiveTest();
 $("liveTestInSong").onclick = ()=>{ if(current) startLiveTest(current.no); };

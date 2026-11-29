@@ -9,12 +9,12 @@
    - 같은 날 재배포: 캐시를 미리 채울 때(CORE addAll) 브라우저 HTTP 캐시의
      옛 index.html/app.js를 집어 오는 일이 있어, 선캐시 URL에 ?v=9를 붙여
      네트워크에서 새 파일을 받게 했다(캐시 조회는 ignoreSearch라서 요청 URL의
-     ?v= 와 상관없이 매칭된다). 캐시 이름도 hspro-v9으로 올렸다. */
-const CACHE_NAME = "hspro-v9";
+     ?v= 와 상관없이 매칭된다). 캐시 이름도 hspro-v10으로 올렸다. */
+const CACHE_NAME = "hspro-v10";
 const PIANO = [
   "A3", "C4", "Ds4", "Fs4", "A4", "C5", "Ds5", "Fs5", "A5", "C6"
 ].map(function (n) { return "./assets/piano/" + n + ".mp3"; });
-const V = "?v=9";   // 선캐시용 캐시 버스터 (HTTP 캐시의 옛 껍데기를 피한다)
+const V = "?v=10";   // 선캐시용 캐시 버스터 (HTTP 캐시의 옛 껍데기를 피한다)
 const CORE = [
   "./" + V,
   "./index.html" + V,
