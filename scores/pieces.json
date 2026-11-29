@@ -1,11 +1,14 @@
 {
- "version": 3,
+ "version": 7,
  "pieces": [
   {
    "no": 1,
    "title": "첫 호흡, 긴 음",
    "level": "기초",
    "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
    "key_changes": {},
    "meters": [
     "4/4"
@@ -45,6 +48,7 @@
    ],
    "subito": [],
    "grouping": {},
+   "grouping_by_measure": {},
    "files": {
     "png": "001.png",
     "pdf": "001.pdf",
@@ -56,6 +60,9 @@
    "title": "세 박자의 걸음",
    "level": "기초",
    "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
    "key_changes": {},
    "meters": [
     "3/4"
@@ -95,6 +102,7 @@
    ],
    "subito": [],
    "grouping": {},
+   "grouping_by_measure": {},
    "files": {
     "png": "002.png",
     "pdf": "002.pdf",
@@ -106,6 +114,9 @@
    "title": "흔들리는 여섯 박",
    "level": "기초",
    "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
    "key_changes": {},
    "meters": [
     "6/8"
@@ -145,6 +156,7 @@
    ],
    "subito": [],
    "grouping": {},
+   "grouping_by_measure": {},
    "files": {
     "png": "003.png",
     "pdf": "003.pdf",
@@ -156,6 +168,9 @@
    "title": "두 박에서 네 박으로",
    "level": "기초",
    "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
    "key_changes": {},
    "meters": [
     "2/4",
@@ -203,6 +218,7 @@
    ],
    "subito": [],
    "grouping": {},
+   "grouping_by_measure": {},
    "files": {
     "png": "004.png",
     "pdf": "004.pdf",
@@ -211,9 +227,2812 @@
   },
   {
    "no": 5,
+   "title": "점음표의 첫걸음",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 72
+   },
+   "tags": [
+    "4/4",
+    "E♭",
+    "점음표"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 413,
+   "sections": [
+    [
+     42,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "005.png",
+    "pdf": "005.pdf",
+    "musicxml": "005.musicxml"
+   }
+  },
+  {
+   "no": 6,
+   "title": "가벼운 여덟음표",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76
+   },
+   "tags": [
+    "3/4",
+    "A♭",
+    "장식음"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 414,
+   "sections": [
+    [
+     42,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "006.png",
+    "pdf": "006.pdf",
+    "musicxml": "006.musicxml"
+   }
+  },
+  {
+   "no": 7,
+   "title": "쉼표와 함께 걷기",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8"
+   ],
+   "bars": 40,
+   "tempos": {
+    "1": 69
+   },
+   "tags": [
+    "6/8",
+    "E♭"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "seed": 415,
+   "sections": [
+    [
+     40,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "007.png",
+    "pdf": "007.pdf",
+    "musicxml": "007.musicxml"
+   }
+  },
+  {
+   "no": 8,
+   "title": "열여섯음표의 파도",
+   "level": "기초",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80
+   },
+   "tags": [
+    "4/4",
+    "B♭",
+    "16분음표"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 416,
+   "sections": [
+    [
+     42,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "008.png",
+    "pdf": "008.pdf",
+    "musicxml": "008.musicxml"
+   }
+  },
+  {
+   "no": 9,
+   "title": "다섯 박자의 모험",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "19": 92
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 417,
+   "sections": [
+    [
+     18,
+     "5/8"
+    ],
+    [
+     24,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "009.png",
+    "pdf": "009.pdf",
+    "musicxml": "009.musicxml"
+   }
+  },
+  {
+   "no": 10,
+   "title": "두 세계를 잇다",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "19": 69
+   },
+   "tags": [
+    "4/4",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 418,
+   "sections": [
+    [
+     18,
+     "4/4"
+    ],
+    [
+     24,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "010.png",
+    "pdf": "010.pdf",
+    "musicxml": "010.musicxml"
+   }
+  },
+  {
+   "no": 11,
+   "title": "새벽 바람의 노래",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 72
+   },
+   "tags": [
+    "4/4",
+    "E♭"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 501,
+   "sections": [
+    [
+     42,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "011.png",
+    "pdf": "011.pdf",
+    "musicxml": "011.musicxml"
+   }
+  },
+  {
+   "no": 12,
+   "title": "작은 별의 걸음",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76
+   },
+   "tags": [
+    "3/4",
+    "A♭"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 502,
+   "sections": [
+    [
+     42,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "012.png",
+    "pdf": "012.pdf",
+    "musicxml": "012.musicxml"
+   }
+  },
+  {
+   "no": 13,
+   "title": "강가의 오후",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 72,
+    "19": 69
+   },
+   "tags": [
+    "4/4",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 503,
+   "sections": [
+    [
+     18,
+     "4/4"
+    ],
+    [
+     24,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "013.png",
+    "pdf": "013.pdf",
+    "musicxml": "013.musicxml"
+   }
+  },
+  {
+   "no": 14,
+   "title": "햇살의 오후",
+   "level": "기초",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80
+   },
+   "tags": [
+    "4/4",
+    "B♭",
+    "점음표"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 504,
+   "sections": [
+    [
+     42,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "014.png",
+    "pdf": "014.pdf",
+    "musicxml": "014.musicxml"
+   }
+  },
+  {
+   "no": 15,
+   "title": "꽃잎이 지는 길",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "22": 84
+   },
+   "tags": [
+    "3/4",
+    "4/4",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 505,
+   "sections": [
+    [
+     21,
+     "3/4"
+    ],
+    [
+     21,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "015.png",
+    "pdf": "015.pdf",
+    "musicxml": "015.musicxml"
+   }
+  },
+  {
+   "no": 16,
+   "title": "시냇물의 노래",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8"
+   ],
+   "bars": 40,
+   "tempos": {
+    "1": 69
+   },
+   "tags": [
+    "6/8",
+    "A♭"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "seed": 506,
+   "sections": [
+    [
+     40,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "016.png",
+    "pdf": "016.pdf",
+    "musicxml": "016.musicxml"
+   }
+  },
+  {
+   "no": 17,
+   "title": "두 박자의 춤",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "2/4",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 72,
+    "19": 80
+   },
+   "tags": [
+    "2/4",
+    "4/4",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 507,
+   "sections": [
+    [
+     18,
+     "2/4"
+    ],
+    [
+     24,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "017.png",
+    "pdf": "017.pdf",
+    "musicxml": "017.musicxml"
+   }
+  },
+  {
+   "no": 18,
+   "title": "달빛 아래서",
+   "level": "기초",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76
+   },
+   "tags": [
+    "3/4",
+    "D♭",
+    "장식음"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 508,
+   "sections": [
+    [
+     42,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "018.png",
+    "pdf": "018.pdf",
+    "musicxml": "018.musicxml"
+   }
+  },
+  {
+   "no": 19,
+   "title": "저녁 노을의 노래",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "22": 88
+   },
+   "tags": [
+    "4/4",
+    "3/4",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 509,
+   "sections": [
+    [
+     21,
+     "4/4"
+    ],
+    [
+     21,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "019.png",
+    "pdf": "019.pdf",
+    "musicxml": "019.musicxml"
+   }
+  },
+  {
+   "no": 20,
+   "title": "바람 따라 걷는 길",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 69,
+    "19": 80
+   },
+   "tags": [
+    "6/8",
+    "4/4",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 510,
+   "sections": [
+    [
+     18,
+     "6/8"
+    ],
+    [
+     24,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "020.png",
+    "pdf": "020.pdf",
+    "musicxml": "020.musicxml"
+   }
+  },
+  {
+   "no": 21,
+   "title": "구름 위의 산책",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 69,
+    "19": 76
+   },
+   "tags": [
+    "6/8",
+    "9/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 511,
+   "sections": [
+    [
+     18,
+     "6/8"
+    ],
+    [
+     24,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "021.png",
+    "pdf": "021.pdf",
+    "musicxml": "021.musicxml"
+   }
+  },
+  {
+   "no": 22,
+   "title": "숲속의 아침",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8"
+   ],
+   "bars": 40,
+   "tempos": {
+    "1": 69
+   },
+   "tags": [
+    "6/8",
+    "A♭"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "seed": 512,
+   "sections": [
+    [
+     40,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "022.png",
+    "pdf": "022.pdf",
+    "musicxml": "022.musicxml"
+   }
+  },
+  {
+   "no": 23,
+   "title": "다섯 박자의 노래",
+   "level": "기초",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "19": 92
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "B♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 513,
+   "sections": [
+    [
+     18,
+     "5/8"
+    ],
+    [
+     24,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "023.png",
+    "pdf": "023.pdf",
+    "musicxml": "023.musicxml"
+   }
+  },
+  {
+   "no": 24,
+   "title": "물결 따라",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "22": 69
+   },
+   "tags": [
+    "4/4",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 514,
+   "sections": [
+    [
+     21,
+     "4/4"
+    ],
+    [
+     21,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "024.png",
+    "pdf": "024.pdf",
+    "musicxml": "024.musicxml"
+   }
+  },
+  {
+   "no": 25,
+   "title": "열두 박자의 강",
+   "level": "기초",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {},
+   "meters": [
+    "12/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63
+   },
+   "tags": [
+    "12/8",
+    "D♭"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 515,
+   "sections": [
+    [
+     35,
+     "12/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "025.png",
+    "pdf": "025.pdf",
+    "musicxml": "025.musicxml"
+   }
+  },
+  {
+   "no": 26,
+   "title": "아홉 박자의 춤",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "9/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "19": 88
+   },
+   "tags": [
+    "9/8",
+    "4/4",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 516,
+   "sections": [
+    [
+     18,
+     "9/8"
+    ],
+    [
+     24,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "026.png",
+    "pdf": "026.pdf",
+    "musicxml": "026.musicxml"
+   }
+  },
+  {
+   "no": 27,
+   "title": "별이 뜨는 밤",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "22": 84
+   },
+   "tags": [
+    "3/4",
+    "5/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 517,
+   "sections": [
+    [
+     21,
+     "3/4"
+    ],
+    [
+     21,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "027.png",
+    "pdf": "027.pdf",
+    "musicxml": "027.musicxml"
+   }
+  },
+  {
+   "no": 28,
+   "title": "빗방울의 춤",
+   "level": "기초",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84
+   },
+   "tags": [
+    "4/4",
+    "B♭",
+    "16분음표"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 518,
+   "sections": [
+    [
+     42,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "028.png",
+    "pdf": "028.pdf",
+    "musicxml": "028.musicxml"
+   }
+  },
+  {
+   "no": 29,
+   "title": "산골짜기의 노래",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 69,
+    "19": 76
+   },
+   "tags": [
+    "6/8",
+    "9/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 519,
+   "sections": [
+    [
+     18,
+     "6/8"
+    ],
+    [
+     24,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "029.png",
+    "pdf": "029.pdf",
+    "musicxml": "029.musicxml"
+   }
+  },
+  {
+   "no": 30,
+   "title": "고요한 호수",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76
+   },
+   "tags": [
+    "3/4",
+    "E♭",
+    "장식음"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 520,
+   "sections": [
+    [
+     42,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "030.png",
+    "pdf": "030.pdf",
+    "musicxml": "030.musicxml"
+   }
+  },
+  {
+   "no": 31,
+   "title": "일곱 박자의 산책",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "19": 69
+   },
+   "tags": [
+    "7/8",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 521,
+   "sections": [
+    [
+     18,
+     "7/8"
+    ],
+    [
+     24,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "031.png",
+    "pdf": "031.pdf",
+    "musicxml": "031.musicxml"
+   }
+  },
+  {
+   "no": 32,
+   "title": "들판의 바람",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "22": 84
+   },
+   "tags": [
+    "4/4",
+    "5/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 522,
+   "sections": [
+    [
+     21,
+     "4/4"
+    ],
+    [
+     21,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "032.png",
+    "pdf": "032.pdf",
+    "musicxml": "032.musicxml"
+   }
+  },
+  {
+   "no": 33,
+   "title": "새들의 합창",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84
+   },
+   "tags": [
+    "4/4",
+    "E♭",
+    "16분음표"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 523,
+   "sections": [
+    [
+     42,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "033.png",
+    "pdf": "033.pdf",
+    "musicxml": "033.musicxml"
+   }
+  },
+  {
+   "no": 34,
+   "title": "강물이 흐르는 곳",
+   "level": "기초",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "12/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 69,
+    "16": 63
+   },
+   "tags": [
+    "6/8",
+    "12/8",
+    "B♭",
+    "변박"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 524,
+   "sections": [
+    [
+     15,
+     "6/8"
+    ],
+    [
+     20,
+     "12/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "034.png",
+    "pdf": "034.pdf",
+    "musicxml": "034.musicxml"
+   }
+  },
+  {
+   "no": 35,
+   "title": "높은 산의 노래",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "9/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "22": 69
+   },
+   "tags": [
+    "9/8",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 525,
+   "sections": [
+    [
+     21,
+     "9/8"
+    ],
+    [
+     21,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "035.png",
+    "pdf": "035.pdf",
+    "musicxml": "035.musicxml"
+   }
+  },
+  {
+   "no": 36,
+   "title": "두 개의 리듬",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "19": 88
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 526,
+   "sections": [
+    [
+     18,
+     "5/8"
+    ],
+    [
+     24,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "036.png",
+    "pdf": "036.pdf",
+    "musicxml": "036.musicxml"
+   }
+  },
+  {
+   "no": 37,
+   "title": "안개의 아침",
+   "level": "기초",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8"
+   ],
+   "bars": 40,
+   "tempos": {
+    "1": 69
+   },
+   "tags": [
+    "6/8",
+    "D♭",
+    "장식음"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "seed": 527,
+   "sections": [
+    [
+     40,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "037.png",
+    "pdf": "037.pdf",
+    "musicxml": "037.musicxml"
+   }
+  },
+  {
+   "no": 38,
+   "title": "꽃이 피는 계절",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "19": 76
+   },
+   "tags": [
+    "3/4",
+    "9/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 528,
+   "sections": [
+    [
+     18,
+     "3/4"
+    ],
+    [
+     24,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "038.png",
+    "pdf": "038.pdf",
+    "musicxml": "038.musicxml"
+   }
+  },
+  {
+   "no": 39,
+   "title": "바람의 일곱 박자",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "22": 88
+   },
+   "tags": [
+    "4/4",
+    "7/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 529,
+   "sections": [
+    [
+     21,
+     "4/4"
+    ],
+    [
+     21,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "039.png",
+    "pdf": "039.pdf",
+    "musicxml": "039.musicxml"
+   }
+  },
+  {
+   "no": 40,
+   "title": "기초의 문턱",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84
+   },
+   "tags": [
+    "4/4",
+    "E♭",
+    "16분음표"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 530,
+   "sections": [
+    [
+     42,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "040.png",
+    "pdf": "040.pdf",
+    "musicxml": "040.musicxml"
+   }
+  },
+  {
+   "no": 41,
+   "title": "중급으로 가는 길",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "19": 69
+   },
+   "tags": [
+    "4/4",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 531,
+   "sections": [
+    [
+     18,
+     "4/4"
+    ],
+    [
+     24,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "041.png",
+    "pdf": "041.pdf",
+    "musicxml": "041.musicxml"
+   }
+  },
+  {
+   "no": 42,
+   "title": "새로운 박자의 문",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "22": 84
+   },
+   "tags": [
+    "3/4",
+    "5/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 532,
+   "sections": [
+    [
+     21,
+     "3/4"
+    ],
+    [
+     21,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "042.png",
+    "pdf": "042.pdf",
+    "musicxml": "042.musicxml"
+   }
+  },
+  {
+   "no": 43,
+   "title": "조바꿈의 첫걸음",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "19": "Ab"
+   },
+   "meters": [
+    "6/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 69,
+    "19": 80
+   },
+   "tags": [
+    "6/8",
+    "4/4",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 533,
+   "sections": [
+    [
+     18,
+     "6/8"
+    ],
+    [
+     24,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "043.png",
+    "pdf": "043.pdf",
+    "musicxml": "043.musicxml"
+   }
+  },
+  {
+   "no": 44,
+   "title": "가을 들판",
+   "level": "기초",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76
+   },
+   "tags": [
+    "3/4",
+    "B♭",
+    "장식음"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 534,
+   "sections": [
+    [
+     42,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "044.png",
+    "pdf": "044.pdf",
+    "musicxml": "044.musicxml"
+   }
+  },
+  {
+   "no": 45,
+   "title": "일곱 박자와 아홉 박자",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "19": 76
+   },
+   "tags": [
+    "7/8",
+    "9/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 535,
+   "sections": [
+    [
+     18,
+     "7/8"
+    ],
+    [
+     24,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "045.png",
+    "pdf": "045.pdf",
+    "musicxml": "045.musicxml"
+   }
+  },
+  {
+   "no": 46,
+   "title": "비대칭의 놀이",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "22": 88
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 536,
+   "sections": [
+    [
+     21,
+     "5/8"
+    ],
+    [
+     21,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "046.png",
+    "pdf": "046.pdf",
+    "musicxml": "046.musicxml"
+   }
+  },
+  {
+   "no": 47,
+   "title": "아홉 박자의 여행",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "19": "Bb"
+   },
+   "meters": [
+    "9/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "19": 69
+   },
+   "tags": [
+    "9/8",
+    "6/8",
+    "E♭",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 537,
+   "sections": [
+    [
+     18,
+     "9/8"
+    ],
+    [
+     24,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "047.png",
+    "pdf": "047.pdf",
+    "musicxml": "047.musicxml"
+   }
+  },
+  {
+   "no": 48,
+   "title": "열두 박자의 아침",
+   "level": "기초",
+   "key": "F",
+   "keyLabel": "F",
+   "tonic": 349.23,
+   "tonicLabel": "F4",
+   "key_changes": {},
+   "meters": [
+    "12/8",
+    "6/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63,
+    "16": 69
+   },
+   "tags": [
+    "12/8",
+    "6/8",
+    "F",
+    "변박"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 538,
+   "sections": [
+    [
+     15,
+     "12/8"
+    ],
+    [
+     20,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "048.png",
+    "pdf": "048.pdf",
+    "musicxml": "048.musicxml"
+   }
+  },
+  {
+   "no": 49,
+   "title": "겨울의 노래",
+   "level": "기초",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84
+   },
+   "tags": [
+    "4/4",
+    "A♭",
+    "16분음표"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 539,
+   "sections": [
+    [
+     42,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "049.png",
+    "pdf": "049.pdf",
+    "musicxml": "049.musicxml"
+   }
+  },
+  {
+   "no": 50,
+   "title": "기초의 마지막 장",
+   "level": "기초",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "19": "Ab"
+   },
+   "meters": [
+    "4/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "19": 84
+   },
+   "tags": [
+    "4/4",
+    "5/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 540,
+   "sections": [
+    [
+     18,
+     "4/4"
+    ],
+    [
+     24,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "050.png",
+    "pdf": "050.pdf",
+    "musicxml": "050.musicxml"
+   }
+  },
+  {
+   "no": 51,
    "title": "다섯 박의 파도",
    "level": "중급",
    "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
    "key_changes": {
     "22": "Ab"
    },
@@ -273,17 +3092,21 @@
      2
     ]
    },
+   "grouping_by_measure": {},
    "files": {
-    "png": "005.png",
-    "pdf": "005.pdf",
-    "musicxml": "005.musicxml"
+    "png": "051.png",
+    "pdf": "051.pdf",
+    "musicxml": "051.musicxml"
    }
   },
   {
-   "no": 6,
+   "no": 52,
    "title": "일곱 박의 미로",
    "level": "중급",
    "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
    "key_changes": {},
    "meters": [
     "7/8",
@@ -340,17 +3163,21 @@
      2
     ]
    },
+   "grouping_by_measure": {},
    "files": {
-    "png": "006.png",
-    "pdf": "006.pdf",
-    "musicxml": "006.musicxml"
+    "png": "052.png",
+    "pdf": "052.pdf",
+    "musicxml": "052.musicxml"
    }
   },
   {
-   "no": 7,
+   "no": 53,
    "title": "아홉 박의 질주",
    "level": "중급",
    "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
    "key_changes": {
     "25": "Ab"
    },
@@ -405,17 +3232,21 @@
     40
    ],
    "grouping": {},
+   "grouping_by_measure": {},
    "files": {
-    "png": "007.png",
-    "pdf": "007.pdf",
-    "musicxml": "007.musicxml"
+    "png": "053.png",
+    "pdf": "053.pdf",
+    "musicxml": "053.musicxml"
    }
   },
   {
-   "no": 8,
+   "no": 54,
    "title": "열두 박의 물결",
    "level": "중급",
    "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
    "key_changes": {
     "21": "Eb"
    },
@@ -462,17 +3293,8267 @@
     30
    ],
    "grouping": {},
+   "grouping_by_measure": {},
    "files": {
-    "png": "008.png",
-    "pdf": "008.pdf",
-    "musicxml": "008.musicxml"
+    "png": "054.png",
+    "pdf": "054.pdf",
+    "musicxml": "054.musicxml"
    }
   },
   {
-   "no": 9,
+   "no": 55,
+   "title": "여섯 박에서 네 박으로",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "19": "Ab"
+   },
+   "meters": [
+    "6/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 72,
+    "19": 88
+   },
+   "tags": [
+    "6/8",
+    "4/4",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 419,
+   "sections": [
+    [
+     18,
+     "6/8"
+    ],
+    [
+     24,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "055.png",
+    "pdf": "055.pdf",
+    "musicxml": "055.musicxml"
+   }
+  },
+  {
+   "no": 56,
+   "title": "다섯 박의 춤",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "19": 92
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 420,
+   "sections": [
+    [
+     18,
+     "5/8"
+    ],
+    [
+     24,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "056.png",
+    "pdf": "056.pdf",
+    "musicxml": "056.musicxml"
+   }
+  },
+  {
+   "no": 57,
+   "title": "아홉 박의 비행",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "25": "Ab"
+   },
+   "meters": [
+    "9/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "25": 88
+   },
+   "tags": [
+    "9/8",
+    "4/4",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 421,
+   "sections": [
+    [
+     24,
+     "9/8"
+    ],
+    [
+     18,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "057.png",
+    "pdf": "057.pdf",
+    "musicxml": "057.musicxml"
+   }
+  },
+  {
+   "no": 58,
+   "title": "열두 박의 심연",
+   "level": "중급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "21": "Eb"
+   },
+   "meters": [
+    "12/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63
+   },
+   "tags": [
+    "12/8",
+    "B♭",
+    "E♭",
+    "조바꿈"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 422,
+   "sections": [
+    [
+     35,
+     "12/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "058.png",
+    "pdf": "058.pdf",
+    "musicxml": "058.musicxml"
+   }
+  },
+  {
+   "no": 59,
+   "title": "일곱 박의 문턱",
+   "level": "중급",
+   "key": "F",
+   "keyLabel": "F",
+   "tonic": 349.23,
+   "tonicLabel": "F4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "19": 69
+   },
+   "tags": [
+    "7/8",
+    "6/8",
+    "F",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 423,
+   "sections": [
+    [
+     18,
+     "7/8"
+    ],
+    [
+     24,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "059.png",
+    "pdf": "059.pdf",
+    "musicxml": "059.musicxml"
+   }
+  },
+  {
+   "no": 60,
+   "title": "조바꿈의 다리",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "25": "Db"
+   },
+   "meters": [
+    "4/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "25": 84
+   },
+   "tags": [
+    "4/4",
+    "5/8",
+    "A♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 424,
+   "sections": [
+    [
+     24,
+     "4/4"
+    ],
+    [
+     18,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "060.png",
+    "pdf": "060.pdf",
+    "musicxml": "060.musicxml"
+   }
+  },
+  {
+   "no": 61,
+   "title": "새벽의 다섯 박자",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "22": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "22": 92
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 541,
+   "sections": [
+    [
+     21,
+     "5/8"
+    ],
+    [
+     21,
+     "3/4"
+    ]
+   ],
+   "subito": [
+    15,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "061.png",
+    "pdf": "061.pdf",
+    "musicxml": "061.musicxml"
+   }
+  },
+  {
+   "no": 62,
+   "title": "안개 낀 일곱 박자",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "22": 69
+   },
+   "tags": [
+    "7/8",
+    "6/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 542,
+   "sections": [
+    [
+     21,
+     "7/8"
+    ],
+    [
+     21,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "062.png",
+    "pdf": "062.pdf",
+    "musicxml": "062.musicxml"
+   }
+  },
+  {
+   "no": 63,
+   "title": "높은 하늘의 아홉 박자",
+   "level": "중급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "25": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "25": 88
+   },
+   "tags": [
+    "9/8",
+    "4/4",
+    "B♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 543,
+   "sections": [
+    [
+     24,
+     "9/8"
+    ],
+    [
+     18,
+     "4/4"
+    ]
+   ],
+   "subito": [
+    18,
+    38
+   ],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "063.png",
+    "pdf": "063.pdf",
+    "musicxml": "063.musicxml"
+   }
+  },
+  {
+   "no": 64,
+   "title": "열두 박자의 흐름",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "21": "Ab"
+   },
+   "meters": [
+    "12/8",
+    "6/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63,
+    "21": 69
+   },
+   "tags": [
+    "12/8",
+    "6/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 544,
+   "sections": [
+    [
+     20,
+     "12/8"
+    ],
+    [
+     15,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    16,
+    30
+   ],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "064.png",
+    "pdf": "064.pdf",
+    "musicxml": "064.musicxml"
+   }
+  },
+  {
+   "no": 65,
+   "title": "여섯 박자의 춤",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "19": "Ab"
+   },
+   "meters": [
+    "6/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 72,
+    "19": 88
+   },
+   "tags": [
+    "6/8",
+    "4/4",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 545,
+   "sections": [
+    [
+     18,
+     "6/8"
+    ],
+    [
+     24,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "065.png",
+    "pdf": "065.pdf",
+    "musicxml": "065.musicxml"
+   }
+  },
+  {
+   "no": 66,
+   "title": "다섯과 일곱의 춤",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "7/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 84,
+    "25": 88
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 546,
+   "sections": [
+    [
+     24,
+     "5/8"
+    ],
+    [
+     24,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    16,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "066.png",
+    "pdf": "066.pdf",
+    "musicxml": "066.musicxml"
+   }
+  },
+  {
+   "no": 67,
+   "title": "네 박자에서 다섯 박자로",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "25": "Db"
+   },
+   "meters": [
+    "4/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "25": 84
+   },
+   "tags": [
+    "4/4",
+    "5/8",
+    "E♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 547,
+   "sections": [
+    [
+     24,
+     "4/4"
+    ],
+    [
+     18,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "067.png",
+    "pdf": "067.pdf",
+    "musicxml": "067.musicxml"
+   }
+  },
+  {
+   "no": 68,
+   "title": "일곱 박자의 오후",
+   "level": "중급",
+   "key": "F",
+   "keyLabel": "F",
+   "tonic": 349.23,
+   "tonicLabel": "F4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "19": 69
+   },
+   "tags": [
+    "7/8",
+    "6/8",
+    "F",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 548,
+   "sections": [
+    [
+     18,
+     "7/8"
+    ],
+    [
+     24,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "068.png",
+    "pdf": "068.pdf",
+    "musicxml": "068.musicxml"
+   }
+  },
+  {
+   "no": 69,
+   "title": "아홉 박자의 오후",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "25": "Db"
+   },
+   "meters": [
+    "9/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "25": 88
+   },
+   "tags": [
+    "9/8",
+    "4/4",
+    "A♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 549,
+   "sections": [
+    [
+     24,
+     "9/8"
+    ],
+    [
+     18,
+     "4/4"
+    ]
+   ],
+   "subito": [
+    18,
+    36
+   ],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "069.png",
+    "pdf": "069.pdf",
+    "musicxml": "069.musicxml"
+   }
+  },
+  {
+   "no": 70,
+   "title": "저녁의 여섯 박자",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "3/4"
+   ],
+   "bars": 40,
+   "tempos": {
+    "1": 72,
+    "21": 92
+   },
+   "tags": [
+    "6/8",
+    "3/4",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "seed": 550,
+   "sections": [
+    [
+     20,
+     "6/8"
+    ],
+    [
+     20,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "070.png",
+    "pdf": "070.pdf",
+    "musicxml": "070.musicxml"
+   }
+  },
+  {
+   "no": 71,
+   "title": "다섯 박자의 아침",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "22": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "22": 92
+   },
+   "tags": [
+    "5/8",
+    "4/4",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 551,
+   "sections": [
+    [
+     21,
+     "5/8"
+    ],
+    [
+     21,
+     "4/4"
+    ]
+   ],
+   "subito": [
+    15,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "071.png",
+    "pdf": "071.pdf",
+    "musicxml": "071.musicxml"
+   }
+  },
+  {
+   "no": 72,
+   "title": "일곱 박자의 아침",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "22": 92
+   },
+   "tags": [
+    "7/8",
+    "3/4",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 552,
+   "sections": [
+    [
+     21,
+     "7/8"
+    ],
+    [
+     21,
+     "3/4"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "072.png",
+    "pdf": "072.pdf",
+    "musicxml": "072.musicxml"
+   }
+  },
+  {
+   "no": 73,
+   "title": "열두 박자의 새벽길",
+   "level": "중급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "21": "Eb"
+   },
+   "meters": [
+    "12/8",
+    "6/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63,
+    "21": 69
+   },
+   "tags": [
+    "12/8",
+    "6/8",
+    "B♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 553,
+   "sections": [
+    [
+     20,
+     "12/8"
+    ],
+    [
+     15,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    16,
+    30
+   ],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "073.png",
+    "pdf": "073.pdf",
+    "musicxml": "073.musicxml"
+   }
+  },
+  {
+   "no": 74,
+   "title": "세 가지 박자의 정원",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "4/4",
+    "6/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "15": 69,
+    "29": 92
+   },
+   "tags": [
+    "4/4",
+    "6/8",
+    "3/4",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 554,
+   "sections": [
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "074.png",
+    "pdf": "074.pdf",
+    "musicxml": "074.musicxml"
+   }
+  },
+  {
+   "no": 75,
+   "title": "아홉과 일곱의 만남",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "25": "Ab"
+   },
+   "meters": [
+    "9/8",
+    "7/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 76,
+    "25": 88
+   },
+   "tags": [
+    "9/8",
+    "7/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 555,
+   "sections": [
+    [
+     24,
+     "9/8"
+    ],
+    [
+     24,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "075.png",
+    "pdf": "075.pdf",
+    "musicxml": "075.musicxml"
+   }
+  },
+  {
+   "no": 76,
+   "title": "여섯 박자와 다섯 박자",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 72,
+    "19": 84
+   },
+   "tags": [
+    "6/8",
+    "5/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 556,
+   "sections": [
+    [
+     18,
+     "6/8"
+    ],
+    [
+     24,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "076.png",
+    "pdf": "076.pdf",
+    "musicxml": "076.musicxml"
+   }
+  },
+  {
+   "no": 77,
+   "title": "네 박자의 바람",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "25": "Bb"
+   },
+   "meters": [
+    "4/4",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "25": 76
+   },
+   "tags": [
+    "4/4",
+    "9/8",
+    "E♭",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 557,
+   "sections": [
+    [
+     24,
+     "4/4"
+    ],
+    [
+     18,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "077.png",
+    "pdf": "077.pdf",
+    "musicxml": "077.musicxml"
+   }
+  },
+  {
+   "no": 78,
+   "title": "세 가지 변박의 춤",
+   "level": "중급",
+   "key": "Gb",
+   "keyLabel": "G♭",
+   "tonic": 369.99,
+   "tonicLabel": "G♭4",
+   "key_changes": {
+    "15": "Db"
+   },
+   "meters": [
+    "7/8",
+    "5/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "15": 84,
+    "29": 69
+   },
+   "tags": [
+    "7/8",
+    "5/8",
+    "6/8",
+    "G♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 558,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "078.png",
+    "pdf": "078.pdf",
+    "musicxml": "078.musicxml"
+   }
+  },
+  {
+   "no": 79,
+   "title": "세 박자의 저녁",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4",
+    "6/8"
+   ],
+   "bars": 40,
+   "tempos": {
+    "1": 92,
+    "21": 69
+   },
+   "tags": [
+    "3/4",
+    "6/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    5
+   ],
+   "seed": 559,
+   "sections": [
+    [
+     20,
+     "3/4"
+    ],
+    [
+     20,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "079.png",
+    "pdf": "079.pdf",
+    "musicxml": "079.musicxml"
+   }
+  },
+  {
+   "no": 80,
+   "title": "다섯 박자의 저녁",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "22": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "22": 92
+   },
+   "tags": [
+    "5/8",
+    "4/4",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 560,
+   "sections": [
+    [
+     21,
+     "5/8"
+    ],
+    [
+     21,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "080.png",
+    "pdf": "080.pdf",
+    "musicxml": "080.musicxml"
+   }
+  },
+  {
+   "no": 81,
+   "title": "일곱 박자의 바람",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "22": "Ab"
+   },
+   "meters": [
+    "7/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "22": 92
+   },
+   "tags": [
+    "7/8",
+    "4/4",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 561,
+   "sections": [
+    [
+     21,
+     "7/8"
+    ],
+    [
+     21,
+     "4/4"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "081.png",
+    "pdf": "081.pdf",
+    "musicxml": "081.musicxml"
+   }
+  },
+  {
+   "no": 82,
+   "title": "다섯 박자의 정원",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "29": "Eb"
+   },
+   "meters": [
+    "5/8",
+    "3/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 92,
+    "29": 69
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "6/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 562,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    16,
+    36
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "082.png",
+    "pdf": "082.pdf",
+    "musicxml": "082.musicxml"
+   }
+  },
+  {
+   "no": 83,
+   "title": "열두 박자의 정원",
+   "level": "중급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {},
+   "meters": [
+    "12/8",
+    "9/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63,
+    "21": 76
+   },
+   "tags": [
+    "12/8",
+    "9/8",
+    "B♭",
+    "변박"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 563,
+   "sections": [
+    [
+     20,
+     "12/8"
+    ],
+    [
+     15,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "083.png",
+    "pdf": "083.pdf",
+    "musicxml": "083.musicxml"
+   }
+  },
+  {
+   "no": 84,
+   "title": "아홉 박자의 정원",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "15": "Db"
+   },
+   "meters": [
+    "9/8",
+    "4/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "15": 88,
+    "29": 84
+   },
+   "tags": [
+    "9/8",
+    "4/4",
+    "5/8",
+    "E♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 564,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "084.png",
+    "pdf": "084.pdf",
+    "musicxml": "084.musicxml"
+   }
+  },
+  {
+   "no": 85,
+   "title": "여섯 박자의 바람",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "19": "Ab"
+   },
+   "meters": [
+    "6/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 72,
+    "19": 88
+   },
+   "tags": [
+    "6/8",
+    "7/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 565,
+   "sections": [
+    [
+     18,
+     "6/8"
+    ],
+    [
+     24,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "085.png",
+    "pdf": "085.pdf",
+    "musicxml": "085.musicxml"
+   }
+  },
+  {
+   "no": 86,
+   "title": "세 박자의 바람",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "29": "Bb"
+   },
+   "meters": [
+    "3/4",
+    "7/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 88,
+    "29": 92
+   },
+   "tags": [
+    "3/4",
+    "7/8",
+    "4/4",
+    "A♭",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 566,
+   "sections": [
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "4/4"
+    ]
+   ],
+   "subito": [
+    14,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "086.png",
+    "pdf": "086.pdf",
+    "musicxml": "086.musicxml"
+   }
+  },
+  {
+   "no": 87,
+   "title": "다섯 박자의 바람",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "22": 69
+   },
+   "tags": [
+    "5/8",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 567,
+   "sections": [
+    [
+     21,
+     "5/8"
+    ],
+    [
+     21,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "087.png",
+    "pdf": "087.pdf",
+    "musicxml": "087.musicxml"
+   }
+  },
+  {
+   "no": 88,
+   "title": "변박의 정원",
+   "level": "중급",
+   "key": "F",
+   "keyLabel": "F",
+   "tonic": 349.23,
+   "tonicLabel": "F4",
+   "key_changes": {
+    "15": "Bb"
+   },
+   "meters": [
+    "7/8",
+    "6/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 69,
+    "29": 84
+   },
+   "tags": [
+    "7/8",
+    "6/8",
+    "5/8",
+    "F",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 568,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "088.png",
+    "pdf": "088.pdf",
+    "musicxml": "088.musicxml"
+   }
+  },
+  {
+   "no": 89,
+   "title": "아홉 박자의 바람",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "25": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "25": 92
+   },
+   "tags": [
+    "9/8",
+    "3/4",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 569,
+   "sections": [
+    [
+     24,
+     "9/8"
+    ],
+    [
+     18,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "089.png",
+    "pdf": "089.pdf",
+    "musicxml": "089.musicxml"
+   }
+  },
+  {
+   "no": 90,
+   "title": "네 박자에서 열두 박자로",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4",
+    "12/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 92,
+    "21": 63
+   },
+   "tags": [
+    "4/4",
+    "12/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 570,
+   "sections": [
+    [
+     20,
+     "4/4"
+    ],
+    [
+     15,
+     "12/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "090.png",
+    "pdf": "090.pdf",
+    "musicxml": "090.musicxml"
+   }
+  },
+  {
+   "no": 91,
+   "title": "다섯·일곱·여섯의 춤",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 88,
+    "29": 69
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "6/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 571,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "091.png",
+    "pdf": "091.pdf",
+    "musicxml": "091.musicxml"
+   }
+  },
+  {
+   "no": 92,
+   "title": "아홉 박자의 강",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "25": "Db"
+   },
+   "meters": [
+    "9/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "25": 88
+   },
+   "tags": [
+    "9/8",
+    "4/4",
+    "A♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 572,
+   "sections": [
+    [
+     24,
+     "9/8"
+    ],
+    [
+     18,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "092.png",
+    "pdf": "092.pdf",
+    "musicxml": "092.musicxml"
+   }
+  },
+  {
+   "no": 93,
+   "title": "네 박자의 정원",
+   "level": "중급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "15": "Eb"
+   },
+   "meters": [
+    "4/4",
+    "5/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 84,
+    "29": 92
+   },
+   "tags": [
+    "4/4",
+    "5/8",
+    "3/4",
+    "B♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 573,
+   "sections": [
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "093.png",
+    "pdf": "093.pdf",
+    "musicxml": "093.musicxml"
+   }
+  },
+  {
+   "no": 94,
+   "title": "여섯·아홉·일곱의 강",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "9/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 69,
+    "15": 76,
+    "29": 88
+   },
+   "tags": [
+    "6/8",
+    "9/8",
+    "7/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 574,
+   "sections": [
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "094.png",
+    "pdf": "094.pdf",
+    "musicxml": "094.musicxml"
+   }
+  },
+  {
+   "no": 95,
+   "title": "일곱 박자의 강",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "19": "Ab"
+   },
+   "meters": [
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "19": 69
+   },
+   "tags": [
+    "7/8",
+    "6/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 575,
+   "sections": [
+    [
+     18,
+     "7/8"
+    ],
+    [
+     24,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "095.png",
+    "pdf": "095.pdf",
+    "musicxml": "095.musicxml"
+   }
+  },
+  {
+   "no": 96,
+   "title": "세 박자의 강",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "29": "Eb"
+   },
+   "meters": [
+    "3/4",
+    "4/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 92,
+    "29": 84
+   },
+   "tags": [
+    "3/4",
+    "4/4",
+    "5/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 576,
+   "sections": [
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "096.png",
+    "pdf": "096.pdf",
+    "musicxml": "096.musicxml"
+   }
+  },
+  {
+   "no": 97,
+   "title": "열두 박자의 바다",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "12/8",
+    "6/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63,
+    "21": 69
+   },
+   "tags": [
+    "12/8",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 577,
+   "sections": [
+    [
+     20,
+     "12/8"
+    ],
+    [
+     15,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    16,
+    30
+   ],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "097.png",
+    "pdf": "097.pdf",
+    "musicxml": "097.musicxml"
+   }
+  },
+  {
+   "no": 98,
+   "title": "변박의 바다",
+   "level": "중급",
+   "key": "Gb",
+   "keyLabel": "G♭",
+   "tonic": 369.99,
+   "tonicLabel": "G♭4",
+   "key_changes": {
+    "15": "Db"
+   },
+   "meters": [
+    "7/8",
+    "5/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "15": 84,
+    "29": 76
+   },
+   "tags": [
+    "7/8",
+    "5/8",
+    "9/8",
+    "G♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 578,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "098.png",
+    "pdf": "098.pdf",
+    "musicxml": "098.musicxml"
+   }
+  },
+  {
+   "no": 99,
+   "title": "다섯 박자의 바다",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "6/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 69,
+    "29": 92
+   },
+   "tags": [
+    "5/8",
+    "6/8",
+    "3/4",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 579,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "099.png",
+    "pdf": "099.pdf",
+    "musicxml": "099.musicxml"
+   }
+  },
+  {
+   "no": 100,
+   "title": "네 박자의 바다",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "22": "Bb"
+   },
+   "meters": [
+    "4/4",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "22": 88
+   },
+   "tags": [
+    "4/4",
+    "7/8",
+    "E♭",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 580,
+   "sections": [
+    [
+     21,
+     "4/4"
+    ],
+    [
+     21,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {},
+   "files": {
+    "png": "100.png",
+    "pdf": "100.pdf",
+    "musicxml": "100.musicxml"
+   }
+  },
+  {
+   "no": 101,
+   "title": "다섯 박자의 산",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "3/4",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 92,
+    "29": 88
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "7/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 581,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "8": [
+     2,
+     3
+    ],
+    "11": [
+     2,
+     3
+    ],
+    "29": [
+     2,
+     3,
+     2
+    ],
+    "32": [
+     2,
+     2,
+     3
+    ],
+    "38": [
+     2,
+     3,
+     2
+    ],
+    "41": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "101.png",
+    "pdf": "101.pdf",
+    "musicxml": "101.musicxml"
+   }
+  },
+  {
+   "no": 102,
+   "title": "일곱 박자의 산",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "29": "Eb"
+   },
+   "meters": [
+    "7/8",
+    "4/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 92,
+    "29": 69
+   },
+   "tags": [
+    "7/8",
+    "4/4",
+    "6/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 582,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3,
+     2
+    ],
+    "10": [
+     2,
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "102.png",
+    "pdf": "102.pdf",
+    "musicxml": "102.musicxml"
+   }
+  },
+  {
+   "no": 103,
+   "title": "아홉 박자의 산",
+   "level": "중급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "25": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "25": 69
+   },
+   "tags": [
+    "9/8",
+    "6/8",
+    "B♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 583,
+   "sections": [
+    [
+     24,
+     "9/8"
+    ],
+    [
+     18,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "103.png",
+    "pdf": "103.pdf",
+    "musicxml": "103.musicxml"
+   }
+  },
+  {
+   "no": 104,
+   "title": "여섯 박자의 산",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "5/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 69,
+    "15": 84,
+    "29": 76
+   },
+   "tags": [
+    "6/8",
+    "5/8",
+    "9/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 584,
+   "sections": [
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     3
+    ],
+    "21": [
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "104.png",
+    "pdf": "104.pdf",
+    "musicxml": "104.musicxml"
+   }
+  },
+  {
+   "no": 105,
+   "title": "아홉·일곱의 산",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "9/8",
+    "7/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "15": 88,
+    "29": 92
+   },
+   "tags": [
+    "9/8",
+    "7/8",
+    "4/4",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 585,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "17": [
+     2,
+     2,
+     3
+    ],
+    "23": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "105.png",
+    "pdf": "105.pdf",
+    "musicxml": "105.musicxml"
+   }
+  },
+  {
+   "no": 106,
+   "title": "네 박자의 산",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "29": "Db"
+   },
+   "meters": [
+    "4/4",
+    "6/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 69,
+    "29": 84
+   },
+   "tags": [
+    "4/4",
+    "6/8",
+    "5/8",
+    "A♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 586,
+   "sections": [
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "32": [
+     2,
+     3
+    ],
+    "38": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "106.png",
+    "pdf": "106.pdf",
+    "musicxml": "106.musicxml"
+   }
+  },
+  {
+   "no": 107,
+   "title": "열두 박자의 산",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "12/8",
+    "9/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63,
+    "21": 76
+   },
+   "tags": [
+    "12/8",
+    "9/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 587,
+   "sections": [
+    [
+     20,
+     "12/8"
+    ],
+    [
+     15,
+     "9/8"
+    ]
+   ],
+   "subito": [
+    16,
+    30
+   ],
+   "grouping": {},
+   "grouping_by_measure": {
+    "4": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "8": [
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "13": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "19": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "files": {
+    "png": "107.png",
+    "pdf": "107.pdf",
+    "musicxml": "107.musicxml"
+   }
+  },
+  {
+   "no": 108,
+   "title": "변박의 산",
+   "level": "중급",
+   "key": "Gb",
+   "keyLabel": "G♭",
+   "tonic": 369.99,
+   "tonicLabel": "G♭4",
+   "key_changes": {
+    "15": "Db"
+   },
+   "meters": [
+    "7/8",
+    "9/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "15": 76,
+    "29": 84
+   },
+   "tags": [
+    "7/8",
+    "9/8",
+    "5/8",
+    "G♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 588,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3,
+     2
+    ],
+    "9": [
+     2,
+     2,
+     3
+    ],
+    "29": [
+     2,
+     3
+    ],
+    "34": [
+     2,
+     3
+    ],
+    "37": [
+     2,
+     3
+    ],
+    "40": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "108.png",
+    "pdf": "108.pdf",
+    "musicxml": "108.musicxml"
+   }
+  },
+  {
+   "no": 109,
+   "title": "세 박자의 산",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4",
+    "5/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 84,
+    "29": 88
+   },
+   "tags": [
+    "3/4",
+    "5/8",
+    "7/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 589,
+   "sections": [
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3
+    ],
+    "28": [
+     2,
+     3
+    ],
+    "33": [
+     2,
+     3,
+     2
+    ],
+    "37": [
+     2,
+     2,
+     3
+    ],
+    "40": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "109.png",
+    "pdf": "109.pdf",
+    "musicxml": "109.musicxml"
+   }
+  },
+  {
+   "no": 110,
+   "title": "다섯·일곱의 산",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "29": "Bb"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 88,
+    "29": 92
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "4/4",
+    "E♭",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 590,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     3
+    ],
+    "9": [
+     2,
+     3
+    ],
+    "16": [
+     2,
+     3,
+     2
+    ],
+    "20": [
+     2,
+     2,
+     3
+    ],
+    "25": [
+     2,
+     3,
+     2
+    ],
+    "28": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "110.png",
+    "pdf": "110.pdf",
+    "musicxml": "110.musicxml"
+   }
+  },
+  {
+   "no": 111,
+   "title": "다섯·일곱·여섯의 숲",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 88,
+    "29": 69
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "6/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 591,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "3": [
+     2,
+     3
+    ],
+    "10": [
+     2,
+     3
+    ],
+    "16": [
+     2,
+     2,
+     3
+    ],
+    "21": [
+     2,
+     3,
+     2
+    ],
+    "25": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "111.png",
+    "pdf": "111.pdf",
+    "musicxml": "111.musicxml"
+   }
+  },
+  {
+   "no": 112,
+   "title": "일곱 박자의 숲",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "4/4",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 92,
+    "29": 76
+   },
+   "tags": [
+    "7/8",
+    "4/4",
+    "9/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 592,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     3,
+     2
+    ],
+    "12": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "112.png",
+    "pdf": "112.pdf",
+    "musicxml": "112.musicxml"
+   }
+  },
+  {
+   "no": 113,
+   "title": "아홉 박자의 숲",
+   "level": "중급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "15": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "5/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "15": 84,
+    "29": 92
+   },
+   "tags": [
+    "9/8",
+    "5/8",
+    "3/4",
+    "B♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 593,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3
+    ],
+    "27": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "113.png",
+    "pdf": "113.pdf",
+    "musicxml": "113.musicxml"
+   }
+  },
+  {
+   "no": 114,
+   "title": "여섯 박자의 숲",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "9/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 69,
+    "15": 76,
+    "29": 84
+   },
+   "tags": [
+    "6/8",
+    "9/8",
+    "5/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 594,
+   "sections": [
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "31": [
+     2,
+     3
+    ],
+    "34": [
+     2,
+     3
+    ],
+    "37": [
+     2,
+     3
+    ],
+    "40": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "114.png",
+    "pdf": "114.pdf",
+    "musicxml": "114.musicxml"
+   }
+  },
+  {
+   "no": 115,
+   "title": "네 박자의 숲",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "4/4",
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 88,
+    "29": 69
+   },
+   "tags": [
+    "4/4",
+    "7/8",
+    "6/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 595,
+   "sections": [
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3,
+     2
+    ],
+    "27": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "115.png",
+    "pdf": "115.pdf",
+    "musicxml": "115.musicxml"
+   }
+  },
+  {
+   "no": 116,
+   "title": "세 박자의 숲",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4",
+    "6/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 69,
+    "29": 76
+   },
+   "tags": [
+    "3/4",
+    "6/8",
+    "9/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 596,
+   "sections": [
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "116.png",
+    "pdf": "116.pdf",
+    "musicxml": "116.musicxml"
+   }
+  },
+  {
+   "no": 117,
+   "title": "다섯 박자의 숲",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "29": "Db"
+   },
+   "meters": [
+    "5/8",
+    "4/4",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 92,
+    "29": 88
+   },
+   "tags": [
+    "5/8",
+    "4/4",
+    "7/8",
+    "E♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 597,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "9": [
+     2,
+     3
+    ],
+    "12": [
+     2,
+     3
+    ],
+    "30": [
+     2,
+     3,
+     2
+    ],
+    "33": [
+     2,
+     2,
+     3
+    ],
+    "37": [
+     2,
+     3,
+     2
+    ],
+    "40": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "117.png",
+    "pdf": "117.pdf",
+    "musicxml": "117.musicxml"
+   }
+  },
+  {
+   "no": 118,
+   "title": "일곱·다섯의 숲",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "5/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 84,
+    "29": 92
+   },
+   "tags": [
+    "7/8",
+    "5/8",
+    "4/4",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 598,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     3,
+     2
+    ],
+    "11": [
+     2,
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3,
+     2
+    ],
+    "18": [
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3
+    ],
+    "28": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "118.png",
+    "pdf": "118.pdf",
+    "musicxml": "118.musicxml"
+   }
+  },
+  {
+   "no": 119,
+   "title": "아홉 박자의 들",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "29": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "6/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "15": 69,
+    "29": 88
+   },
+   "tags": [
+    "9/8",
+    "6/8",
+    "7/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 599,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "32": [
+     2,
+     2,
+     3
+    ],
+    "36": [
+     2,
+     3,
+     2
+    ],
+    "39": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "119.png",
+    "pdf": "119.pdf",
+    "musicxml": "119.musicxml"
+   }
+  },
+  {
+   "no": 120,
+   "title": "열두 박자의 숲",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "12/8",
+    "6/8",
+    "9/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63,
+    "13": 69,
+    "25": 76
+   },
+   "tags": [
+    "12/8",
+    "6/8",
+    "9/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 600,
+   "sections": [
+    [
+     12,
+     "12/8"
+    ],
+    [
+     12,
+     "6/8"
+    ],
+    [
+     11,
+     "9/8"
+    ]
+   ],
+   "subito": [
+    14,
+    30
+   ],
+   "grouping": {},
+   "grouping_by_measure": {
+    "4": [
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "9": [
+     3,
+     2,
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "120.png",
+    "pdf": "120.pdf",
+    "musicxml": "120.musicxml"
+   }
+  },
+  {
+   "no": 121,
+   "title": "다섯 박자의 길",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "3/4",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 92,
+    "29": 88
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "7/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 601,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     3
+    ],
+    "11": [
+     2,
+     3
+    ],
+    "30": [
+     2,
+     2,
+     3
+    ],
+    "34": [
+     2,
+     3,
+     2
+    ],
+    "37": [
+     2,
+     2,
+     3
+    ],
+    "40": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "121.png",
+    "pdf": "121.pdf",
+    "musicxml": "121.musicxml"
+   }
+  },
+  {
+   "no": 122,
+   "title": "일곱 박자의 길",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "6/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 69,
+    "29": 84
+   },
+   "tags": [
+    "7/8",
+    "6/8",
+    "5/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 602,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "3": [
+     2,
+     3,
+     2
+    ],
+    "7": [
+     2,
+     2,
+     3
+    ],
+    "11": [
+     2,
+     3,
+     2
+    ],
+    "31": [
+     2,
+     3
+    ],
+    "35": [
+     2,
+     3
+    ],
+    "40": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "122.png",
+    "pdf": "122.pdf",
+    "musicxml": "122.musicxml"
+   }
+  },
+  {
+   "no": 123,
+   "title": "아홉 박자의 길",
+   "level": "중급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "15": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "4/4",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "15": 92,
+    "29": 88
+   },
+   "tags": [
+    "9/8",
+    "4/4",
+    "7/8",
+    "B♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 603,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "35": [
+     2,
+     2,
+     3
+    ],
+    "40": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "123.png",
+    "pdf": "123.pdf",
+    "musicxml": "123.musicxml"
+   }
+  },
+  {
+   "no": 124,
+   "title": "여섯 박자의 길",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "5/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 69,
+    "15": 84,
+    "29": 76
+   },
+   "tags": [
+    "6/8",
+    "5/8",
+    "9/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 604,
+   "sections": [
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "20": [
+     2,
+     3
+    ],
+    "23": [
+     2,
+     3
+    ],
+    "26": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "124.png",
+    "pdf": "124.pdf",
+    "musicxml": "124.musicxml"
+   }
+  },
+  {
+   "no": 125,
+   "title": "네 박자의 길",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "4/4",
+    "9/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 76,
+    "29": 84
+   },
+   "tags": [
+    "4/4",
+    "9/8",
+    "5/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 605,
+   "sections": [
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "31": [
+     2,
+     3
+    ],
+    "35": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "125.png",
+    "pdf": "125.pdf",
+    "musicxml": "125.musicxml"
+   }
+  },
+  {
+   "no": 126,
+   "title": "세 박자의 길",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4",
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 88,
+    "29": 69
+   },
+   "tags": [
+    "3/4",
+    "7/8",
+    "6/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 606,
+   "sections": [
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     3,
+     2
+    ],
+    "22": [
+     2,
+     2,
+     3
+    ],
+    "25": [
+     2,
+     3,
+     2
+    ],
+    "28": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "126.png",
+    "pdf": "126.pdf",
+    "musicxml": "126.musicxml"
+   }
+  },
+  {
+   "no": 127,
+   "title": "다섯·아홉의 길",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "29": "Bb"
+   },
+   "meters": [
+    "5/8",
+    "9/8",
+    "3/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 76,
+    "29": 92
+   },
+   "tags": [
+    "5/8",
+    "9/8",
+    "3/4",
+    "E♭",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 607,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "11": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "127.png",
+    "pdf": "127.pdf",
+    "musicxml": "127.musicxml"
+   }
+  },
+  {
+   "no": 128,
+   "title": "일곱 박자의 여정",
+   "level": "중급",
+   "key": "F",
+   "keyLabel": "F",
+   "tonic": 349.23,
+   "tonicLabel": "F4",
+   "key_changes": {
+    "15": "Bb"
+   },
+   "meters": [
+    "7/8",
+    "3/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 92,
+    "29": 84
+   },
+   "tags": [
+    "7/8",
+    "3/4",
+    "5/8",
+    "F",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 608,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3,
+     2
+    ],
+    "10": [
+     2,
+     2,
+     3
+    ],
+    "29": [
+     2,
+     3
+    ],
+    "32": [
+     2,
+     3
+    ],
+    "35": [
+     2,
+     3
+    ],
+    "39": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "128.png",
+    "pdf": "128.pdf",
+    "musicxml": "128.musicxml"
+   }
+  },
+  {
+   "no": 129,
+   "title": "아홉 박자의 여정",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "29": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "15": 88,
+    "29": 69
+   },
+   "tags": [
+    "9/8",
+    "7/8",
+    "6/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 609,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     2,
+     3
+    ],
+    "25": [
+     2,
+     3,
+     2
+    ],
+    "28": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "129.png",
+    "pdf": "129.pdf",
+    "musicxml": "129.musicxml"
+   }
+  },
+  {
+   "no": 130,
+   "title": "열두 박자의 길",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "12/8",
+    "9/8",
+    "6/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63,
+    "13": 76,
+    "25": 69
+   },
+   "tags": [
+    "12/8",
+    "9/8",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 610,
+   "sections": [
+    [
+     12,
+     "12/8"
+    ],
+    [
+     12,
+     "9/8"
+    ],
+    [
+     11,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    14,
+    30
+   ],
+   "grouping": {},
+   "grouping_by_measure": {
+    "4": [
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "8": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "files": {
+    "png": "130.png",
+    "pdf": "130.pdf",
+    "musicxml": "130.musicxml"
+   }
+  },
+  {
+   "no": 131,
+   "title": "다섯 박자의 항해",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 88,
+    "29": 92
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "4/4",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 611,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "4/4"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "9": [
+     2,
+     3
+    ],
+    "12": [
+     2,
+     3
+    ],
+    "17": [
+     2,
+     3,
+     2
+    ],
+    "21": [
+     2,
+     2,
+     3
+    ],
+    "25": [
+     2,
+     3,
+     2
+    ],
+    "28": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "131.png",
+    "pdf": "131.pdf",
+    "musicxml": "131.musicxml"
+   }
+  },
+  {
+   "no": 132,
+   "title": "일곱 박자의 항해",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "9/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 76,
+    "29": 69
+   },
+   "tags": [
+    "7/8",
+    "9/8",
+    "6/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 612,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3,
+     2
+    ],
+    "12": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "132.png",
+    "pdf": "132.pdf",
+    "musicxml": "132.musicxml"
+   }
+  },
+  {
+   "no": 133,
+   "title": "아홉 박자의 항해",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "9/8",
+    "5/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "15": 84,
+    "29": 88
+   },
+   "tags": [
+    "9/8",
+    "5/8",
+    "7/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 613,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "17": [
+     2,
+     3
+    ],
+    "20": [
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3
+    ],
+    "31": [
+     2,
+     3,
+     2
+    ],
+    "36": [
+     2,
+     2,
+     3
+    ],
+    "40": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "133.png",
+    "pdf": "133.pdf",
+    "musicxml": "133.musicxml"
+   }
+  },
+  {
+   "no": 134,
+   "title": "네 가지 박자의 항해",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "13": "Ab"
+   },
+   "meters": [
+    "6/8",
+    "5/8",
+    "7/8",
+    "3/4"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 69,
+    "13": 84,
+    "25": 88,
+    "37": 92
+   },
+   "tags": [
+    "6/8",
+    "5/8",
+    "7/8",
+    "3/4",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 614,
+   "sections": [
+    [
+     12,
+     "6/8"
+    ],
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "3/4"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "15": [
+     2,
+     3
+    ],
+    "19": [
+     2,
+     3
+    ],
+    "22": [
+     2,
+     3
+    ],
+    "26": [
+     2,
+     2,
+     3
+    ],
+    "31": [
+     2,
+     3,
+     2
+    ],
+    "36": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "134.png",
+    "pdf": "134.pdf",
+    "musicxml": "134.musicxml"
+   }
+  },
+  {
+   "no": 135,
+   "title": "네 박자의 항해",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "29": "Bb"
+   },
+   "meters": [
+    "4/4",
+    "6/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 69,
+    "29": 76
+   },
+   "tags": [
+    "4/4",
+    "6/8",
+    "9/8",
+    "E♭",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 615,
+   "sections": [
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {},
+   "grouping_by_measure": {},
+   "files": {
+    "png": "135.png",
+    "pdf": "135.pdf",
+    "musicxml": "135.musicxml"
+   }
+  },
+  {
+   "no": 136,
+   "title": "세 박자의 항해",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4",
+    "5/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 84,
+    "29": 76
+   },
+   "tags": [
+    "3/4",
+    "5/8",
+    "9/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 616,
+   "sections": [
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     3
+    ],
+    "25": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "136.png",
+    "pdf": "136.pdf",
+    "musicxml": "136.musicxml"
+   }
+  },
+  {
+   "no": 137,
+   "title": "여섯 박자의 항해",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "7/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 69,
+    "15": 88,
+    "29": 84
+   },
+   "tags": [
+    "6/8",
+    "7/8",
+    "5/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 617,
+   "sections": [
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "20": [
+     2,
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3,
+     2
+    ],
+    "30": [
+     2,
+     3
+    ],
+    "35": [
+     2,
+     3
+    ],
+    "39": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "137.png",
+    "pdf": "137.pdf",
+    "musicxml": "137.musicxml"
+   }
+  },
+  {
+   "no": 138,
+   "title": "일곱 박자의 등대",
+   "level": "중급",
+   "key": "Gb",
+   "keyLabel": "G♭",
+   "tonic": 369.99,
+   "tonicLabel": "G♭4",
+   "key_changes": {
+    "15": "Db"
+   },
+   "meters": [
+    "7/8",
+    "4/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "15": 92,
+    "29": 84
+   },
+   "tags": [
+    "7/8",
+    "4/4",
+    "5/8",
+    "G♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 618,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "3": [
+     2,
+     3,
+     2
+    ],
+    "7": [
+     2,
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3,
+     2
+    ],
+    "32": [
+     2,
+     3
+    ],
+    "38": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "138.png",
+    "pdf": "138.pdf",
+    "musicxml": "138.musicxml"
+   }
+  },
+  {
+   "no": 139,
+   "title": "다섯 박자의 등대",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "29": "Eb"
+   },
+   "meters": [
+    "5/8",
+    "6/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 69,
+    "29": 88
+   },
+   "tags": [
+    "5/8",
+    "6/8",
+    "7/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 619,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "8": [
+     2,
+     3
+    ],
+    "12": [
+     2,
+     3
+    ],
+    "31": [
+     2,
+     3,
+     2
+    ],
+    "36": [
+     2,
+     2,
+     3
+    ],
+    "40": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "139.png",
+    "pdf": "139.pdf",
+    "musicxml": "139.musicxml"
+   }
+  },
+  {
+   "no": 140,
+   "title": "네 가지 변박의 등대",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "9/8",
+    "7/8",
+    "5/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 76,
+    "13": 88,
+    "25": 84,
+    "37": 69
+   },
+   "tags": [
+    "9/8",
+    "7/8",
+    "5/8",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 620,
+   "sections": [
+    [
+     12,
+     "9/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "16": [
+     2,
+     3,
+     2
+    ],
+    "23": [
+     2,
+     2,
+     3
+    ],
+    "27": [
+     2,
+     3
+    ],
+    "31": [
+     2,
+     3
+    ],
+    "36": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "140.png",
+    "pdf": "140.pdf",
+    "musicxml": "140.musicxml"
+   }
+  },
+  {
+   "no": 141,
+   "title": "다섯 박자의 별",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 88,
+    "29": 76
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "9/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 621,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     3
+    ],
+    "8": [
+     2,
+     3
+    ],
+    "12": [
+     2,
+     3
+    ],
+    "15": [
+     2,
+     3,
+     2
+    ],
+    "18": [
+     2,
+     2,
+     3
+    ],
+    "22": [
+     2,
+     3,
+     2
+    ],
+    "28": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "141.png",
+    "pdf": "141.pdf",
+    "musicxml": "141.musicxml"
+   }
+  },
+  {
+   "no": 142,
+   "title": "네 가지 박자의 별",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "22": "Eb"
+   },
+   "meters": [
+    "7/8",
+    "4/4",
+    "6/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "12": 92,
+    "22": 69,
+    "33": 84
+   },
+   "tags": [
+    "7/8",
+    "4/4",
+    "6/8",
+    "5/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 622,
+   "sections": [
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "4/4"
+    ],
+    [
+     11,
+     "6/8"
+    ],
+    [
+     10,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    18,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "3": [
+     2,
+     3,
+     2
+    ],
+    "7": [
+     2,
+     2,
+     3
+    ],
+    "35": [
+     2,
+     3
+    ],
+    "41": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "142.png",
+    "pdf": "142.pdf",
+    "musicxml": "142.musicxml"
+   }
+  },
+  {
+   "no": 143,
+   "title": "아홉 박자의 별",
+   "level": "중급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "15": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "4/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "15": 92,
+    "29": 84
+   },
+   "tags": [
+    "9/8",
+    "4/4",
+    "5/8",
+    "B♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 623,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "34": [
+     2,
+     3
+    ],
+    "38": [
+     2,
+     3
+    ],
+    "41": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "143.png",
+    "pdf": "143.pdf",
+    "musicxml": "143.musicxml"
+   }
+  },
+  {
+   "no": 144,
+   "title": "여섯 박자의 별",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "9/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 69,
+    "15": 76,
+    "29": 88
+   },
+   "tags": [
+    "6/8",
+    "9/8",
+    "7/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 624,
+   "sections": [
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "32": [
+     2,
+     3,
+     2
+    ],
+    "36": [
+     2,
+     2,
+     3
+    ],
+    "39": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "144.png",
+    "pdf": "144.pdf",
+    "musicxml": "144.musicxml"
+   }
+  },
+  {
+   "no": 145,
+   "title": "네 가지 박자의 달",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "12": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "4/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "12": 88,
+    "22": 92,
+    "33": 69
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "4/4",
+    "6/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 625,
+   "sections": [
+    [
+     11,
+     "5/8"
+    ],
+    [
+     10,
+     "7/8"
+    ],
+    [
+     11,
+     "4/4"
+    ],
+    [
+     10,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "3": [
+     2,
+     3
+    ],
+    "7": [
+     2,
+     3
+    ],
+    "13": [
+     2,
+     2,
+     3
+    ],
+    "16": [
+     2,
+     3,
+     2
+    ],
+    "20": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "145.png",
+    "pdf": "145.pdf",
+    "musicxml": "145.musicxml"
+   }
+  },
+  {
+   "no": 146,
+   "title": "세 박자의 별",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "3/4",
+    "6/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 69,
+    "29": 84
+   },
+   "tags": [
+    "3/4",
+    "6/8",
+    "5/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 626,
+   "sections": [
+    [
+     14,
+     "3/4"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "32": [
+     2,
+     3
+    ],
+    "36": [
+     2,
+     3
+    ],
+    "39": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "146.png",
+    "pdf": "146.pdf",
+    "musicxml": "146.musicxml"
+   }
+  },
+  {
+   "no": 147,
+   "title": "일곱 박자의 별",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "29": "Db"
+   },
+   "meters": [
+    "7/8",
+    "5/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 84,
+    "29": 76
+   },
+   "tags": [
+    "7/8",
+    "5/8",
+    "9/8",
+    "E♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 627,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "3": [
+     2,
+     2,
+     3
+    ],
+    "7": [
+     2,
+     3,
+     2
+    ],
+    "11": [
+     2,
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3,
+     2
+    ],
+    "18": [
+     2,
+     3
+    ],
+    "23": [
+     2,
+     3
+    ],
+    "28": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "147.png",
+    "pdf": "147.pdf",
+    "musicxml": "147.musicxml"
+   }
+  },
+  {
+   "no": 148,
+   "title": "네 박자의 별",
+   "level": "중급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "4/4",
+    "7/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 88,
+    "29": 76
+   },
+   "tags": [
+    "4/4",
+    "7/8",
+    "9/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 628,
+   "sections": [
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "20": [
+     2,
+     3,
+     2
+    ],
+    "25": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "148.png",
+    "pdf": "148.pdf",
+    "musicxml": "148.musicxml"
+   }
+  },
+  {
+   "no": 149,
+   "title": "다섯 박자의 달",
+   "level": "중급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "9/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "15": 76,
+    "29": 69
+   },
+   "tags": [
+    "5/8",
+    "9/8",
+    "6/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 629,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     3
+    ],
+    "8": [
+     2,
+     3
+    ],
+    "11": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "149.png",
+    "pdf": "149.pdf",
+    "musicxml": "149.musicxml"
+   }
+  },
+  {
+   "no": 150,
+   "title": "열두 박자의 별",
+   "level": "중급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "12/8",
+    "7/8",
+    "5/8"
+   ],
+   "bars": 35,
+   "tempos": {
+    "1": 63,
+    "13": 88,
+    "25": 84
+   },
+   "tags": [
+    "12/8",
+    "7/8",
+    "5/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "seed": 630,
+   "sections": [
+    [
+     12,
+     "12/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     11,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    14,
+    30
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     3,
+     3,
+     2,
+     2,
+     2
+    ],
+    "8": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "14": [
+     2,
+     3,
+     2
+    ],
+    "19": [
+     2,
+     2,
+     3
+    ],
+    "22": [
+     2,
+     3,
+     2
+    ],
+    "25": [
+     2,
+     3
+    ],
+    "30": [
+     2,
+     3
+    ],
+    "34": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "150.png",
+    "pdf": "150.pdf",
+    "musicxml": "150.musicxml"
+   }
+  },
+  {
+   "no": 151,
    "title": "변박의 불꽃",
    "level": "고급",
    "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
    "key_changes": {
     "29": "Ab"
    },
@@ -544,17 +11625,46 @@
      2
     ]
    },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     3
+    ],
+    "10": [
+     2,
+     3
+    ],
+    "29": [
+     2,
+     3
+    ],
+    "33": [
+     2,
+     3
+    ],
+    "38": [
+     2,
+     3
+    ],
+    "41": [
+     2,
+     3
+    ]
+   },
    "files": {
-    "png": "009.png",
-    "pdf": "009.pdf",
-    "musicxml": "009.musicxml"
+    "png": "151.png",
+    "pdf": "151.pdf",
+    "musicxml": "151.musicxml"
    }
   },
   {
-   "no": 10,
+   "no": 152,
    "title": "엇박의 도전",
    "level": "고급",
    "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
    "key_changes": {
     "29": "Db"
    },
@@ -625,17 +11735,52 @@
      2
     ]
    },
+   "grouping_by_measure": {
+    "3": [
+     2,
+     3,
+     2
+    ],
+    "6": [
+     2,
+     2,
+     3
+    ],
+    "11": [
+     2,
+     3,
+     2
+    ],
+    "14": [
+     2,
+     2,
+     3
+    ],
+    "34": [
+     2,
+     3,
+     2
+    ],
+    "40": [
+     2,
+     2,
+     3
+    ]
+   },
    "files": {
-    "png": "010.png",
-    "pdf": "010.pdf",
-    "musicxml": "010.musicxml"
+    "png": "152.png",
+    "pdf": "152.pdf",
+    "musicxml": "152.musicxml"
    }
   },
   {
-   "no": 11,
+   "no": 153,
    "title": "조바꿈의 파도",
    "level": "고급",
    "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
    "key_changes": {
     "29": "Ab"
    },
@@ -707,17 +11852,44 @@
      2
     ]
    },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "9": [
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3
+    ],
+    "20": [
+     2,
+     3,
+     2
+    ],
+    "26": [
+     2,
+     2,
+     3
+    ]
+   },
    "files": {
-    "png": "011.png",
-    "pdf": "011.pdf",
-    "musicxml": "011.musicxml"
+    "png": "153.png",
+    "pdf": "153.pdf",
+    "musicxml": "153.musicxml"
    }
   },
   {
-   "no": 12,
+   "no": 154,
    "title": "종합 챌린지",
    "level": "고급",
    "key": "Gb",
+   "keyLabel": "G♭",
+   "tonic": 369.99,
+   "tonicLabel": "G♭4",
    "key_changes": {
     "29": "Db"
    },
@@ -789,10 +11961,5008 @@
      2
     ]
    },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3,
+     2
+    ],
+    "7": [
+     2,
+     2,
+     3
+    ],
+    "10": [
+     2,
+     3,
+     2
+    ],
+    "14": [
+     2,
+     2,
+     3
+    ],
+    "18": [
+     2,
+     3
+    ],
+    "22": [
+     2,
+     3
+    ],
+    "25": [
+     2,
+     3
+    ],
+    "28": [
+     2,
+     3
+    ]
+   },
    "files": {
-    "png": "012.png",
-    "pdf": "012.pdf",
-    "musicxml": "012.musicxml"
+    "png": "154.png",
+    "pdf": "154.pdf",
+    "musicxml": "154.musicxml"
+   }
+  },
+  {
+   "no": 155,
+   "title": "변박의 미로",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "29": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 92,
+    "15": 88,
+    "29": 72
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "6/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 425,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     20,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "10": [
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3
+    ],
+    "18": [
+     2,
+     3,
+     2
+    ],
+    "24": [
+     2,
+     2,
+     3
+    ],
+    "28": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "155.png",
+    "pdf": "155.pdf",
+    "musicxml": "155.musicxml"
+   }
+  },
+  {
+   "no": 156,
+   "title": "엇박의 회오리",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "29": "Bb"
+   },
+   "meters": [
+    "7/8",
+    "4/4"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 88,
+    "15": 92,
+    "29": 88,
+    "43": 100
+   },
+   "tags": [
+    "7/8",
+    "4/4",
+    "A♭",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    8,
+    8,
+    6,
+    6,
+    8,
+    6,
+    6
+   ],
+   "lines_original": [
+    8,
+    8,
+    6,
+    6,
+    8,
+    6,
+    6
+   ],
+   "seed": 426,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     6,
+     "4/4"
+    ]
+   ],
+   "subito": [
+    12,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3,
+     2
+    ],
+    "7": [
+     2,
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3,
+     2
+    ],
+    "34": [
+     2,
+     2,
+     3
+    ],
+    "42": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "156.png",
+    "pdf": "156.pdf",
+    "musicxml": "156.musicxml"
+   }
+  },
+  {
+   "no": 157,
+   "title": "아홉 박의 불꽃",
+   "level": "고급",
+   "key": "F",
+   "keyLabel": "F",
+   "tonic": 349.23,
+   "tonicLabel": "F4",
+   "key_changes": {
+    "29": "Bb"
+   },
+   "meters": [
+    "9/8",
+    "5/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 76,
+    "15": 84,
+    "29": 72
+   },
+   "tags": [
+    "9/8",
+    "5/8",
+    "6/8",
+    "F",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 427,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     20,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "17": [
+     2,
+     3
+    ],
+    "21": [
+     2,
+     3
+    ],
+    "26": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "157.png",
+    "pdf": "157.pdf",
+    "musicxml": "157.musicxml"
+   }
+  },
+  {
+   "no": 158,
+   "title": "심연의 파도",
+   "level": "고급",
+   "key": "Gb",
+   "keyLabel": "G♭",
+   "tonic": 369.99,
+   "tonicLabel": "G♭4",
+   "key_changes": {
+    "21": "Db"
+   },
+   "meters": [
+    "12/8",
+    "7/8"
+   ],
+   "bars": 44,
+   "tempos": {
+    "1": 63,
+    "21": 88
+   },
+   "tags": [
+    "12/8",
+    "7/8",
+    "G♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    5,
+    5,
+    5,
+    5,
+    8,
+    8,
+    8
+   ],
+   "lines_original": [
+    5,
+    5,
+    5,
+    5,
+    8,
+    8,
+    8
+   ],
+   "seed": 428,
+   "sections": [
+    [
+     20,
+     "12/8"
+    ],
+    [
+     24,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "8": [
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "16": [
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "23": [
+     2,
+     3,
+     2
+    ],
+    "27": [
+     2,
+     2,
+     3
+    ],
+    "32": [
+     2,
+     3,
+     2
+    ],
+    "38": [
+     2,
+     2,
+     3
+    ],
+    "42": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "158.png",
+    "pdf": "158.pdf",
+    "musicxml": "158.musicxml"
+   }
+  },
+  {
+   "no": 159,
+   "title": "세 박자의 변주",
+   "level": "고급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "3/4",
+    "7/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 92,
+    "15": 96,
+    "29": 88
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "7/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 429,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "3/4"
+    ],
+    [
+     20,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     3
+    ],
+    "10": [
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3
+    ],
+    "34": [
+     2,
+     3,
+     2
+    ],
+    "42": [
+     2,
+     2,
+     3
+    ],
+    "46": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "159.png",
+    "pdf": "159.pdf",
+    "musicxml": "159.musicxml"
+   }
+  },
+  {
+   "no": 160,
+   "title": "최종 챌린지",
+   "level": "고급",
+   "key": "Gb",
+   "keyLabel": "G♭",
+   "tonic": 369.99,
+   "tonicLabel": "G♭4",
+   "key_changes": {
+    "29": "Db"
+   },
+   "meters": [
+    "7/8",
+    "5/8",
+    "4/4"
+   ],
+   "bars": 46,
+   "tempos": {
+    "1": 80,
+    "15": 84,
+    "29": 92
+   },
+   "tags": [
+    "7/8",
+    "5/8",
+    "4/4",
+    "G♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    6,
+    6,
+    6
+   ],
+   "seed": 430,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     18,
+     "4/4"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3,
+     2
+    ],
+    "8": [
+     2,
+     2,
+     3
+    ],
+    "12": [
+     2,
+     3,
+     2
+    ],
+    "16": [
+     2,
+     3
+    ],
+    "22": [
+     2,
+     3
+    ],
+    "26": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "160.png",
+    "pdf": "160.pdf",
+    "musicxml": "160.musicxml"
+   }
+  },
+  {
+   "no": 161,
+   "title": "타오르는 변박",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "29": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "3/4",
+    "7/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 84,
+    "15": 96,
+    "29": 88
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "7/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 631,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "3/4"
+    ],
+    [
+     20,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    15,
+    45
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "12": [
+     2,
+     3
+    ],
+    "32": [
+     2,
+     2,
+     3
+    ],
+    "38": [
+     2,
+     3,
+     2
+    ],
+    "44": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "161.png",
+    "pdf": "161.pdf",
+    "musicxml": "161.musicxml"
+   }
+  },
+  {
+   "no": 162,
+   "title": "엇박의 불꽃",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "12": "Db"
+   },
+   "meters": [
+    "7/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "12": 92,
+    "22": 88,
+    "33": 100
+   },
+   "tags": [
+    "7/8",
+    "4/4",
+    "A♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 632,
+   "sections": [
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "4/4"
+    ],
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "4/4"
+    ]
+   ],
+   "subito": [
+    12,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     3,
+     2
+    ],
+    "10": [
+     2,
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3,
+     2
+    ],
+    "28": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "162.png",
+    "pdf": "162.pdf",
+    "musicxml": "162.musicxml"
+   }
+  },
+  {
+   "no": 163,
+   "title": "조바꿈의 불꽃",
+   "level": "고급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "15": "Eb"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 92,
+    "15": 88,
+    "29": 72
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "6/8",
+    "B♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 633,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     20,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     3
+    ],
+    "13": [
+     2,
+     3
+    ],
+    "18": [
+     2,
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3,
+     2
+    ],
+    "28": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "163.png",
+    "pdf": "163.pdf",
+    "musicxml": "163.musicxml"
+   }
+  },
+  {
+   "no": 164,
+   "title": "불꽃의 도전",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "29": "Ab"
+   },
+   "meters": [
+    "7/8",
+    "5/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "15": 84,
+    "29": 92
+   },
+   "tags": [
+    "7/8",
+    "5/8",
+    "4/4",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 634,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "4/4"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3,
+     2
+    ],
+    "9": [
+     2,
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3,
+     2
+    ],
+    "18": [
+     2,
+     3
+    ],
+    "26": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "164.png",
+    "pdf": "164.pdf",
+    "musicxml": "164.musicxml"
+   }
+  },
+  {
+   "no": 165,
+   "title": "조바꿈의 미로",
+   "level": "고급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "25": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "6/8",
+    "9/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 92,
+    "13": 88,
+    "25": 72,
+    "37": 76
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "6/8",
+    "9/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 635,
+   "sections": [
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "6/8"
+    ],
+    [
+     12,
+     "9/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "10": [
+     2,
+     3
+    ],
+    "14": [
+     2,
+     2,
+     3
+    ],
+    "19": [
+     2,
+     3,
+     2
+    ],
+    "22": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "165.png",
+    "pdf": "165.pdf",
+    "musicxml": "165.musicxml"
+   }
+  },
+  {
+   "no": 166,
+   "title": "엇박의 미로",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "15": "Bb"
+   },
+   "meters": [
+    "7/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 92,
+    "29": 88
+   },
+   "tags": [
+    "7/8",
+    "4/4",
+    "A♭",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 636,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    12,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "3": [
+     2,
+     3,
+     2
+    ],
+    "12": [
+     2,
+     2,
+     3
+    ],
+    "30": [
+     2,
+     3,
+     2
+    ],
+    "34": [
+     2,
+     2,
+     3
+    ],
+    "40": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "166.png",
+    "pdf": "166.pdf",
+    "musicxml": "166.musicxml"
+   }
+  },
+  {
+   "no": 167,
+   "title": "네 가지 박자의 횃불",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "37": "Ab"
+   },
+   "meters": [
+    "9/8",
+    "5/8",
+    "6/8",
+    "7/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 76,
+    "13": 84,
+    "25": 72,
+    "37": 88
+   },
+   "tags": [
+    "9/8",
+    "5/8",
+    "6/8",
+    "7/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 637,
+   "sections": [
+    [
+     12,
+     "9/8"
+    ],
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "6/8"
+    ],
+    [
+     12,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     3
+    ],
+    "22": [
+     2,
+     3
+    ],
+    "39": [
+     2,
+     2,
+     3
+    ],
+    "42": [
+     2,
+     3,
+     2
+    ],
+    "47": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "167.png",
+    "pdf": "167.pdf",
+    "musicxml": "167.musicxml"
+   }
+  },
+  {
+   "no": 168,
+   "title": "아홉 박자의 횃불",
+   "level": "고급",
+   "key": "F",
+   "keyLabel": "F",
+   "tonic": 349.23,
+   "tonicLabel": "F4",
+   "key_changes": {
+    "15": "Bb"
+   },
+   "meters": [
+    "9/8",
+    "5/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 76,
+    "15": 84,
+    "29": 72
+   },
+   "tags": [
+    "9/8",
+    "5/8",
+    "6/8",
+    "F",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 638,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     20,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "20": [
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3
+    ],
+    "28": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "168.png",
+    "pdf": "168.pdf",
+    "musicxml": "168.musicxml"
+   }
+  },
+  {
+   "no": 169,
+   "title": "세 박자의 횃불",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "3/4",
+    "7/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 92,
+    "15": 96,
+    "29": 88
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "7/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 639,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "3/4"
+    ],
+    [
+     20,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     3
+    ],
+    "12": [
+     2,
+     3
+    ],
+    "30": [
+     2,
+     2,
+     3
+    ],
+    "37": [
+     2,
+     3,
+     2
+    ],
+    "40": [
+     2,
+     2,
+     3
+    ],
+    "46": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "169.png",
+    "pdf": "169.pdf",
+    "musicxml": "169.musicxml"
+   }
+  },
+  {
+   "no": 170,
+   "title": "마지막 횃불",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "22": "Db"
+   },
+   "meters": [
+    "7/8",
+    "5/8",
+    "4/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 80,
+    "12": 84,
+    "22": 92,
+    "33": 72
+   },
+   "tags": [
+    "7/8",
+    "5/8",
+    "4/4",
+    "6/8",
+    "E♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 640,
+   "sections": [
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "5/8"
+    ],
+    [
+     11,
+     "4/4"
+    ],
+    [
+     10,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "3": [
+     2,
+     3,
+     2
+    ],
+    "10": [
+     2,
+     2,
+     3
+    ],
+    "15": [
+     2,
+     3
+    ],
+    "21": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "170.png",
+    "pdf": "170.pdf",
+    "musicxml": "170.musicxml"
+   }
+  },
+  {
+   "no": 171,
+   "title": "네 가지 박자의 파도",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "22": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "4/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "12": 88,
+    "22": 92,
+    "33": 69
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "4/4",
+    "6/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 641,
+   "sections": [
+    [
+     11,
+     "5/8"
+    ],
+    [
+     10,
+     "7/8"
+    ],
+    [
+     11,
+     "4/4"
+    ],
+    [
+     10,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    15,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "8": [
+     2,
+     3
+    ],
+    "15": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "171.png",
+    "pdf": "171.pdf",
+    "musicxml": "171.musicxml"
+   }
+  },
+  {
+   "no": 172,
+   "title": "일곱 박자의 파도",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "9/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 76,
+    "29": 84
+   },
+   "tags": [
+    "7/8",
+    "9/8",
+    "5/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 642,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     3,
+     2
+    ],
+    "14": [
+     2,
+     2,
+     3
+    ],
+    "32": [
+     2,
+     3
+    ],
+    "38": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "172.png",
+    "pdf": "172.pdf",
+    "musicxml": "172.musicxml"
+   }
+  },
+  {
+   "no": 173,
+   "title": "아홉 박자의 파도",
+   "level": "고급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "12": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "4/4",
+    "5/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "12": 92,
+    "22": 84,
+    "33": 88
+   },
+   "tags": [
+    "9/8",
+    "4/4",
+    "5/8",
+    "7/8",
+    "B♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 643,
+   "sections": [
+    [
+     11,
+     "9/8"
+    ],
+    [
+     10,
+     "4/4"
+    ],
+    [
+     11,
+     "5/8"
+    ],
+    [
+     10,
+     "7/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "27": [
+     2,
+     3
+    ],
+    "34": [
+     2,
+     3,
+     2
+    ],
+    "38": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "173.png",
+    "pdf": "173.pdf",
+    "musicxml": "173.musicxml"
+   }
+  },
+  {
+   "no": 174,
+   "title": "여섯 박자의 파도",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "9/8",
+    "7/8",
+    "5/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 69,
+    "13": 76,
+    "25": 88,
+    "37": 84
+   },
+   "tags": [
+    "6/8",
+    "9/8",
+    "7/8",
+    "5/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 644,
+   "sections": [
+    [
+     12,
+     "6/8"
+    ],
+    [
+     12,
+     "9/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "30": [
+     2,
+     3,
+     2
+    ],
+    "38": [
+     2,
+     3
+    ],
+    "44": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "174.png",
+    "pdf": "174.pdf",
+    "musicxml": "174.musicxml"
+   }
+  },
+  {
+   "no": 175,
+   "title": "네 박자의 파도",
+   "level": "고급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "15": "Ab"
+   },
+   "meters": [
+    "4/4",
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "15": 88,
+    "29": 69
+   },
+   "tags": [
+    "4/4",
+    "7/8",
+    "6/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 645,
+   "sections": [
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "19": [
+     2,
+     2,
+     3
+    ],
+    "22": [
+     2,
+     3,
+     2
+    ],
+    "28": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "175.png",
+    "pdf": "175.pdf",
+    "musicxml": "175.musicxml"
+   }
+  },
+  {
+   "no": 176,
+   "title": "세 박자의 파도",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "33": "Eb"
+   },
+   "meters": [
+    "3/4",
+    "5/8",
+    "7/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "12": 84,
+    "22": 88,
+    "33": 76
+   },
+   "tags": [
+    "3/4",
+    "5/8",
+    "7/8",
+    "9/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 646,
+   "sections": [
+    [
+     11,
+     "3/4"
+    ],
+    [
+     10,
+     "5/8"
+    ],
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "15": [
+     2,
+     3
+    ],
+    "20": [
+     2,
+     3
+    ],
+    "25": [
+     2,
+     3,
+     2
+    ],
+    "31": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "176.png",
+    "pdf": "176.pdf",
+    "musicxml": "176.musicxml"
+   }
+  },
+  {
+   "no": 177,
+   "title": "다섯 박자의 물결",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "6/8",
+    "7/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 84,
+    "15": 69,
+    "29": 88
+   },
+   "tags": [
+    "5/8",
+    "6/8",
+    "7/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 647,
+   "sections": [
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "6/8"
+    ],
+    [
+     20,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     3
+    ],
+    "9": [
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3
+    ],
+    "33": [
+     2,
+     3,
+     2
+    ],
+    "36": [
+     2,
+     2,
+     3
+    ],
+    "39": [
+     2,
+     3,
+     2
+    ],
+    "43": [
+     2,
+     2,
+     3
+    ],
+    "47": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "177.png",
+    "pdf": "177.pdf",
+    "musicxml": "177.musicxml"
+   }
+  },
+  {
+   "no": 178,
+   "title": "변박의 파도",
+   "level": "고급",
+   "key": "F",
+   "keyLabel": "F",
+   "tonic": 349.23,
+   "tonicLabel": "F4",
+   "key_changes": {
+    "13": "Bb"
+   },
+   "meters": [
+    "7/8",
+    "5/8",
+    "9/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 88,
+    "13": 84,
+    "25": 76,
+    "37": 69
+   },
+   "tags": [
+    "7/8",
+    "5/8",
+    "9/8",
+    "6/8",
+    "F",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 648,
+   "sections": [
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "9/8"
+    ],
+    [
+     12,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     3,
+     2
+    ],
+    "12": [
+     2,
+     2,
+     3
+    ],
+    "18": [
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "178.png",
+    "pdf": "178.pdf",
+    "musicxml": "178.musicxml"
+   }
+  },
+  {
+   "no": 179,
+   "title": "일곱 박자의 물결",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "6/8",
+    "5/8",
+    "4/4"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "12": 69,
+    "22": 84,
+    "33": 92
+   },
+   "tags": [
+    "7/8",
+    "6/8",
+    "5/8",
+    "4/4",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 649,
+   "sections": [
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "6/8"
+    ],
+    [
+     11,
+     "5/8"
+    ],
+    [
+     10,
+     "4/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     2,
+     3
+    ],
+    "11": [
+     2,
+     3,
+     2
+    ],
+    "27": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "179.png",
+    "pdf": "179.pdf",
+    "musicxml": "179.musicxml"
+   }
+  },
+  {
+   "no": 180,
+   "title": "아홉 박자의 물결",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "15": "Db"
+   },
+   "meters": [
+    "9/8",
+    "7/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "15": 88,
+    "29": 84
+   },
+   "tags": [
+    "9/8",
+    "7/8",
+    "5/8",
+    "E♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 650,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     3,
+     2
+    ],
+    "24": [
+     2,
+     2,
+     3
+    ],
+    "27": [
+     2,
+     3,
+     2
+    ],
+    "32": [
+     2,
+     3
+    ],
+    "38": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "180.png",
+    "pdf": "180.pdf",
+    "musicxml": "180.musicxml"
+   }
+  },
+  {
+   "no": 181,
+   "title": "네 가지 박자의 회오리",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "13": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "3/4",
+    "7/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 84,
+    "13": 92,
+    "25": 88,
+    "37": 69
+   },
+   "tags": [
+    "5/8",
+    "3/4",
+    "7/8",
+    "6/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 651,
+   "sections": [
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "3/4"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    15,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     3
+    ],
+    "11": [
+     2,
+     3
+    ],
+    "26": [
+     2,
+     2,
+     3
+    ],
+    "33": [
+     2,
+     3,
+     2
+    ],
+    "36": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "181.png",
+    "pdf": "181.pdf",
+    "musicxml": "181.musicxml"
+   }
+  },
+  {
+   "no": 182,
+   "title": "일곱 박자의 회오리",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "22": "Db"
+   },
+   "meters": [
+    "7/8",
+    "9/8",
+    "4/4",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "12": 76,
+    "22": 92,
+    "33": 84
+   },
+   "tags": [
+    "7/8",
+    "9/8",
+    "4/4",
+    "5/8",
+    "A♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 652,
+   "sections": [
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "9/8"
+    ],
+    [
+     11,
+     "4/4"
+    ],
+    [
+     10,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    12,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3,
+     2
+    ],
+    "9": [
+     2,
+     2,
+     3
+    ],
+    "34": [
+     2,
+     3
+    ],
+    "39": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "182.png",
+    "pdf": "182.pdf",
+    "musicxml": "182.musicxml"
+   }
+  },
+  {
+   "no": 183,
+   "title": "아홉 박자의 회오리",
+   "level": "고급",
+   "key": "Bb",
+   "keyLabel": "B♭",
+   "tonic": 466.16,
+   "tonicLabel": "B♭4",
+   "key_changes": {
+    "15": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "5/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "15": 84,
+    "29": 88
+   },
+   "tags": [
+    "9/8",
+    "5/8",
+    "7/8",
+    "B♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 653,
+   "sections": [
+    [
+     14,
+     "9/8"
+    ],
+    [
+     14,
+     "5/8"
+    ],
+    [
+     14,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "19": [
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3
+    ],
+    "30": [
+     2,
+     2,
+     3
+    ],
+    "35": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "183.png",
+    "pdf": "183.pdf",
+    "musicxml": "183.musicxml"
+   }
+  },
+  {
+   "no": 184,
+   "title": "여섯 박자의 회오리",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "6/8",
+    "7/8",
+    "9/8",
+    "5/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 69,
+    "13": 88,
+    "25": 76,
+    "37": 84
+   },
+   "tags": [
+    "6/8",
+    "7/8",
+    "9/8",
+    "5/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 654,
+   "sections": [
+    [
+     12,
+     "6/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "9/8"
+    ],
+    [
+     12,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     3,
+     2
+    ],
+    "22": [
+     2,
+     2,
+     3
+    ],
+    "38": [
+     2,
+     3
+    ],
+    "44": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "184.png",
+    "pdf": "184.pdf",
+    "musicxml": "184.musicxml"
+   }
+  },
+  {
+   "no": 185,
+   "title": "네 박자의 회오리",
+   "level": "고급",
+   "key": "Db",
+   "keyLabel": "D♭",
+   "tonic": 277.18,
+   "tonicLabel": "D♭4",
+   "key_changes": {
+    "12": "Ab"
+   },
+   "meters": [
+    "4/4",
+    "7/8",
+    "6/8",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "12": 88,
+    "22": 69,
+    "33": 76
+   },
+   "tags": [
+    "4/4",
+    "7/8",
+    "6/8",
+    "9/8",
+    "D♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 655,
+   "sections": [
+    [
+     11,
+     "4/4"
+    ],
+    [
+     10,
+     "7/8"
+    ],
+    [
+     11,
+     "6/8"
+    ],
+    [
+     10,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "15": [
+     2,
+     2,
+     3
+    ],
+    "21": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "185.png",
+    "pdf": "185.pdf",
+    "musicxml": "185.musicxml"
+   }
+  },
+  {
+   "no": 186,
+   "title": "다섯 박자의 회오리",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "5/8",
+    "6/8",
+    "7/8",
+    "3/4"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 84,
+    "13": 69,
+    "25": 88,
+    "37": 92
+   },
+   "tags": [
+    "5/8",
+    "6/8",
+    "7/8",
+    "3/4",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 656,
+   "sections": [
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "6/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "3/4"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     3
+    ],
+    "12": [
+     2,
+     3
+    ],
+    "29": [
+     2,
+     3,
+     2
+    ],
+    "34": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "186.png",
+    "pdf": "186.pdf",
+    "musicxml": "186.musicxml"
+   }
+  },
+  {
+   "no": 187,
+   "title": "일곱 박자의 도전",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "15": "Bb"
+   },
+   "meters": [
+    "7/8",
+    "4/4",
+    "9/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "15": 92,
+    "29": 76
+   },
+   "tags": [
+    "7/8",
+    "4/4",
+    "9/8",
+    "E♭",
+    "B♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 657,
+   "sections": [
+    [
+     14,
+     "7/8"
+    ],
+    [
+     14,
+     "4/4"
+    ],
+    [
+     14,
+     "9/8"
+    ]
+   ],
+   "subito": [
+    12,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     2,
+     3
+    ],
+    "14": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "187.png",
+    "pdf": "187.pdf",
+    "musicxml": "187.musicxml"
+   }
+  },
+  {
+   "no": 188,
+   "title": "아홉 박자의 도전",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "9/8",
+    "5/8",
+    "7/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "12": 84,
+    "22": 88,
+    "33": 69
+   },
+   "tags": [
+    "9/8",
+    "5/8",
+    "7/8",
+    "6/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 658,
+   "sections": [
+    [
+     11,
+     "9/8"
+    ],
+    [
+     10,
+     "5/8"
+    ],
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "15": [
+     2,
+     3
+    ],
+    "23": [
+     2,
+     2,
+     3
+    ],
+    "28": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "188.png",
+    "pdf": "188.pdf",
+    "musicxml": "188.musicxml"
+   }
+  },
+  {
+   "no": 189,
+   "title": "일곱·다섯의 도전",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "22": "Eb"
+   },
+   "meters": [
+    "7/8",
+    "4/4",
+    "5/8",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "12": 92,
+    "22": 84,
+    "33": 69
+   },
+   "tags": [
+    "7/8",
+    "4/4",
+    "5/8",
+    "6/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 659,
+   "sections": [
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "4/4"
+    ],
+    [
+     11,
+     "5/8"
+    ],
+    [
+     10,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     2,
+     3
+    ],
+    "8": [
+     2,
+     3,
+     2
+    ],
+    "25": [
+     2,
+     3
+    ],
+    "31": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "189.png",
+    "pdf": "189.pdf",
+    "musicxml": "189.musicxml"
+   }
+  },
+  {
+   "no": 190,
+   "title": "네 가지 박자의 도전",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "37": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "6/8",
+    "9/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 84,
+    "13": 88,
+    "25": 69,
+    "37": 76
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "6/8",
+    "9/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 660,
+   "sections": [
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "6/8"
+    ],
+    [
+     12,
+     "9/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "11": [
+     2,
+     3
+    ],
+    "17": [
+     2,
+     3,
+     2
+    ],
+    "22": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "190.png",
+    "pdf": "190.pdf",
+    "musicxml": "190.musicxml"
+   }
+  },
+  {
+   "no": 191,
+   "title": "네 가지 박자의 정점",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "22": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "4/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 84,
+    "12": 88,
+    "22": 92,
+    "33": 69
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "4/4",
+    "6/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 661,
+   "sections": [
+    [
+     11,
+     "5/8"
+    ],
+    [
+     10,
+     "7/8"
+    ],
+    [
+     11,
+     "4/4"
+    ],
+    [
+     10,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    15,
+    38
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3
+    ],
+    "9": [
+     2,
+     3
+    ],
+    "17": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "191.png",
+    "pdf": "191.pdf",
+    "musicxml": "191.musicxml"
+   }
+  },
+  {
+   "no": 192,
+   "title": "일곱 박자의 정점",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {},
+   "meters": [
+    "7/8",
+    "9/8",
+    "5/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 88,
+    "13": 76,
+    "25": 84,
+    "37": 69
+   },
+   "tags": [
+    "7/8",
+    "9/8",
+    "5/8",
+    "6/8",
+    "A♭",
+    "변박"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 662,
+   "sections": [
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "9/8"
+    ],
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "6/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "4": [
+     2,
+     3,
+     2
+    ],
+    "10": [
+     2,
+     2,
+     3
+    ],
+    "30": [
+     2,
+     3
+    ],
+    "35": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "192.png",
+    "pdf": "192.pdf",
+    "musicxml": "192.musicxml"
+   }
+  },
+  {
+   "no": 193,
+   "title": "아홉 박자의 정점",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "12": "Db"
+   },
+   "meters": [
+    "9/8",
+    "4/4",
+    "7/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 76,
+    "12": 92,
+    "22": 88,
+    "33": 84
+   },
+   "tags": [
+    "9/8",
+    "4/4",
+    "7/8",
+    "5/8",
+    "E♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 663,
+   "sections": [
+    [
+     11,
+     "9/8"
+    ],
+    [
+     10,
+     "4/4"
+    ],
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    16,
+    38
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "27": [
+     2,
+     2,
+     3
+    ],
+    "31": [
+     2,
+     3,
+     2
+    ],
+    "36": [
+     2,
+     3
+    ],
+    "39": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "193.png",
+    "pdf": "193.pdf",
+    "musicxml": "193.musicxml"
+   }
+  },
+  {
+   "no": 194,
+   "title": "여섯 박자의 정점",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "37": "Eb"
+   },
+   "meters": [
+    "6/8",
+    "5/8",
+    "7/8",
+    "9/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 69,
+    "13": 84,
+    "25": 88,
+    "37": 76
+   },
+   "tags": [
+    "6/8",
+    "5/8",
+    "7/8",
+    "9/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 664,
+   "sections": [
+    [
+     12,
+     "6/8"
+    ],
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "9/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "16": [
+     2,
+     3
+    ],
+    "19": [
+     2,
+     3
+    ],
+    "24": [
+     2,
+     3
+    ],
+    "30": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "194.png",
+    "pdf": "194.pdf",
+    "musicxml": "194.musicxml"
+   }
+  },
+  {
+   "no": 195,
+   "title": "네 박자의 정점",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {},
+   "meters": [
+    "4/4",
+    "6/8",
+    "5/8",
+    "7/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "12": 69,
+    "22": 84,
+    "33": 88
+   },
+   "tags": [
+    "4/4",
+    "6/8",
+    "5/8",
+    "7/8",
+    "E♭",
+    "변박"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 665,
+   "sections": [
+    [
+     11,
+     "4/4"
+    ],
+    [
+     10,
+     "6/8"
+    ],
+    [
+     11,
+     "5/8"
+    ],
+    [
+     10,
+     "7/8"
+    ]
+   ],
+   "subito": [],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "25": [
+     2,
+     3
+    ],
+    "31": [
+     2,
+     3
+    ],
+    "35": [
+     2,
+     2,
+     3
+    ],
+    "39": [
+     2,
+     3,
+     2
+    ]
+   },
+   "files": {
+    "png": "195.png",
+    "pdf": "195.pdf",
+    "musicxml": "195.musicxml"
+   }
+  },
+  {
+   "no": 196,
+   "title": "변박의 정점",
+   "level": "고급",
+   "key": "Gb",
+   "keyLabel": "G♭",
+   "tonic": 369.99,
+   "tonicLabel": "G♭4",
+   "key_changes": {
+    "13": "Db"
+   },
+   "meters": [
+    "7/8",
+    "5/8",
+    "9/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 80,
+    "13": 84,
+    "25": 76,
+    "37": 69
+   },
+   "tags": [
+    "7/8",
+    "5/8",
+    "9/8",
+    "6/8",
+    "G♭",
+    "D♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 666,
+   "sections": [
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "9/8"
+    ],
+    [
+     12,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "6": [
+     2,
+     3,
+     2
+    ],
+    "11": [
+     2,
+     2,
+     3
+    ],
+    "16": [
+     2,
+     3
+    ],
+    "22": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "196.png",
+    "pdf": "196.pdf",
+    "musicxml": "196.musicxml"
+   }
+  },
+  {
+   "no": 197,
+   "title": "올림표의 첫걸음",
+   "level": "고급",
+   "key": "G",
+   "keyLabel": "G",
+   "tonic": 392.0,
+   "tonicLabel": "G4",
+   "key_changes": {
+    "22": "D"
+   },
+   "meters": [
+    "4/4",
+    "3/4",
+    "6/8",
+    "5/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 92,
+    "12": 92,
+    "22": 69,
+    "33": 84
+   },
+   "tags": [
+    "4/4",
+    "3/4",
+    "6/8",
+    "5/8",
+    "G",
+    "D",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 667,
+   "sections": [
+    [
+     11,
+     "4/4"
+    ],
+    [
+     10,
+     "3/4"
+    ],
+    [
+     11,
+     "6/8"
+    ],
+    [
+     10,
+     "5/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "38": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "197.png",
+    "pdf": "197.pdf",
+    "musicxml": "197.musicxml"
+   }
+  },
+  {
+   "no": 198,
+   "title": "올림표의 두 번째 걸음",
+   "level": "고급",
+   "key": "D",
+   "keyLabel": "D",
+   "tonic": 293.66,
+   "tonicLabel": "D4",
+   "key_changes": {
+    "22": "G"
+   },
+   "meters": [
+    "7/8",
+    "5/8",
+    "4/4",
+    "6/8"
+   ],
+   "bars": 42,
+   "tempos": {
+    "1": 88,
+    "12": 84,
+    "22": 92,
+    "33": 69
+   },
+   "tags": [
+    "7/8",
+    "5/8",
+    "4/4",
+    "6/8",
+    "D",
+    "G",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "lines_original": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "seed": 668,
+   "sections": [
+    [
+     11,
+     "7/8"
+    ],
+    [
+     10,
+     "5/8"
+    ],
+    [
+     11,
+     "4/4"
+    ],
+    [
+     10,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    14,
+    36
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     3,
+     2
+    ],
+    "8": [
+     2,
+     2,
+     3
+    ],
+    "13": [
+     2,
+     3
+    ],
+    "19": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "198.png",
+    "pdf": "198.pdf",
+    "musicxml": "198.musicxml"
+   }
+  },
+  {
+   "no": 199,
+   "title": "아홉·일곱의 정점",
+   "level": "고급",
+   "key": "Ab",
+   "keyLabel": "A♭",
+   "tonic": 415.3,
+   "tonicLabel": "A♭4",
+   "key_changes": {
+    "25": "Eb"
+   },
+   "meters": [
+    "9/8",
+    "7/8",
+    "5/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 76,
+    "13": 88,
+    "25": 84,
+    "37": 69
+   },
+   "tags": [
+    "9/8",
+    "7/8",
+    "5/8",
+    "6/8",
+    "A♭",
+    "E♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 669,
+   "sections": [
+    [
+     12,
+     "9/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "7/8": [
+     3,
+     2,
+     2
+    ],
+    "5/8": [
+     3,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "18": [
+     2,
+     2,
+     3
+    ],
+    "25": [
+     2,
+     3
+    ],
+    "30": [
+     2,
+     3
+    ],
+    "36": [
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "199.png",
+    "pdf": "199.pdf",
+    "musicxml": "199.musicxml"
+   }
+  },
+  {
+   "no": 200,
+   "title": "200곡의 정점",
+   "level": "고급",
+   "key": "Eb",
+   "keyLabel": "E♭",
+   "tonic": 311.13,
+   "tonicLabel": "E♭4",
+   "key_changes": {
+    "37": "Ab"
+   },
+   "meters": [
+    "5/8",
+    "7/8",
+    "9/8",
+    "6/8"
+   ],
+   "bars": 48,
+   "tempos": {
+    "1": 84,
+    "13": 88,
+    "25": 76,
+    "37": 69
+   },
+   "tags": [
+    "5/8",
+    "7/8",
+    "9/8",
+    "6/8",
+    "E♭",
+    "A♭",
+    "변박",
+    "조바꿈"
+   ],
+   "lines": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "lines_original": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   "seed": 670,
+   "sections": [
+    [
+     12,
+     "5/8"
+    ],
+    [
+     12,
+     "7/8"
+    ],
+    [
+     12,
+     "9/8"
+    ],
+    [
+     12,
+     "6/8"
+    ]
+   ],
+   "subito": [
+    18,
+    40
+   ],
+   "grouping": {
+    "5/8": [
+     3,
+     2
+    ],
+    "7/8": [
+     3,
+     2,
+     2
+    ]
+   },
+   "grouping_by_measure": {
+    "5": [
+     2,
+     3
+    ],
+    "8": [
+     2,
+     3
+    ],
+    "11": [
+     2,
+     3
+    ],
+    "14": [
+     2,
+     2,
+     3
+    ],
+    "18": [
+     2,
+     3,
+     2
+    ],
+    "24": [
+     2,
+     2,
+     3
+    ]
+   },
+   "files": {
+    "png": "200.png",
+    "pdf": "200.pdf",
+    "musicxml": "200.musicxml"
    }
   }
  ]

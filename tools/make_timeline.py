@@ -2,8 +2,15 @@
 # -*- coding: utf-8 -*-
 """MusicXML -> 재생 타임라인 JSON 변환기 (해금 초견 프로 오디오 기능용).
 gen_scores.py가 만든 MusicXML(단일 파트, divisions=12)을 읽어
-피아노 가이드 재생·메트로놈·예비박·A-B 루프·블라인드 모드에 필요한
-타임라인을 만든다. 장식음(grace)은 재생에서 제외하고, 타이(tie)는 합친다.
+피아노 가이드 재생·메트로놈·예비박·A-B 루프·실전 테스트에 필요한
+타임라인을 만든다.
+
+- 타이(tie): 마디를 넘어가는 붙임줄도 하나의 음으로 합친다. 예전에는
+  pending_tie를 마디마다 초기화해서 마디 경계의 이어지는 음을 다시
+  때렸다(200곡 978건). 이제 곡 단위로 유지하고, 같은 음정이면서 앞 음의
+  끝과 정확히 맞닿을 때만 합친다(화음의 동시 타이도 midi별로 처리).
+- 장식음(<grace/>): 재생에서 빼지 않고 본음표 바로 앞의 선행 타격으로
+  타임라인에 넣는다('grace': true). 본음표 시작을 넘지 않게 배치한다.
 """
 import json, math, os, re, sys
 import xml.etree.ElementTree as ET
@@ -33,13 +40,32 @@ def load_piece_groupings(scores_dir):
     except (OSError, ValueError, KeyError, TypeError):
         return {}
 
+
+def load_piece_measure_groupings(scores_dir):
+    """pieces.json -> {곡번호: {마디: [...]}} (혼합 묶음 마디만, 없으면 {}).
+    4단계: 101~200곡의 마디별 혼합 묶음(grouping_by_measure)."""
+    try:
+        with open(os.path.join(scores_dir, "pieces.json"), encoding="utf-8") as f:
+            data = json.load(f)
+        arr = data if isinstance(data, list) else data.get("pieces", [])
+        out = {}
+        for p in arr:
+            g = p.get("grouping_by_measure") or {}
+            if g:
+                out[int(p["no"])] = {int(k): list(v)
+                                     for k, v in g.items()}
+        return out
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+
 def freq_of(midi):
     return round(440.0 * (2 ** ((midi - 69) / 12.0)), 2)
 
-def parse_file(path, piece_grouping=None):
+def parse_file(path, piece_grouping=None, piece_measure_grouping=None):
     grouping = dict(GROUPING_DEFAULT)
     if piece_grouping:
         grouping.update(piece_grouping)
+    measure_grouping = piece_measure_grouping or {}
     tree = ET.parse(path)
     root = tree.getroot()
     part = root.find('part')
@@ -54,6 +80,13 @@ def parse_file(path, piece_grouping=None):
     # 일단 '쿼터박' 단위로 누적하고, 나중에 초로 변환한다.
     # 복합박자(6/8 등)는 점4분음표가 한 박이므로, 그 마디의 박 길이는 1.5 쿼터박.
     beat_pos_q = 0.0    # 쿼터박 기준 누적 위치
+    # 타이는 마디를 넘어갈 수 있으므로 곡 단위로 유지한다.
+    # midi -> notes 리스트 인덱스 (화음의 동시 타이도 음정별로 따로 합친다).
+    pending_ties = {}
+    ties_merged = 0
+    # 장식음: 본음표 인덱스 -> [{midi, freq}] (본음표 바로 앞에 붙여 재생)
+    pending_graces = []
+    graces = {}
     for mi, m in enumerate(measures, 1):
         # attributes: divisions / time
         attrs = m.find('attributes')
@@ -83,7 +116,6 @@ def parse_file(path, piece_grouping=None):
         beat_q = 1.5 if cur_unit == 'dotted-quarter' else 1.0
         m_start_q = beat_pos_q
         pos_q = m_start_q
-        pending_tie = None   # 합칠 타이 음 (notes 리스트의 인덱스)
         for child in m:
             if child.tag == 'note':
                 note = child
@@ -94,6 +126,14 @@ def parse_file(path, piece_grouping=None):
                 dur = int(dur_el.text) if dur_el is not None else 0
                 dur_q = dur / divisions if divisions else 0
                 if is_grace:
+                    # 장식음은 박 위치를 차지하지 않는다. 다음 본음표 앞에
+                    # 선행 타격으로 붙이려고 모아 둔다.
+                    gp = note.find('pitch')
+                    if gp is not None:
+                        g_alter = gp.find('alter')
+                        g_alter_v = int(g_alter.text) if g_alter is not None else 0
+                        g_midi = 12 * (int(gp.find('octave').text) + 1) + STEP[gp.find('step').text] + g_alter_v
+                        pending_graces.append({'midi': g_midi, 'freq': freq_of(g_midi)})
                     continue
                 if is_rest:
                     if not is_chord:
@@ -107,23 +147,30 @@ def parse_file(path, piece_grouping=None):
                 midi = 12 * (octv + 1) + STEP[step] + alter
                 tie_types = [t.get('type') for t in note.findall('tie')]
                 start_q = pos_q if not is_chord else (notes[-1]['start_q'] if notes else pos_q)
-                if 'stop' in tie_types and pending_tie is not None:
-                    # 앞 음에 이어 붙인다 (같은 음정인 경우만 합침)
-                    prev = notes[pending_tie]
-                    if prev['midi'] == midi:
+                merged = False
+                if 'stop' in tie_types and midi in pending_ties:
+                    # 앞 음에 이어 붙인다. 같은 음정이면서 앞 음의 끝과
+                    # 정확히 맞닿을 때만 합친다(마디를 넘어가도 유지).
+                    prev = notes[pending_ties[midi]]
+                    if abs(prev['start_q'] + prev['dur_q'] - start_q) < 1e-6:
                         prev['dur_q'] += dur_q
-                        if 'start' in tie_types:
-                            pass  # 계속 이어짐
-                        else:
-                            pending_tie = None
-                    else:
-                        pending_tie = None
-                else:
+                        merged = True
+                        ties_merged += 1
+                        if 'start' not in tie_types:
+                            del pending_ties[midi]   # 타이 사슬 끝
+                        pending_graces = []
+                if not merged:
+                    if 'stop' in tie_types and midi in pending_ties:
+                        # 붙임줄 표시가 있지만 앞 음과 이어지지 않는다: 새 음
+                        del pending_ties[midi]
                     rec = {'m': mi, 'midi': midi, 'freq': freq_of(midi),
                            'start_q': start_q, 'dur_q': dur_q, 'beat_unit': cur_unit}
                     notes.append(rec)
+                    if pending_graces:
+                        graces[len(notes) - 1] = pending_graces
+                        pending_graces = []
                     if 'start' in tie_types:
-                        pending_tie = len(notes) - 1
+                        pending_ties[midi] = len(notes) - 1
                 if not is_chord:
                     pos_q += dur_q
             elif child.tag == 'forward':
@@ -189,6 +236,24 @@ def parse_file(path, piece_grouping=None):
         e = q_to_sec2(n['start_q'] + n['dur_q'])
         out_notes[i]['start'] = round(s, 3)
         out_notes[i]['dur'] = round(max(0.05, e - s), 3)
+    # ---- 장식음: 본음표 시작 바로 앞에 선행 타격으로 넣는다 ----
+    # 본음표 1개당 장식음 0.07초, 최대 0.24초. 본음표 시작을 넘지 않게 한다.
+    grace_out = []
+    for gi, glist in graces.items():
+        s = q_to_sec2(notes[gi]['start_q'])
+        n = len(glist)
+        step = min(0.24, 0.07 * n) / n
+        base = max(0.0, s - step * n)
+        for j, g in enumerate(glist):
+            gs = min(base + j * step, max(0.0, s - 0.02))
+            grace_out.append({
+                'm': notes[gi]['m'], 'midi': g['midi'], 'freq': g['freq'],
+                'start': round(gs, 3), 'dur': round(max(0.04, step), 3),
+                'grace': True,
+            })
+    all_notes = out_notes + grace_out
+    # 같은 시각이면 본음표가 먼저, 장식음이 그 앞에 오도록 정렬한다.
+    all_notes.sort(key=lambda x: (x['start'], 0 if not x.get('grace') else 1))
     total_sec = round(q_to_sec2(total_q), 2)
     # 마디별 시작 시간 (박자·템포는 직전 마디 것을 이어받는다)
     # 5/8·7/8 마디에는 grouping(8분음표 묶음, 예: [3, 2])도 함께 넣어
@@ -209,7 +274,12 @@ def parse_file(path, piece_grouping=None):
             'bpm': last_tp['bpm'], 'unit': last_tp['unit'],
         }
         meter_label = f"{last_mt['beats']}/{last_mt['beat_type']}"
-        if meter_label in grouping:
+        # 4단계: 마디별 혼합 묶음이 있으면 그것을 먼저 쓴다. 없으면
+        # 곡별 기본 묶음을 쓴다(5/8·7/8). 12/8 기본 묶음(3+3+3+3)은
+        # 점4분음표 클릭과 같아 따로 넣지 않는다.
+        if mi in measure_grouping:
+            entry['grouping'] = list(measure_grouping[mi])
+        elif meter_label in grouping:
             entry['grouping'] = list(grouping[meter_label])
         measure_starts.append(entry)
     # 메트로놈 클릭 타임라인 (박 단위).
@@ -223,7 +293,19 @@ def parse_file(path, piece_grouping=None):
     clicks = []
     for ms in measure_starts:
         meter_label = f"{ms['beats']}/{ms['beat_type']}"
-        if ms['unit'] == 'dotted-quarter':
+        # 4단계: 마디에 grouping이 있으면(혼합 묶음 마디, 또는 5/8·7/8
+        # 기본 묶음 마디) 8분음표 단위로 그룹 첫 박을 계산한다. 12/8 혼합
+        # 묶음도 여기서 처리한다(점4분음표 클릭이 아니라 묶음 경계 클릭).
+        # 8분음표 1개 = 0.5 쿼터박. 첫 그룹은 강(2), 나머지는 중강(1).
+        if 'grouping' in ms:
+            groups = ms['grouping']
+            offsets_q, levels = [], []
+            pos = 0.0
+            for gi, g in enumerate(groups):
+                offsets_q.append(pos)
+                levels.append(2 if gi == 0 else 1)
+                pos += g * 0.5
+        elif ms['unit'] == 'dotted-quarter':
             n = int(round((ms['beats'] * (4.0 / ms['beat_type'])) / 1.5))
             offsets_q = [k * 1.5 for k in range(n)]
             levels = [2] + [1] * (n - 1)
@@ -262,7 +344,9 @@ def parse_file(path, piece_grouping=None):
                       if any(f"{ms['beats']}/{ms['beat_type']}" == k
                              for ms in measure_starts)},
         'measure_starts': measure_starts,
-        'notes': out_notes,
+        'notes': all_notes,
+        'ties_merged': ties_merged,
+        'graces': len(grace_out),
         'clicks': clicks,
         'count_in': {'beats': count_in_beats, 'click_sec': count_in_click_sec,
                      'first_bpm': first['bpm'], 'first_unit': first['unit']},
@@ -271,18 +355,22 @@ def parse_file(path, piece_grouping=None):
 def main():
     scores_dir = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/workspace/haegeum-sightreading-pro/scores')
     piece_groupings = load_piece_groupings(scores_dir)
+    piece_measure_groupings = load_piece_measure_groupings(scores_dir)
     made = []
     for name in sorted(os.listdir(scores_dir)):
         if not name.endswith('.musicxml'):
             continue
         no = int(name[:3])
         data = parse_file(os.path.join(scores_dir, name),
-                          piece_grouping=piece_groupings.get(no))
+                          piece_grouping=piece_groupings.get(no),
+                          piece_measure_grouping=piece_measure_groupings.get(no))
         out = os.path.join(scores_dir, f'{no:03d}.timeline.json')
         with open(out, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
         made.append((no, len(data['notes']), data['total_sec'], data['count_in']))
-        print(f"{no:03d}: 음 {len(data['notes'])}개, 총 {data['total_sec']}초, 예비박 {data['count_in']['beats']}박 x {data['count_in']['click_sec']}초, 템포 {data['tempos']}")
+        print(f"{no:03d}: 음 {len(data['notes'])}개(장식음 {data['graces']}), "
+              f"타이 합침 {data['ties_merged']}, 총 {data['total_sec']}초, "
+              f"예비박 {data['count_in']['beats']}박 x {data['count_in']['click_sec']}초")
     print('완료:', len(made), '곡')
 
 if __name__ == '__main__':

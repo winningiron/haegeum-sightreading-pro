@@ -15,6 +15,9 @@ PNG 좌표(분수, 0..1)로 변환한 measure-boxes/NNN.json 을 만든다.
     공식 계산값이 일치한다.
   - <use>·<defs> 글리프, translate/scale/rotate, 중첩 <svg> viewBox를 모두
     처리한다. visibility:hidden placeholder 와 배경 rect(100%)는 제외한다.
+  - 각 단(system)의 첫 마디는 x0를 음자리표·조표·박자표·마디번호가 아니라
+    첫 음표/쉼표 바로 앞에서 시작한다. (하이라이트가 클레프 위에서 켜지던
+    문제 수정) 첫 음표/쉼표 그룹의 잉크 왼쪽에서 4px 앞을 x0로 쓴다.
 
 사용법: python3 tools/extract_measure_boxes.py [--verify-only]
   --verify-only: JSON 재생성 없이 /tmp/verify_001.png, /tmp/verify_009.png 만
@@ -311,9 +314,27 @@ def extract(no):
     # 조상 transform 을 누적하면서 한 번만 순회한다. ex.bbox(el, IDENT) 를
     # 마디에 직접 호출하면 page-margin/system/definition-scale 변환이 빠져
     # 좌표가 틀리므로, 반드시 누적 transform 을 넘겨야 한다.
-    boxes = []          # (bbox_outer, sys_idx)
+    boxes = []          # (bbox_outer, sys_idx, staff_x, content_x0)
     staff_tops = {}     # sys_idx -> 첫 staff 첫 path 의 상단 y (바깥 좌표)
     systems_seen = []
+
+    # 첫 음표/쉼표 그룹의 잉크 왼쪽 x (바깥 좌표). 없으면 None.
+    # 음자리표(clef)·조표(keySig)·박자표(meterSig)·마디번호(mNum)·tempo 같은
+    # 표기는 세지 않는다.
+    CONTENT_CLASSES = ("note", "rest", "mRest", "chord")
+
+    def content_x(el, t_acc):
+        t_here = compose(t_acc, parse_transform(el.attrib.get("transform", "")))
+        cls = el.attrib.get("class", "").split()
+        if el.tag == NS + "g" and any(c in CONTENT_CLASSES for c in cls):
+            b = ex.bbox(el, t_acc)
+            return b[0] if b else None
+        out = None
+        for ch in el:
+            x = content_x(ch, t_here)
+            if x is not None and (out is None or x < out):
+                out = x
+        return out
 
     def walk(el, t_acc):
         # 이 요소의 자식들에게 적용될 누적 transform
@@ -343,7 +364,10 @@ def extract(no):
                             sxx = (bb[0], bb[2])
                         break
                     break
-            boxes.append((b, sys_idx, sxx))
+            # 단의 첫 마디면 첫 음표/쉼표 x를 따로 기록한다
+            first_of_system = not boxes or boxes[-1][1] != sys_idx
+            cx = content_x(el, t_acc) if first_of_system else None
+            boxes.append((b, sys_idx, sxx, cx))
             # staff 최상단: 마디 안 첫 staff 그룹의 첫 path 상단.
             # (walk가 마디에서 return하므로 여기서 함께 처리해야 한다.)
             if sys_idx not in staff_tops and sxx is not None:
@@ -363,8 +387,12 @@ def extract(no):
 
     walk(root, IDENT)
     out_boxes = []
-    for (b, si, sxx) in boxes:
+    # 첫 마디 x0를 첫 음표/쉼표 앞으로 당길 때 두는 여백(약 4px)
+    CONTENT_PAD = 0.0018
+    for (b, si, sxx, cx) in boxes:
         x0 = (b[0] * ZOOM + OFF_X) / PNG_W
+        if cx is not None:
+            x0 = (cx * ZOOM + OFF_X) / PNG_W - CONTENT_PAD
         y0 = (b[1] * ZOOM + OFF_Y) / PNG_H
         x1 = (b[2] * ZOOM + OFF_X) / PNG_W
         y1 = (b[3] * ZOOM + OFF_Y) / PNG_H
@@ -378,6 +406,9 @@ def extract(no):
             # 겹치므로, 클릭은 오선 자체 구간으로만 판정한다 (겹침 없음).
             box["sx0"] = round(max(0.0, (sxx[0] * ZOOM + OFF_X) / PNG_W), 4)
             box["sx1"] = round(min(1.0, (sxx[1] * ZOOM + OFF_X) / PNG_W), 4)
+        if cx is not None and box["x0"] >= box["x1"]:
+            # 안전장치: 당긴 값이 이상하면 원래 박스 왼쪽을 쓴다
+            box["x0"] = round(max(0.0, (b[0] * ZOOM + OFF_X) / PNG_W), 4)
         out_boxes.append(box)
     staff_png = [round((staff_tops[i] * ZOOM + OFF_Y), 1) if i in staff_tops else None
                  for i in range(len(systems_seen))]
@@ -387,6 +418,8 @@ def extract(no):
 def main():
     verify_only = "--verify-only" in sys.argv
     pieces = json.load(open(os.path.join(BASE, "scores", "pieces.json"), encoding="utf-8"))
+    if isinstance(pieces, dict):  # version 5부터 {"version": 5, "pieces": [...]} 형태
+        pieces = pieces["pieces"]
     expected = {p["no"]: p["bars"] for p in pieces}
     if not verify_only:
         os.makedirs(OUTDIR, exist_ok=True)

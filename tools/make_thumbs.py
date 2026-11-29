@@ -26,7 +26,8 @@ PAD_BOT = 22  # 아래 여백: 다이내믹(mp 등)이 잘리지 않게
 
 def main():
     os.makedirs(OUTDIR, exist_ok=True)
-    for no in range(1, 13):
+    # 200곡 격상(2단계): 하드코드 range(1, 13) → 1~200.
+    for no in range(1, 201):
         pad = "%03d" % no
         boxes = json.load(open(os.path.join(BOXDIR, pad + ".json"), encoding="utf-8"))["boxes"]
         first3 = boxes[:3]

@@ -1,0 +1,6024 @@
+{
+ "totals": {
+  "slur_total": 5906,
+  "uniform_total": 5093,
+  "uniform_bad": 0,
+  "mixed_total": 813,
+  "mixed_bad": 0,
+  "unjudged": 0,
+  "stemless": 0,
+  "mordent_total": 1324,
+  "mordent_bad": 0,
+  "trill_total": 50,
+  "trill_bad": 0,
+  "artic_total": 3948,
+  "artic_bad": 0,
+  "tie_total": 1116,
+  "tie_bad_both": 0,
+  "tie_ok_one": 0,
+  "hairpin_total": 519,
+  "hairpin_empty": 0
+ },
+ "pieces": [
+  {
+   "no": 1,
+   "slur_total": 12,
+   "uniform_total": 10,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 2,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 0,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 2,
+   "slur_total": 8,
+   "uniform_total": 6,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 0,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 3,
+   "slur_total": 18,
+   "uniform_total": 14,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 0,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 4,
+   "slur_total": 18,
+   "uniform_total": 13,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 0,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 5,
+   "slur_total": 24,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 6,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 6,
+   "slur_total": 15,
+   "uniform_total": 13,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 1,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 4,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 7,
+   "slur_total": 25,
+   "uniform_total": 21,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 9,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 8,
+   "slur_total": 33,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 13,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 9,
+   "slur_total": 17,
+   "uniform_total": 17,
+   "uniform_bad": [],
+   "mixed_total": 0,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 3,
+    "bad": []
+   },
+   "tie": {
+    "total": 10,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 10,
+   "slur_total": 21,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 1,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 4,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 11,
+   "slur_total": 27,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 9,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 12,
+   "slur_total": 17,
+   "uniform_total": 10,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 9,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 13,
+   "slur_total": 26,
+   "uniform_total": 22,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 7,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 14,
+   "slur_total": 25,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 6,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 15,
+   "slur_total": 16,
+   "uniform_total": 13,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 7,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 16,
+   "slur_total": 18,
+   "uniform_total": 15,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 9,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 17,
+   "slur_total": 17,
+   "uniform_total": 11,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 4,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 18,
+   "slur_total": 11,
+   "uniform_total": 8,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 6,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 19,
+   "slur_total": 26,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 6,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 20,
+   "slur_total": 30,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 7,
+    "bad": []
+   },
+   "tie": {
+    "total": 10,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 21,
+   "slur_total": 28,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 8,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 6,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 22,
+   "slur_total": 20,
+   "uniform_total": 17,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 13,
+    "bad": []
+   },
+   "tie": {
+    "total": 9,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 23,
+   "slur_total": 19,
+   "uniform_total": 13,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 3,
+    "bad": []
+   },
+   "tie": {
+    "total": 1,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 24,
+   "slur_total": 29,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 7,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 25,
+   "slur_total": 23,
+   "uniform_total": 16,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 2,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 26,
+   "slur_total": 31,
+   "uniform_total": 23,
+   "uniform_bad": [],
+   "mixed_total": 8,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 1,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 27,
+   "slur_total": 15,
+   "uniform_total": 13,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 6,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 28,
+   "slur_total": 21,
+   "uniform_total": 18,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 12,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 29,
+   "slur_total": 28,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 7,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 30,
+   "slur_total": 17,
+   "uniform_total": 13,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 1,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 4,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 31,
+   "slur_total": 22,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 8,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 32,
+   "slur_total": 28,
+   "uniform_total": 23,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 7,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 33,
+   "slur_total": 25,
+   "uniform_total": 22,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 16,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 34,
+   "slur_total": 20,
+   "uniform_total": 18,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 7,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 35,
+   "slur_total": 30,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 5,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 36,
+   "slur_total": 26,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 8,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 37,
+   "slur_total": 19,
+   "uniform_total": 16,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 1,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 8,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 38,
+   "slur_total": 25,
+   "uniform_total": 17,
+   "uniform_bad": [],
+   "mixed_total": 8,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 4,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 39,
+   "slur_total": 30,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 13,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 40,
+   "slur_total": 31,
+   "uniform_total": 22,
+   "uniform_bad": [],
+   "mixed_total": 9,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 1,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 10,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 41,
+   "slur_total": 26,
+   "uniform_total": 19,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 6,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 42,
+   "slur_total": 20,
+   "uniform_total": 19,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 7,
+    "bad": []
+   },
+   "tie": {
+    "total": 11,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 43,
+   "slur_total": 27,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 6,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 44,
+   "slur_total": 14,
+   "uniform_total": 11,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 1,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 5,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 45,
+   "slur_total": 33,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 10,
+    "bad": []
+   },
+   "tie": {
+    "total": 12,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 46,
+   "slur_total": 24,
+   "uniform_total": 19,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 12,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 47,
+   "slur_total": 26,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 0,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 7,
+    "bad": []
+   },
+   "tie": {
+    "total": 9,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 48,
+   "slur_total": 26,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 6,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 49,
+   "slur_total": 36,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 1,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 15,
+    "bad": []
+   },
+   "tie": {
+    "total": 9,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 50,
+   "slur_total": 24,
+   "uniform_total": 19,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 0,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 3,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 0,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 51,
+   "slur_total": 36,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 12,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 52,
+   "slur_total": 32,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 28,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 53,
+   "slur_total": 37,
+   "uniform_total": 33,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 17,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 54,
+   "slur_total": 30,
+   "uniform_total": 21,
+   "uniform_bad": [],
+   "mixed_total": 9,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 15,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 28,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 55,
+   "slur_total": 34,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 56,
+   "slur_total": 36,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 31,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 57,
+   "slur_total": 31,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 12,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 30,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 58,
+   "slur_total": 37,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 15,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 37,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 59,
+   "slur_total": 29,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 4,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 32,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 60,
+   "slur_total": 33,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 61,
+   "slur_total": 32,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 30,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 62,
+   "slur_total": 32,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 30,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 63,
+   "slur_total": 42,
+   "uniform_total": 34,
+   "uniform_bad": [],
+   "mixed_total": 8,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 14,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 64,
+   "slur_total": 35,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 65,
+   "slur_total": 37,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 29,
+    "bad": []
+   },
+   "tie": {
+    "total": 13,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 66,
+   "slur_total": 42,
+   "uniform_total": 35,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 67,
+   "slur_total": 38,
+   "uniform_total": 32,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 68,
+   "slur_total": 32,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 11,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 69,
+   "slur_total": 40,
+   "uniform_total": 35,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 27,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 70,
+   "slur_total": 27,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 19,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 71,
+   "slur_total": 32,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 32,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 72,
+   "slur_total": 32,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 73,
+   "slur_total": 27,
+   "uniform_total": 21,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 12,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 74,
+   "slur_total": 34,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 16,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 75,
+   "slur_total": 39,
+   "uniform_total": 33,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 28,
+    "bad": []
+   },
+   "tie": {
+    "total": 10,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 76,
+   "slur_total": 31,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 19,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 77,
+   "slur_total": 41,
+   "uniform_total": 39,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 20,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 34,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 78,
+   "slur_total": 27,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 79,
+   "slur_total": 34,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 19,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 80,
+   "slur_total": 33,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 31,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 81,
+   "slur_total": 34,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 13,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 27,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 82,
+   "slur_total": 30,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 3,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 11,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 83,
+   "slur_total": 34,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 8,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 29,
+    "bad": []
+   },
+   "tie": {
+    "total": 11,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 84,
+   "slur_total": 32,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 34,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 85,
+   "slur_total": 30,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 3,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 86,
+   "slur_total": 36,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 87,
+   "slur_total": 29,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 16,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 88,
+   "slur_total": 30,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 89,
+   "slur_total": 40,
+   "uniform_total": 35,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 20,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 90,
+   "slur_total": 32,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 15,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 27,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 91,
+   "slur_total": 29,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 92,
+   "slur_total": 40,
+   "uniform_total": 34,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 13,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 15,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 93,
+   "slur_total": 39,
+   "uniform_total": 38,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 94,
+   "slur_total": 25,
+   "uniform_total": 22,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 95,
+   "slur_total": 30,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 27,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 96,
+   "slur_total": 35,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 18,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 97,
+   "slur_total": 34,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 13,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 20,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 98,
+   "slur_total": 30,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 30,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 99,
+   "slur_total": 32,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 15,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 100,
+   "slur_total": 34,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 28,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 101,
+   "slur_total": 30,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 102,
+   "slur_total": 32,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 103,
+   "slur_total": 35,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 13,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 31,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 104,
+   "slur_total": 29,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 105,
+   "slur_total": 34,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 21,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 28,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 106,
+   "slur_total": 32,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 9,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 107,
+   "slur_total": 31,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 108,
+   "slur_total": 31,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 109,
+   "slur_total": 30,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 110,
+   "slur_total": 33,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 111,
+   "slur_total": 29,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 112,
+   "slur_total": 38,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 3,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 9,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 113,
+   "slur_total": 30,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 12,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 114,
+   "slur_total": 37,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 12,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 115,
+   "slur_total": 31,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 116,
+   "slur_total": 38,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 31,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 117,
+   "slur_total": 41,
+   "uniform_total": 40,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 29,
+    "bad": []
+   },
+   "tie": {
+    "total": 9,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 118,
+   "slur_total": 28,
+   "uniform_total": 23,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 119,
+   "slur_total": 41,
+   "uniform_total": 36,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 120,
+   "slur_total": 31,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 13,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 121,
+   "slur_total": 30,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 122,
+   "slur_total": 27,
+   "uniform_total": 23,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 2,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 28,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 123,
+   "slur_total": 36,
+   "uniform_total": 34,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 18,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 27,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 124,
+   "slur_total": 38,
+   "uniform_total": 32,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 13,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 125,
+   "slur_total": 35,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 126,
+   "slur_total": 24,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 127,
+   "slur_total": 32,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 16,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 128,
+   "slur_total": 31,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 129,
+   "slur_total": 29,
+   "uniform_total": 23,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 27,
+    "bad": []
+   },
+   "tie": {
+    "total": 10,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 130,
+   "slur_total": 29,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 131,
+   "slur_total": 37,
+   "uniform_total": 32,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 132,
+   "slur_total": 31,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 33,
+    "bad": []
+   },
+   "tie": {
+    "total": 12,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 133,
+   "slur_total": 30,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 15,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 134,
+   "slur_total": 28,
+   "uniform_total": 22,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 14,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 135,
+   "slur_total": 33,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 30,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 136,
+   "slur_total": 32,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 12,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 137,
+   "slur_total": 29,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 138,
+   "slur_total": 36,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 139,
+   "slur_total": 30,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 9,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 140,
+   "slur_total": 34,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 13,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 141,
+   "slur_total": 31,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 142,
+   "slur_total": 31,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 14,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 28,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 143,
+   "slur_total": 37,
+   "uniform_total": 32,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 14,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 29,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 144,
+   "slur_total": 33,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 27,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 145,
+   "slur_total": 39,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 8,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 1,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 146,
+   "slur_total": 31,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 147,
+   "slur_total": 28,
+   "uniform_total": 23,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 27,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 148,
+   "slur_total": 32,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 10,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 149,
+   "slur_total": 33,
+   "uniform_total": 31,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 150,
+   "slur_total": 23,
+   "uniform_total": 19,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 0,
+    "bad": []
+   },
+   "artic": {
+    "total": 29,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 151,
+   "slur_total": 30,
+   "uniform_total": 23,
+   "uniform_bad": [],
+   "mixed_total": 7,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 18,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 152,
+   "slur_total": 35,
+   "uniform_total": 32,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 15,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 153,
+   "slur_total": 31,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 154,
+   "slur_total": 29,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 0,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 34,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 155,
+   "slur_total": 31,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 156,
+   "slur_total": 34,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 157,
+   "slur_total": 30,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 158,
+   "slur_total": 33,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 15,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 20,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 159,
+   "slur_total": 27,
+   "uniform_total": 21,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 15,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 160,
+   "slur_total": 33,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 29,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 4,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 161,
+   "slur_total": 30,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 19,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 162,
+   "slur_total": 28,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 163,
+   "slur_total": 29,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 30,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 164,
+   "slur_total": 32,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 14,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 165,
+   "slur_total": 28,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 29,
+    "bad": []
+   },
+   "tie": {
+    "total": 11,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 166,
+   "slur_total": 23,
+   "uniform_total": 22,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 12,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 167,
+   "slur_total": 34,
+   "uniform_total": 33,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 12,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 168,
+   "slur_total": 27,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 31,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 169,
+   "slur_total": 27,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 17,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 170,
+   "slur_total": 33,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 15,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 171,
+   "slur_total": 33,
+   "uniform_total": 32,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 18,
+    "bad": []
+   },
+   "tie": {
+    "total": 1,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 172,
+   "slur_total": 24,
+   "uniform_total": 23,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 10,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 173,
+   "slur_total": 26,
+   "uniform_total": 21,
+   "uniform_bad": [],
+   "mixed_total": 5,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 19,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 174,
+   "slur_total": 31,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 6,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 29,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 175,
+   "slur_total": 29,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 17,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 176,
+   "slur_total": 24,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 12,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 18,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 177,
+   "slur_total": 29,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 30,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 178,
+   "slur_total": 29,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 4,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 179,
+   "slur_total": 25,
+   "uniform_total": 21,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 11,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 11,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 180,
+   "slur_total": 30,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 20,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 181,
+   "slur_total": 35,
+   "uniform_total": 32,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 6,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 182,
+   "slur_total": 36,
+   "uniform_total": 32,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 12,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 21,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 183,
+   "slur_total": 33,
+   "uniform_total": 29,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 2,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 184,
+   "slur_total": 33,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 8,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 28,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 185,
+   "slur_total": 30,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 17,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 1,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 186,
+   "slur_total": 25,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 25,
+    "bad": []
+   },
+   "tie": {
+    "total": 6,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 187,
+   "slur_total": 30,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 14,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 188,
+   "slur_total": 27,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 189,
+   "slur_total": 26,
+   "uniform_total": 22,
+   "uniform_bad": [],
+   "mixed_total": 4,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 19,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 190,
+   "slur_total": 26,
+   "uniform_total": 25,
+   "uniform_bad": [],
+   "mixed_total": 1,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 23,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 191,
+   "slur_total": 29,
+   "uniform_total": 27,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 4,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 20,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 192,
+   "slur_total": 26,
+   "uniform_total": 23,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 3,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 193,
+   "slur_total": 28,
+   "uniform_total": 26,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 16,
+    "bad": []
+   },
+   "tie": {
+    "total": 9,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 194,
+   "slur_total": 30,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 7,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 195,
+   "slur_total": 32,
+   "uniform_total": 30,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 16,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 3,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 196,
+   "slur_total": 31,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 5,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 20,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 4,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 197,
+   "slur_total": 28,
+   "uniform_total": 28,
+   "uniform_bad": [],
+   "mixed_total": 0,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 4,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 24,
+    "bad": []
+   },
+   "tie": {
+    "total": 1,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 198,
+   "slur_total": 23,
+   "uniform_total": 20,
+   "uniform_bad": [],
+   "mixed_total": 3,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 19,
+    "bad": []
+   },
+   "tie": {
+    "total": 4,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 199,
+   "slur_total": 26,
+   "uniform_total": 24,
+   "uniform_bad": [],
+   "mixed_total": 2,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 9,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 22,
+    "bad": []
+   },
+   "tie": {
+    "total": 5,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  },
+  {
+   "no": 200,
+   "slur_total": 34,
+   "uniform_total": 34,
+   "uniform_bad": [],
+   "mixed_total": 0,
+   "mixed_bad": [],
+   "stemless_notes_in_spans": 0,
+   "unjudged": 0,
+   "mordent": {
+    "total": 7,
+    "bad": []
+   },
+   "trill": {
+    "total": 1,
+    "bad": []
+   },
+   "artic": {
+    "total": 26,
+    "bad": []
+   },
+   "tie": {
+    "total": 8,
+    "bad_both": [],
+    "ok_one": 0,
+    "no_pair": 0
+   },
+   "hairpin_total": 5,
+   "hairpin_empty": 0
+  }
+ ]
+}

@@ -4,13 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>해금 초견 프로 — 현대 창작국악 · 고난도 초견 챌린지</title>
-<meta name="description" content="Verovio + Leland로 조판한 해금 초견 챌린지. 기준음 A4=442Hz(440~450Hz 선택), 메트로놈, 으뜸음, 30초 읽기, 오늘의 모의고사, 진도 체크.">
+<meta name="description" content="Verovio + Leland로 조판한 해금 초견 챌린지 200곡. 기준음 A4=442Hz(440~450Hz 선택), 메트로놈, 으뜸음, 30초 읽기, 실전 테스트(마이너스 스톱워치), 오늘의 모의고사, 진도 체크.">
+<link rel="icon" href="favicon.ico?v=8" sizes="any">
 <!-- 3단계 CSP: 자체 자산만 쓴다(인라인 스크립트·외부 리소스 없음). Web Audio·
      getUserMedia·Service Worker는 CSP와 무관하거나 'self'로 허용된다. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; media-src 'self' blob:; connect-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self'">
 <meta name="theme-color" content="#171512">
 <link rel="manifest" href="manifest.json?v=3">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 <header class="topbar">
@@ -22,6 +23,7 @@
     </div>
   </div>
   <div class="top-actions">
+    <button id="liveTestBtn" class="btn gold live-test-btn" type="button" title="지금 고른 필터(없으면 전체 200곡)에서 한 곡을 랜덤으로 골라 30초 읽기 뒤 마이너스 스톱워치로 칩니다" aria-label="실전 테스트 시작">🎯 실전 테스트</button>
     <button id="mockBtn" class="btn gold" type="button" aria-label="오늘의 모의고사 설정 열기">오늘의 모의고사</button>
     <button id="themeBtn" class="btn ghost" type="button" aria-label="다크/라이트 전환">☀️ 라이트</button>
   </div>
@@ -29,7 +31,7 @@
 
 <main>
   <section class="intro">
-    <p>기존 초견 라운지와는 다른 챌린지용 연습실입니다. 5/8·7/8 혼합박자, 조바꿈, 넓은 도약, subito p와 극적인 cresc.가 돋보이는 오리지널 연습곡 12곡(시범)입니다. 모든 악보는 Verovio 6.4.1 + Leland 폰트로 A4 세로 1페이지로 렌더링했습니다.</p>
+    <p>기존 초견 라운지와는 다른 챌린지용 연습실입니다. 5/8·7/8 혼합박자, 조바꿈, 넓은 도약, subito p와 극적인 cresc.가 돋보이는 오리지널 연습곡 200곡입니다. 모든 악보는 Verovio 6.4.1 + Leland 폰트로 A4 세로 1페이지로 렌더링했습니다.</p>
     <p class="credit-line">LEE SEUNG CHUL (with AI) · 무단 복제 및 배포를 절대 금합니다.</p>
   </section>
 
@@ -67,7 +69,7 @@
       <span class="filter-label">박자</span>
     </div>
     <div class="progress-summary" id="progressSummary">진도: —</div>
-    <div class="filter-count" id="filterCount">전체 12곡 중 12곡</div>
+    <div class="filter-count" id="filterCount">전체 200곡 중 200곡</div>
   </section>
 
   <section class="song-grid" id="songGrid" aria-label="곡 목록"></section>
@@ -78,6 +80,7 @@
       <div class="viewer-title" id="viewerTitle">—</div>
       <div class="viewer-tools">
         <button id="readBtn" class="btn gold" type="button" title="30초 동안 악보를 읽고, 끝나면 신호음과 함께 시작하세요" aria-label="30초 읽기 시작">30초 읽기</button>
+        <button id="liveTestInSong" class="btn gold" type="button" title="30초 읽기 → 신호음 → 이 곡을 마이너스 스톱워치로 칩니다 (피아노·메트로놈·마디 표시 없이)" aria-label="이 곡으로 실전 테스트 시작">🎯 실전 테스트</button>
         <button id="metroBtn" class="btn" type="button" title="곡 처음부터 반복합니다. 구간 반복(A-B 루프)에 체크하면 그 구간부터 반복합니다." aria-label="메트로놈 켜기 또는 끄기">메트로놈 OFF</button>
         <label class="tune-select">기준음 A4
           <select id="a4Sel" aria-label="조율 기준음 A4 주파수"></select>
@@ -96,6 +99,21 @@
       <span class="rt-label" id="readTimerLabel">악보를 눈으로만 읽으세요 — 30초</span>
       <span class="rt-count" id="readTimerCount">30</span>
       <button class="rt-skip" id="readSkip" type="button" aria-label="30초 읽기 건너뛰기">✕</button>
+    </div>
+
+    <div class="live-hud" id="liveHud" hidden role="status" aria-live="polite">
+      <span class="lh-label">🎯 실전 테스트</span>
+      <span class="lh-time" id="liveTime">−0:00</span>
+      <span class="lh-hint" id="liveHint">마이너스 스톱워치 — 0:00 안에 끝내면 목표 달성</span>
+      <button id="liveDoneBtn" class="btn gold" type="button">다 쳤어요</button>
+      <button id="liveCancelBtn" class="btn ghost" type="button">그만두기</button>
+    </div>
+    <div class="live-result" id="liveResult" hidden>
+      <span id="liveResultText"></span>
+      <span class="live-result-btns">
+        <button id="liveRetryBtn" class="btn gold" type="button">다시 하기</button>
+        <button id="liveCloseBtn" class="btn" type="button">닫기</button>
+      </span>
     </div>
 
     <div class="audio-panel" id="audioPanel">
@@ -137,6 +155,7 @@
         <span id="nowPlaying" class="now-playing">재생 중이 아닙니다.</span>
         <button id="firstNoteBtn" class="btn ghost" type="button">첫 음 미리 듣기</button>
         <label class="follow-label"><input type="checkbox" id="followChk" checked> 마디 따라가기</label>
+        <label class="follow-label"><input type="checkbox" id="measureMarkChk" checked> 마디 표시</label>
         <span class="audio-hint">악보 확대/축소</span>
         <button id="zoomOut" class="btn ghost mini" type="button" aria-label="악보 축소">−</button>
         <span id="zoomLabel" class="speed-val">100%</span>
@@ -224,12 +243,13 @@
 </main>
 
 <footer>
-  <p>해금 초견 프로 — 시범 12곡 · Verovio 6.4.1 + Leland · A4 세로 1페이지 · LEE SEUNG CHUL (with AI)</p>
+  <p>해금 초견 프로 — 200곡 · Verovio 6.4.1 + Leland · A4 세로 1페이지 · LEE SEUNG CHUL (with AI)</p>
   <p>개인 연습 전용 · PDF만 제공합니다(MusicXML은 제공하지 않습니다) · 무단 복제 및 배포를 절대 금합니다.</p>
   <p>악보 이미지에는 워터마크가 있습니다. 개인 연습 용도로만 사용해 주세요.</p>
+  <p class="credit-samples">피아노 음색: Salamander Grand Piano Samples — Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a> · 조판: Verovio(LGPL-3.0) + Leland(SIL OFL 1.1) · 자세한 출처는 <a href="NOTICE">NOTICE</a></p>
   <p class="shortcut-note">단축키: Space 재생/정지 · M 메트로놈 · ← → 이전/다음 곡 (입력창에서는 동작하지 않습니다)</p>
 </footer>
 
-<script src="app.js?v=6"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>

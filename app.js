@@ -5,18 +5,206 @@
    마이크 피치 체크, 캐시 버스팅·PWA, XSS 방지·CSP, 워터마크·PDF만 제공 */
 "use strict";
 const FALLBACK = [
-  {no:1, title:"첫 호흡, 긴 음", level:"기초", key:"Eb", keyLabel:"E♭", meters:"4/4", measures:42, tempo:60, tonic:311.13, tonicLabel:"E♭4", tags:["4/4","E♭"]},
-  {no:2, title:"세 박자의 걸음", level:"기초", key:"Ab", keyLabel:"A♭", meters:"3/4", measures:42, tempo:66, tonic:415.30, tonicLabel:"A♭4", tags:["3/4","A♭"]},
-  {no:3, title:"흔들리는 여섯 박", level:"기초", key:"Eb", keyLabel:"E♭", meters:"6/8", measures:40, tempo:69, tonic:311.13, tonicLabel:"E♭4", tags:["6/8","E♭"]},
-  {no:4, title:"두 박에서 네 박으로", level:"기초", key:"Bb", keyLabel:"B♭", meters:"2/4 → 4/4", measures:42, tempo:72, tonic:466.16, tonicLabel:"B♭4", tags:["2/4","4/4","B♭","변박"]},
-  {no:5, title:"다섯 박의 파도", level:"중급", key:"Eb", keyLabel:"E♭", meters:"5/8 → 3/4", measures:49, tempo:84, tonic:311.13, tonicLabel:"E♭4", grouping:{"5/8":[3,2]}, tags:["5/8","3/4","E♭","A♭","변박","조바꿈"]},
-  {no:6, title:"일곱 박의 미로", level:"중급", key:"Ab", keyLabel:"A♭", meters:"7/8 → 6/8", measures:49, tempo:88, tonic:415.30, tonicLabel:"A♭4", grouping:{"7/8":[3,2,2]}, tags:["7/8","6/8","A♭","변박"]},
-  {no:7, title:"아홉 박의 질주", level:"중급", key:"Db", keyLabel:"D♭", meters:"9/8 → 4/4", measures:48, tempo:76, tonic:277.18, tonicLabel:"D♭4", tags:["9/8","4/4","D♭","A♭","변박","조바꿈"]},
-  {no:8, title:"열두 박의 물결", level:"중급", key:"Bb", keyLabel:"B♭", meters:"12/8", measures:35, tempo:63, tonic:466.16, tonicLabel:"B♭4", tags:["12/8","B♭","E♭","조바꿈"]},
-  {no:9, title:"변박의 불꽃", level:"고급", key:"Eb", keyLabel:"E♭", meters:"5/8 → 3/4 → 5/8 → 4/4", measures:48, tempo:84, tonic:311.13, tonicLabel:"E♭4", grouping:{"5/8":[3,2]}, tags:["5/8","3/4","4/4","E♭","A♭","변박","조바꿈"]},
-  {no:10, title:"엇박의 도전", level:"고급", key:"Ab", keyLabel:"A♭", meters:"7/8 → 4/4 → 7/8 → 4/4", measures:48, tempo:88, tonic:415.30, tonicLabel:"A♭4", grouping:{"7/8":[3,2,2]}, tags:["7/8","4/4","A♭","D♭","변박","조바꿈"]},
-  {no:11, title:"조바꿈의 파도", level:"고급", key:"Db", keyLabel:"D♭", meters:"5/8 → 7/8 → 6/8", measures:48, tempo:92, tonic:277.18, tonicLabel:"D♭4", grouping:{"5/8":[3,2],"7/8":[3,2,2]}, tags:["5/8","7/8","6/8","D♭","A♭","변박","조바꿈"]},
-  {no:12, title:"종합 챌린지", level:"고급", key:"Gb", keyLabel:"G♭", meters:"7/8 → 5/8 → 4/4", measures:48, tempo:80, tonic:369.99, tonicLabel:"G♭4", grouping:{"7/8":[3,2,2],"5/8":[3,2]}, tags:["7/8","5/8","4/4","G♭","D♭","변박","조바꿈"]}
+  {"no":1,"title":"첫 호흡, 긴 음","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4","measures":42,"tempo":60,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","E♭"]},
+  {"no":2,"title":"세 박자의 걸음","level":"기초","key":"Ab","keyLabel":"A♭","meters":"3/4","measures":42,"tempo":66,"tonic":415.3,"tonicLabel":"A♭4","tags":["3/4","A♭"]},
+  {"no":3,"title":"흔들리는 여섯 박","level":"기초","key":"Eb","keyLabel":"E♭","meters":"6/8","measures":40,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","tags":["6/8","E♭"]},
+  {"no":4,"title":"두 박에서 네 박으로","level":"기초","key":"Bb","keyLabel":"B♭","meters":"2/4 → 4/4","measures":42,"tempo":72,"tonic":466.16,"tonicLabel":"B♭4","tags":["2/4","4/4","B♭","변박"]},
+  {"no":5,"title":"점음표의 첫걸음","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4","measures":42,"tempo":72,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","E♭","점음표"]},
+  {"no":6,"title":"가벼운 여덟음표","level":"기초","key":"Ab","keyLabel":"A♭","meters":"3/4","measures":42,"tempo":76,"tonic":415.3,"tonicLabel":"A♭4","tags":["3/4","A♭","장식음"]},
+  {"no":7,"title":"쉼표와 함께 걷기","level":"기초","key":"Eb","keyLabel":"E♭","meters":"6/8","measures":40,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","tags":["6/8","E♭"]},
+  {"no":8,"title":"열여섯음표의 파도","level":"기초","key":"Bb","keyLabel":"B♭","meters":"4/4","measures":42,"tempo":80,"tonic":466.16,"tonicLabel":"B♭4","tags":["4/4","B♭","16분음표"]},
+  {"no":9,"title":"다섯 박자의 모험","level":"기초","key":"Ab","keyLabel":"A♭","meters":"5/8 → 3/4","measures":42,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["5/8","3/4","A♭","변박"]},
+  {"no":10,"title":"두 세계를 잇다","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4 → 6/8","measures":42,"tempo":80,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","6/8","E♭","변박"]},
+  {"no":11,"title":"새벽 바람의 노래","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4","measures":42,"tempo":72,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","E♭"]},
+  {"no":12,"title":"작은 별의 걸음","level":"기초","key":"Ab","keyLabel":"A♭","meters":"3/4","measures":42,"tempo":76,"tonic":415.3,"tonicLabel":"A♭4","tags":["3/4","A♭"]},
+  {"no":13,"title":"강가의 오후","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4 → 6/8","measures":42,"tempo":72,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","6/8","E♭","변박"]},
+  {"no":14,"title":"햇살의 오후","level":"기초","key":"Bb","keyLabel":"B♭","meters":"4/4","measures":42,"tempo":80,"tonic":466.16,"tonicLabel":"B♭4","tags":["4/4","B♭","점음표"]},
+  {"no":15,"title":"꽃잎이 지는 길","level":"기초","key":"Eb","keyLabel":"E♭","meters":"3/4 → 4/4","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","tags":["3/4","4/4","E♭","변박"]},
+  {"no":16,"title":"시냇물의 노래","level":"기초","key":"Ab","keyLabel":"A♭","meters":"6/8","measures":40,"tempo":69,"tonic":415.3,"tonicLabel":"A♭4","tags":["6/8","A♭"]},
+  {"no":17,"title":"두 박자의 춤","level":"기초","key":"Eb","keyLabel":"E♭","meters":"2/4 → 4/4","measures":42,"tempo":72,"tonic":311.13,"tonicLabel":"E♭4","tags":["2/4","4/4","E♭","변박"]},
+  {"no":18,"title":"달빛 아래서","level":"기초","key":"Db","keyLabel":"D♭","meters":"3/4","measures":42,"tempo":76,"tonic":277.18,"tonicLabel":"D♭4","tags":["3/4","D♭","장식음"]},
+  {"no":19,"title":"저녁 노을의 노래","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4 → 3/4","measures":42,"tempo":80,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","3/4","E♭","변박"]},
+  {"no":20,"title":"바람 따라 걷는 길","level":"기초","key":"Ab","keyLabel":"A♭","meters":"6/8 → 4/4","measures":42,"tempo":69,"tonic":415.3,"tonicLabel":"A♭4","tags":["6/8","4/4","A♭","변박"]},
+  {"no":21,"title":"구름 위의 산책","level":"기초","key":"Eb","keyLabel":"E♭","meters":"6/8 → 9/8","measures":42,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","tags":["6/8","9/8","E♭","변박"]},
+  {"no":22,"title":"숲속의 아침","level":"기초","key":"Ab","keyLabel":"A♭","meters":"6/8","measures":40,"tempo":69,"tonic":415.3,"tonicLabel":"A♭4","tags":["6/8","A♭"]},
+  {"no":23,"title":"다섯 박자의 노래","level":"기초","key":"Bb","keyLabel":"B♭","meters":"5/8 → 3/4","measures":42,"tempo":84,"tonic":466.16,"tonicLabel":"B♭4","grouping":{"5/8":[3,2]},"tags":["5/8","3/4","B♭","변박"]},
+  {"no":24,"title":"물결 따라","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4 → 6/8","measures":42,"tempo":80,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","6/8","E♭","변박"]},
+  {"no":25,"title":"열두 박자의 강","level":"기초","key":"Db","keyLabel":"D♭","meters":"12/8","measures":35,"tempo":63,"tonic":277.18,"tonicLabel":"D♭4","tags":["12/8","D♭"]},
+  {"no":26,"title":"아홉 박자의 춤","level":"기초","key":"Eb","keyLabel":"E♭","meters":"9/8 → 4/4","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","tags":["9/8","4/4","E♭","변박"]},
+  {"no":27,"title":"별이 뜨는 밤","level":"기초","key":"Ab","keyLabel":"A♭","meters":"3/4 → 5/8","measures":42,"tempo":76,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["3/4","5/8","A♭","변박"]},
+  {"no":28,"title":"빗방울의 춤","level":"기초","key":"Bb","keyLabel":"B♭","meters":"4/4","measures":42,"tempo":84,"tonic":466.16,"tonicLabel":"B♭4","tags":["4/4","B♭","16분음표"]},
+  {"no":29,"title":"산골짜기의 노래","level":"기초","key":"Eb","keyLabel":"E♭","meters":"6/8 → 9/8","measures":42,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","tags":["6/8","9/8","E♭","변박"]},
+  {"no":30,"title":"고요한 호수","level":"기초","key":"Eb","keyLabel":"E♭","meters":"3/4","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","tags":["3/4","E♭","장식음"]},
+  {"no":31,"title":"일곱 박자의 산책","level":"기초","key":"Eb","keyLabel":"E♭","meters":"7/8 → 6/8","measures":42,"tempo":88,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","6/8","E♭","변박"]},
+  {"no":32,"title":"들판의 바람","level":"기초","key":"Ab","keyLabel":"A♭","meters":"4/4 → 5/8","measures":42,"tempo":80,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["4/4","5/8","A♭","변박"]},
+  {"no":33,"title":"새들의 합창","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","E♭","16분음표"]},
+  {"no":34,"title":"강물이 흐르는 곳","level":"기초","key":"Bb","keyLabel":"B♭","meters":"6/8 → 12/8","measures":35,"tempo":69,"tonic":466.16,"tonicLabel":"B♭4","tags":["6/8","12/8","B♭","변박"]},
+  {"no":35,"title":"높은 산의 노래","level":"기초","key":"Eb","keyLabel":"E♭","meters":"9/8 → 6/8","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","tags":["9/8","6/8","E♭","변박"]},
+  {"no":36,"title":"두 개의 리듬","level":"기초","key":"Ab","keyLabel":"A♭","meters":"5/8 → 7/8","measures":42,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","A♭","변박"]},
+  {"no":37,"title":"안개의 아침","level":"기초","key":"Db","keyLabel":"D♭","meters":"6/8","measures":40,"tempo":69,"tonic":277.18,"tonicLabel":"D♭4","tags":["6/8","D♭","장식음"]},
+  {"no":38,"title":"꽃이 피는 계절","level":"기초","key":"Eb","keyLabel":"E♭","meters":"3/4 → 9/8","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","tags":["3/4","9/8","E♭","변박"]},
+  {"no":39,"title":"바람의 일곱 박자","level":"기초","key":"Ab","keyLabel":"A♭","meters":"4/4 → 7/8","measures":42,"tempo":80,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["4/4","7/8","A♭","변박"]},
+  {"no":40,"title":"기초의 문턱","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","E♭","16분음표"]},
+  {"no":41,"title":"중급으로 가는 길","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4 → 6/8","measures":42,"tempo":80,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","6/8","E♭","변박"]},
+  {"no":42,"title":"새로운 박자의 문","level":"기초","key":"Ab","keyLabel":"A♭","meters":"3/4 → 5/8","measures":42,"tempo":76,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["3/4","5/8","A♭","변박"]},
+  {"no":43,"title":"조바꿈의 첫걸음","level":"기초","key":"Eb","keyLabel":"E♭","meters":"6/8 → 4/4","measures":42,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","tags":["6/8","4/4","E♭","A♭","변박","조바꿈"]},
+  {"no":44,"title":"가을 들판","level":"기초","key":"Bb","keyLabel":"B♭","meters":"3/4","measures":42,"tempo":76,"tonic":466.16,"tonicLabel":"B♭4","tags":["3/4","B♭","장식음"]},
+  {"no":45,"title":"일곱 박자와 아홉 박자","level":"기초","key":"Eb","keyLabel":"E♭","meters":"7/8 → 9/8","measures":42,"tempo":88,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","9/8","E♭","변박"]},
+  {"no":46,"title":"비대칭의 놀이","level":"기초","key":"Ab","keyLabel":"A♭","meters":"5/8 → 7/8","measures":42,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","A♭","변박"]},
+  {"no":47,"title":"아홉 박자의 여행","level":"기초","key":"Eb","keyLabel":"E♭","meters":"9/8 → 6/8","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","tags":["9/8","6/8","E♭","B♭","변박","조바꿈"]},
+  {"no":48,"title":"열두 박자의 아침","level":"기초","key":"F","keyLabel":"F","meters":"12/8 → 6/8","measures":35,"tempo":63,"tonic":349.23,"tonicLabel":"F4","tags":["12/8","6/8","F","변박"]},
+  {"no":49,"title":"겨울의 노래","level":"기초","key":"Ab","keyLabel":"A♭","meters":"4/4","measures":42,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","tags":["4/4","A♭","16분음표"]},
+  {"no":50,"title":"기초의 마지막 장","level":"기초","key":"Eb","keyLabel":"E♭","meters":"4/4 → 5/8","measures":42,"tempo":80,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["4/4","5/8","E♭","A♭","변박","조바꿈"]},
+  {"no":51,"title":"다섯 박의 파도","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 3/4","measures":49,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["5/8","3/4","E♭","A♭","변박","조바꿈"]},
+  {"no":52,"title":"일곱 박의 미로","level":"중급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 6/8","measures":49,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","6/8","A♭","변박"]},
+  {"no":53,"title":"아홉 박의 질주","level":"중급","key":"Db","keyLabel":"D♭","meters":"9/8 → 4/4","measures":48,"tempo":76,"tonic":277.18,"tonicLabel":"D♭4","tags":["9/8","4/4","D♭","A♭","변박","조바꿈"]},
+  {"no":54,"title":"열두 박의 물결","level":"중급","key":"Bb","keyLabel":"B♭","meters":"12/8","measures":35,"tempo":63,"tonic":466.16,"tonicLabel":"B♭4","tags":["12/8","B♭","E♭","조바꿈"]},
+  {"no":55,"title":"여섯 박에서 네 박으로","level":"중급","key":"Eb","keyLabel":"E♭","meters":"6/8 → 4/4","measures":42,"tempo":72,"tonic":311.13,"tonicLabel":"E♭4","tags":["6/8","4/4","E♭","A♭","변박","조바꿈"]},
+  {"no":56,"title":"다섯 박의 춤","level":"중급","key":"Ab","keyLabel":"A♭","meters":"5/8 → 3/4","measures":42,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["5/8","3/4","A♭","변박"]},
+  {"no":57,"title":"아홉 박의 비행","level":"중급","key":"Db","keyLabel":"D♭","meters":"9/8 → 4/4","measures":42,"tempo":76,"tonic":277.18,"tonicLabel":"D♭4","tags":["9/8","4/4","D♭","A♭","변박","조바꿈"]},
+  {"no":58,"title":"열두 박의 심연","level":"중급","key":"Bb","keyLabel":"B♭","meters":"12/8","measures":35,"tempo":63,"tonic":466.16,"tonicLabel":"B♭4","tags":["12/8","B♭","E♭","조바꿈"]},
+  {"no":59,"title":"일곱 박의 문턱","level":"중급","key":"F","keyLabel":"F","meters":"7/8 → 6/8","measures":42,"tempo":88,"tonic":349.23,"tonicLabel":"F4","grouping":{"7/8":[3,2,2]},"tags":["7/8","6/8","F","변박"]},
+  {"no":60,"title":"조바꿈의 다리","level":"중급","key":"Ab","keyLabel":"A♭","meters":"4/4 → 5/8","measures":42,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["4/4","5/8","A♭","D♭","변박","조바꿈"]},
+  {"no":61,"title":"새벽의 다섯 박자","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 3/4","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["5/8","3/4","E♭","A♭","변박","조바꿈"]},
+  {"no":62,"title":"안개 낀 일곱 박자","level":"중급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 6/8","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","6/8","A♭","변박"]},
+  {"no":63,"title":"높은 하늘의 아홉 박자","level":"중급","key":"Bb","keyLabel":"B♭","meters":"9/8 → 4/4","measures":42,"tempo":76,"tonic":466.16,"tonicLabel":"B♭4","tags":["9/8","4/4","B♭","E♭","변박","조바꿈"]},
+  {"no":64,"title":"열두 박자의 흐름","level":"중급","key":"Eb","keyLabel":"E♭","meters":"12/8 → 6/8","measures":35,"tempo":63,"tonic":311.13,"tonicLabel":"E♭4","tags":["12/8","6/8","E♭","A♭","변박","조바꿈"]},
+  {"no":65,"title":"여섯 박자의 춤","level":"중급","key":"Db","keyLabel":"D♭","meters":"6/8 → 4/4","measures":42,"tempo":72,"tonic":277.18,"tonicLabel":"D♭4","tags":["6/8","4/4","D♭","A♭","변박","조바꿈"]},
+  {"no":66,"title":"다섯과 일곱의 춤","level":"중급","key":"Ab","keyLabel":"A♭","meters":"5/8 → 7/8","measures":48,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","A♭","변박"]},
+  {"no":67,"title":"네 박자에서 다섯 박자로","level":"중급","key":"Eb","keyLabel":"E♭","meters":"4/4 → 5/8","measures":42,"tempo":92,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["4/4","5/8","E♭","D♭","변박","조바꿈"]},
+  {"no":68,"title":"일곱 박자의 오후","level":"중급","key":"F","keyLabel":"F","meters":"7/8 → 6/8","measures":42,"tempo":88,"tonic":349.23,"tonicLabel":"F4","grouping":{"7/8":[3,2,2]},"tags":["7/8","6/8","F","변박"]},
+  {"no":69,"title":"아홉 박자의 오후","level":"중급","key":"Ab","keyLabel":"A♭","meters":"9/8 → 4/4","measures":42,"tempo":76,"tonic":415.3,"tonicLabel":"A♭4","tags":["9/8","4/4","A♭","D♭","변박","조바꿈"]},
+  {"no":70,"title":"저녁의 여섯 박자","level":"중급","key":"Eb","keyLabel":"E♭","meters":"6/8 → 3/4","measures":40,"tempo":72,"tonic":311.13,"tonicLabel":"E♭4","tags":["6/8","3/4","E♭","변박"]},
+  {"no":71,"title":"다섯 박자의 아침","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 4/4","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["5/8","4/4","E♭","A♭","변박","조바꿈"]},
+  {"no":72,"title":"일곱 박자의 아침","level":"중급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 3/4","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","3/4","A♭","변박"]},
+  {"no":73,"title":"열두 박자의 새벽길","level":"중급","key":"Bb","keyLabel":"B♭","meters":"12/8 → 6/8","measures":35,"tempo":63,"tonic":466.16,"tonicLabel":"B♭4","tags":["12/8","6/8","B♭","E♭","변박","조바꿈"]},
+  {"no":74,"title":"세 가지 박자의 정원","level":"중급","key":"Eb","keyLabel":"E♭","meters":"4/4 → 6/8 → 3/4","measures":42,"tempo":80,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","6/8","3/4","E♭","A♭","변박","조바꿈"]},
+  {"no":75,"title":"아홉과 일곱의 만남","level":"중급","key":"Db","keyLabel":"D♭","meters":"9/8 → 7/8","measures":48,"tempo":76,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"7/8":[3,2,2]},"tags":["9/8","7/8","D♭","A♭","변박","조바꿈"]},
+  {"no":76,"title":"여섯 박자와 다섯 박자","level":"중급","key":"Ab","keyLabel":"A♭","meters":"6/8 → 5/8","measures":42,"tempo":72,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["6/8","5/8","A♭","변박"]},
+  {"no":77,"title":"네 박자의 바람","level":"중급","key":"Eb","keyLabel":"E♭","meters":"4/4 → 9/8","measures":42,"tempo":92,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","9/8","E♭","B♭","변박","조바꿈"]},
+  {"no":78,"title":"세 가지 변박의 춤","level":"중급","key":"Gb","keyLabel":"G♭","meters":"7/8 → 5/8 → 6/8","measures":42,"tempo":80,"tonic":369.99,"tonicLabel":"G♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","6/8","G♭","D♭","변박","조바꿈"]},
+  {"no":79,"title":"세 박자의 저녁","level":"중급","key":"Ab","keyLabel":"A♭","meters":"3/4 → 6/8","measures":40,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","tags":["3/4","6/8","A♭","변박"]},
+  {"no":80,"title":"다섯 박자의 저녁","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 4/4","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["5/8","4/4","E♭","A♭","변박","조바꿈"]},
+  {"no":81,"title":"일곱 박자의 바람","level":"중급","key":"Eb","keyLabel":"E♭","meters":"7/8 → 4/4","measures":42,"tempo":88,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","4/4","E♭","A♭","변박","조바꿈"]},
+  {"no":82,"title":"다섯 박자의 정원","level":"중급","key":"Ab","keyLabel":"A♭","meters":"5/8 → 3/4 → 6/8","measures":42,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["5/8","3/4","6/8","A♭","E♭","변박","조바꿈"]},
+  {"no":83,"title":"열두 박자의 정원","level":"중급","key":"Bb","keyLabel":"B♭","meters":"12/8 → 9/8","measures":35,"tempo":63,"tonic":466.16,"tonicLabel":"B♭4","tags":["12/8","9/8","B♭","변박"]},
+  {"no":84,"title":"아홉 박자의 정원","level":"중급","key":"Eb","keyLabel":"E♭","meters":"9/8 → 4/4 → 5/8","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["9/8","4/4","5/8","E♭","D♭","변박","조바꿈"]},
+  {"no":85,"title":"여섯 박자의 바람","level":"중급","key":"Db","keyLabel":"D♭","meters":"6/8 → 7/8","measures":42,"tempo":72,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"7/8":[3,2,2]},"tags":["6/8","7/8","D♭","A♭","변박","조바꿈"]},
+  {"no":86,"title":"세 박자의 바람","level":"중급","key":"Ab","keyLabel":"A♭","meters":"3/4 → 7/8 → 4/4","measures":42,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["3/4","7/8","4/4","A♭","B♭","변박","조바꿈"]},
+  {"no":87,"title":"다섯 박자의 바람","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 6/8","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["5/8","6/8","E♭","변박"]},
+  {"no":88,"title":"변박의 정원","level":"중급","key":"F","keyLabel":"F","meters":"7/8 → 6/8 → 5/8","measures":42,"tempo":88,"tonic":349.23,"tonicLabel":"F4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","6/8","5/8","F","B♭","변박","조바꿈"]},
+  {"no":89,"title":"아홉 박자의 바람","level":"중급","key":"Ab","keyLabel":"A♭","meters":"9/8 → 3/4","measures":42,"tempo":76,"tonic":415.3,"tonicLabel":"A♭4","tags":["9/8","3/4","A♭","E♭","변박","조바꿈"]},
+  {"no":90,"title":"네 박자에서 열두 박자로","level":"중급","key":"Eb","keyLabel":"E♭","meters":"4/4 → 12/8","measures":35,"tempo":92,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","12/8","E♭","변박"]},
+  {"no":91,"title":"다섯·일곱·여섯의 춤","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 7/8 → 6/8","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","6/8","E♭","A♭","변박","조바꿈"]},
+  {"no":92,"title":"아홉 박자의 강","level":"중급","key":"Ab","keyLabel":"A♭","meters":"9/8 → 4/4","measures":42,"tempo":76,"tonic":415.3,"tonicLabel":"A♭4","tags":["9/8","4/4","A♭","D♭","변박","조바꿈"]},
+  {"no":93,"title":"네 박자의 정원","level":"중급","key":"Bb","keyLabel":"B♭","meters":"4/4 → 5/8 → 3/4","measures":42,"tempo":92,"tonic":466.16,"tonicLabel":"B♭4","grouping":{"5/8":[3,2]},"tags":["4/4","5/8","3/4","B♭","E♭","변박","조바꿈"]},
+  {"no":94,"title":"여섯·아홉·일곱의 강","level":"중급","key":"Eb","keyLabel":"E♭","meters":"6/8 → 9/8 → 7/8","measures":42,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2]},"tags":["6/8","9/8","7/8","E♭","변박"]},
+  {"no":95,"title":"일곱 박자의 강","level":"중급","key":"Db","keyLabel":"D♭","meters":"7/8 → 6/8","measures":42,"tempo":88,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","6/8","D♭","A♭","변박","조바꿈"]},
+  {"no":96,"title":"세 박자의 강","level":"중급","key":"Ab","keyLabel":"A♭","meters":"3/4 → 4/4 → 5/8","measures":42,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["3/4","4/4","5/8","A♭","E♭","변박","조바꿈"]},
+  {"no":97,"title":"열두 박자의 바다","level":"중급","key":"Eb","keyLabel":"E♭","meters":"12/8 → 6/8","measures":35,"tempo":63,"tonic":311.13,"tonicLabel":"E♭4","tags":["12/8","6/8","E♭","변박"]},
+  {"no":98,"title":"변박의 바다","level":"중급","key":"Gb","keyLabel":"G♭","meters":"7/8 → 5/8 → 9/8","measures":42,"tempo":80,"tonic":369.99,"tonicLabel":"G♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","9/8","G♭","D♭","변박","조바꿈"]},
+  {"no":99,"title":"다섯 박자의 바다","level":"중급","key":"Ab","keyLabel":"A♭","meters":"5/8 → 6/8 → 3/4","measures":42,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["5/8","6/8","3/4","A♭","변박"]},
+  {"no":100,"title":"네 박자의 바다","level":"중급","key":"Eb","keyLabel":"E♭","meters":"4/4 → 7/8","measures":42,"tempo":92,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2]},"tags":["4/4","7/8","E♭","B♭","변박","조바꿈"]},
+  {"no":101,"title":"다섯 박자의 산","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 3/4 → 7/8","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","3/4","7/8","E♭","A♭","변박","조바꿈"]},
+  {"no":102,"title":"일곱 박자의 산","level":"중급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 4/4 → 6/8","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","4/4","6/8","A♭","E♭","변박","조바꿈"]},
+  {"no":103,"title":"아홉 박자의 산","level":"중급","key":"Bb","keyLabel":"B♭","meters":"9/8 → 6/8","measures":42,"tempo":76,"tonic":466.16,"tonicLabel":"B♭4","tags":["9/8","6/8","B♭","E♭","변박","조바꿈"]},
+  {"no":104,"title":"여섯 박자의 산","level":"중급","key":"Eb","keyLabel":"E♭","meters":"6/8 → 5/8 → 9/8","measures":42,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["6/8","5/8","9/8","E♭","변박"]},
+  {"no":105,"title":"아홉·일곱의 산","level":"중급","key":"Db","keyLabel":"D♭","meters":"9/8 → 7/8 → 4/4","measures":42,"tempo":76,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"7/8":[3,2,2]},"tags":["9/8","7/8","4/4","D♭","A♭","변박","조바꿈"]},
+  {"no":106,"title":"네 박자의 산","level":"중급","key":"Ab","keyLabel":"A♭","meters":"4/4 → 6/8 → 5/8","measures":42,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["4/4","6/8","5/8","A♭","D♭","변박","조바꿈"]},
+  {"no":107,"title":"열두 박자의 산","level":"중급","key":"Eb","keyLabel":"E♭","meters":"12/8 → 9/8","measures":35,"tempo":63,"tonic":311.13,"tonicLabel":"E♭4","tags":["12/8","9/8","E♭","변박"]},
+  {"no":108,"title":"변박의 산","level":"중급","key":"Gb","keyLabel":"G♭","meters":"7/8 → 9/8 → 5/8","measures":42,"tempo":80,"tonic":369.99,"tonicLabel":"G♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","9/8","5/8","G♭","D♭","변박","조바꿈"]},
+  {"no":109,"title":"세 박자의 산","level":"중급","key":"Ab","keyLabel":"A♭","meters":"3/4 → 5/8 → 7/8","measures":42,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["3/4","5/8","7/8","A♭","변박"]},
+  {"no":110,"title":"다섯·일곱의 산","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 7/8 → 4/4","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","4/4","E♭","B♭","변박","조바꿈"]},
+  {"no":111,"title":"다섯·일곱·여섯의 숲","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 7/8 → 6/8","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","6/8","E♭","A♭","변박","조바꿈"]},
+  {"no":112,"title":"일곱 박자의 숲","level":"중급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 4/4 → 9/8","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","4/4","9/8","A♭","변박"]},
+  {"no":113,"title":"아홉 박자의 숲","level":"중급","key":"Bb","keyLabel":"B♭","meters":"9/8 → 5/8 → 3/4","measures":42,"tempo":76,"tonic":466.16,"tonicLabel":"B♭4","grouping":{"5/8":[3,2]},"tags":["9/8","5/8","3/4","B♭","E♭","변박","조바꿈"]},
+  {"no":114,"title":"여섯 박자의 숲","level":"중급","key":"Eb","keyLabel":"E♭","meters":"6/8 → 9/8 → 5/8","measures":42,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["6/8","9/8","5/8","E♭","변박"]},
+  {"no":115,"title":"네 박자의 숲","level":"중급","key":"Db","keyLabel":"D♭","meters":"4/4 → 7/8 → 6/8","measures":42,"tempo":92,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"7/8":[3,2,2]},"tags":["4/4","7/8","6/8","D♭","A♭","변박","조바꿈"]},
+  {"no":116,"title":"세 박자의 숲","level":"중급","key":"Ab","keyLabel":"A♭","meters":"3/4 → 6/8 → 9/8","measures":42,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","tags":["3/4","6/8","9/8","A♭","변박"]},
+  {"no":117,"title":"다섯 박자의 숲","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 4/4 → 7/8","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","4/4","7/8","E♭","D♭","변박","조바꿈"]},
+  {"no":118,"title":"일곱·다섯의 숲","level":"중급","key":"Eb","keyLabel":"E♭","meters":"7/8 → 5/8 → 4/4","measures":42,"tempo":88,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","4/4","E♭","변박"]},
+  {"no":119,"title":"아홉 박자의 들","level":"중급","key":"Ab","keyLabel":"A♭","meters":"9/8 → 6/8 → 7/8","measures":42,"tempo":76,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["9/8","6/8","7/8","A♭","E♭","변박","조바꿈"]},
+  {"no":120,"title":"열두 박자의 숲","level":"중급","key":"Eb","keyLabel":"E♭","meters":"12/8 → 6/8 → 9/8","measures":35,"tempo":63,"tonic":311.13,"tonicLabel":"E♭4","tags":["12/8","6/8","9/8","E♭","변박"]},
+  {"no":121,"title":"다섯 박자의 길","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 3/4 → 7/8","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","3/4","7/8","E♭","A♭","변박","조바꿈"]},
+  {"no":122,"title":"일곱 박자의 길","level":"중급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 6/8 → 5/8","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","6/8","5/8","A♭","변박"]},
+  {"no":123,"title":"아홉 박자의 길","level":"중급","key":"Bb","keyLabel":"B♭","meters":"9/8 → 4/4 → 7/8","measures":42,"tempo":76,"tonic":466.16,"tonicLabel":"B♭4","grouping":{"7/8":[3,2,2]},"tags":["9/8","4/4","7/8","B♭","E♭","변박","조바꿈"]},
+  {"no":124,"title":"여섯 박자의 길","level":"중급","key":"Eb","keyLabel":"E♭","meters":"6/8 → 5/8 → 9/8","measures":42,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["6/8","5/8","9/8","E♭","변박"]},
+  {"no":125,"title":"네 박자의 길","level":"중급","key":"Db","keyLabel":"D♭","meters":"4/4 → 9/8 → 5/8","measures":42,"tempo":92,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"5/8":[3,2]},"tags":["4/4","9/8","5/8","D♭","A♭","변박","조바꿈"]},
+  {"no":126,"title":"세 박자의 길","level":"중급","key":"Ab","keyLabel":"A♭","meters":"3/4 → 7/8 → 6/8","measures":42,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["3/4","7/8","6/8","A♭","변박"]},
+  {"no":127,"title":"다섯·아홉의 길","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 9/8 → 3/4","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["5/8","9/8","3/4","E♭","B♭","변박","조바꿈"]},
+  {"no":128,"title":"일곱 박자의 여정","level":"중급","key":"F","keyLabel":"F","meters":"7/8 → 3/4 → 5/8","measures":42,"tempo":88,"tonic":349.23,"tonicLabel":"F4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","3/4","5/8","F","B♭","변박","조바꿈"]},
+  {"no":129,"title":"아홉 박자의 여정","level":"중급","key":"Ab","keyLabel":"A♭","meters":"9/8 → 7/8 → 6/8","measures":42,"tempo":76,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["9/8","7/8","6/8","A♭","E♭","변박","조바꿈"]},
+  {"no":130,"title":"열두 박자의 길","level":"중급","key":"Eb","keyLabel":"E♭","meters":"12/8 → 9/8 → 6/8","measures":35,"tempo":63,"tonic":311.13,"tonicLabel":"E♭4","tags":["12/8","9/8","6/8","E♭","변박"]},
+  {"no":131,"title":"다섯 박자의 항해","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 7/8 → 4/4","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","4/4","E♭","A♭","변박","조바꿈"]},
+  {"no":132,"title":"일곱 박자의 항해","level":"중급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 9/8 → 6/8","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","9/8","6/8","A♭","변박"]},
+  {"no":133,"title":"아홉 박자의 항해","level":"중급","key":"Eb","keyLabel":"E♭","meters":"9/8 → 5/8 → 7/8","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["9/8","5/8","7/8","E♭","변박"]},
+  {"no":134,"title":"네 가지 박자의 항해","level":"중급","key":"Db","keyLabel":"D♭","meters":"6/8 → 5/8 → 7/8 → 3/4","measures":48,"tempo":69,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["6/8","5/8","7/8","3/4","D♭","A♭","변박","조바꿈"]},
+  {"no":135,"title":"네 박자의 항해","level":"중급","key":"Eb","keyLabel":"E♭","meters":"4/4 → 6/8 → 9/8","measures":42,"tempo":92,"tonic":311.13,"tonicLabel":"E♭4","tags":["4/4","6/8","9/8","E♭","B♭","변박","조바꿈"]},
+  {"no":136,"title":"세 박자의 항해","level":"중급","key":"Ab","keyLabel":"A♭","meters":"3/4 → 5/8 → 9/8","measures":42,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["3/4","5/8","9/8","A♭","변박"]},
+  {"no":137,"title":"여섯 박자의 항해","level":"중급","key":"Eb","keyLabel":"E♭","meters":"6/8 → 7/8 → 5/8","measures":42,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["6/8","7/8","5/8","E♭","변박"]},
+  {"no":138,"title":"일곱 박자의 등대","level":"중급","key":"Gb","keyLabel":"G♭","meters":"7/8 → 4/4 → 5/8","measures":42,"tempo":80,"tonic":369.99,"tonicLabel":"G♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","4/4","5/8","G♭","D♭","변박","조바꿈"]},
+  {"no":139,"title":"다섯 박자의 등대","level":"중급","key":"Ab","keyLabel":"A♭","meters":"5/8 → 6/8 → 7/8","measures":42,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","6/8","7/8","A♭","E♭","변박","조바꿈"]},
+  {"no":140,"title":"네 가지 변박의 등대","level":"중급","key":"Eb","keyLabel":"E♭","meters":"9/8 → 7/8 → 5/8 → 6/8","measures":48,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["9/8","7/8","5/8","6/8","E♭","변박"]},
+  {"no":141,"title":"다섯 박자의 별","level":"중급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 7/8 → 9/8","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","9/8","E♭","A♭","변박","조바꿈"]},
+  {"no":142,"title":"네 가지 박자의 별","level":"중급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 4/4 → 6/8 → 5/8","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","4/4","6/8","5/8","A♭","E♭","변박","조바꿈"]},
+  {"no":143,"title":"아홉 박자의 별","level":"중급","key":"Bb","keyLabel":"B♭","meters":"9/8 → 4/4 → 5/8","measures":42,"tempo":76,"tonic":466.16,"tonicLabel":"B♭4","grouping":{"5/8":[3,2]},"tags":["9/8","4/4","5/8","B♭","E♭","변박","조바꿈"]},
+  {"no":144,"title":"여섯 박자의 별","level":"중급","key":"Eb","keyLabel":"E♭","meters":"6/8 → 9/8 → 7/8","measures":42,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2]},"tags":["6/8","9/8","7/8","E♭","변박"]},
+  {"no":145,"title":"네 가지 박자의 달","level":"중급","key":"Db","keyLabel":"D♭","meters":"5/8 → 7/8 → 4/4 → 6/8","measures":42,"tempo":84,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","4/4","6/8","D♭","A♭","변박","조바꿈"]},
+  {"no":146,"title":"세 박자의 별","level":"중급","key":"Ab","keyLabel":"A♭","meters":"3/4 → 6/8 → 5/8","measures":42,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["3/4","6/8","5/8","A♭","변박"]},
+  {"no":147,"title":"일곱 박자의 별","level":"중급","key":"Eb","keyLabel":"E♭","meters":"7/8 → 5/8 → 9/8","measures":42,"tempo":88,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","9/8","E♭","D♭","변박","조바꿈"]},
+  {"no":148,"title":"네 박자의 별","level":"중급","key":"Db","keyLabel":"D♭","meters":"4/4 → 7/8 → 9/8","measures":42,"tempo":92,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"7/8":[3,2,2]},"tags":["4/4","7/8","9/8","D♭","A♭","변박","조바꿈"]},
+  {"no":149,"title":"다섯 박자의 달","level":"중급","key":"Ab","keyLabel":"A♭","meters":"5/8 → 9/8 → 6/8","measures":42,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2]},"tags":["5/8","9/8","6/8","A♭","변박"]},
+  {"no":150,"title":"열두 박자의 별","level":"중급","key":"Eb","keyLabel":"E♭","meters":"12/8 → 7/8 → 5/8","measures":35,"tempo":63,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["12/8","7/8","5/8","E♭","변박"]},
+  {"no":151,"title":"변박의 불꽃","level":"고급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 3/4 → 5/8 → 4/4","measures":48,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2]},"tags":["5/8","3/4","4/4","E♭","A♭","변박","조바꿈"]},
+  {"no":152,"title":"엇박의 도전","level":"고급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 4/4 → 7/8 → 4/4","measures":48,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","4/4","A♭","D♭","변박","조바꿈"]},
+  {"no":153,"title":"조바꿈의 파도","level":"고급","key":"Db","keyLabel":"D♭","meters":"5/8 → 7/8 → 6/8","measures":48,"tempo":92,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","6/8","D♭","A♭","변박","조바꿈"]},
+  {"no":154,"title":"종합 챌린지","level":"고급","key":"Gb","keyLabel":"G♭","meters":"7/8 → 5/8 → 4/4","measures":48,"tempo":80,"tonic":369.99,"tonicLabel":"G♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","4/4","G♭","D♭","변박","조바꿈"]},
+  {"no":155,"title":"변박의 미로","level":"고급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 7/8 → 6/8","measures":48,"tempo":92,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","6/8","E♭","A♭","변박","조바꿈"]},
+  {"no":156,"title":"엇박의 회오리","level":"고급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 4/4 → 7/8 → 4/4","measures":48,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","4/4","A♭","B♭","변박","조바꿈"]},
+  {"no":157,"title":"아홉 박의 불꽃","level":"고급","key":"F","keyLabel":"F","meters":"9/8 → 5/8 → 6/8","measures":48,"tempo":76,"tonic":349.23,"tonicLabel":"F4","grouping":{"5/8":[3,2]},"tags":["9/8","5/8","6/8","F","B♭","변박","조바꿈"]},
+  {"no":158,"title":"심연의 파도","level":"고급","key":"Gb","keyLabel":"G♭","meters":"12/8 → 7/8","measures":44,"tempo":63,"tonic":369.99,"tonicLabel":"G♭4","grouping":{"7/8":[3,2,2]},"tags":["12/8","7/8","G♭","D♭","변박","조바꿈"]},
+  {"no":159,"title":"세 박자의 변주","level":"고급","key":"Db","keyLabel":"D♭","meters":"5/8 → 3/4 → 7/8","measures":48,"tempo":92,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","3/4","7/8","D♭","A♭","변박","조바꿈"]},
+  {"no":160,"title":"최종 챌린지","level":"고급","key":"Gb","keyLabel":"G♭","meters":"7/8 → 5/8 → 4/4","measures":46,"tempo":80,"tonic":369.99,"tonicLabel":"G♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","4/4","G♭","D♭","변박","조바꿈"]},
+  {"no":161,"title":"타오르는 변박","level":"고급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 3/4 → 7/8","measures":48,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","3/4","7/8","E♭","A♭","변박","조바꿈"]},
+  {"no":162,"title":"엇박의 불꽃","level":"고급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 4/4 → 7/8 → 4/4","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","4/4","A♭","D♭","변박","조바꿈"]},
+  {"no":163,"title":"조바꿈의 불꽃","level":"고급","key":"Bb","keyLabel":"B♭","meters":"5/8 → 7/8 → 6/8","measures":48,"tempo":92,"tonic":466.16,"tonicLabel":"B♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","6/8","B♭","E♭","변박","조바꿈"]},
+  {"no":164,"title":"불꽃의 도전","level":"고급","key":"Eb","keyLabel":"E♭","meters":"7/8 → 5/8 → 4/4","measures":42,"tempo":80,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","4/4","E♭","A♭","변박","조바꿈"]},
+  {"no":165,"title":"조바꿈의 미로","level":"고급","key":"Db","keyLabel":"D♭","meters":"5/8 → 7/8 → 6/8 → 9/8","measures":48,"tempo":92,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","6/8","9/8","D♭","A♭","변박","조바꿈"]},
+  {"no":166,"title":"엇박의 미로","level":"고급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 4/4 → 7/8","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","4/4","A♭","B♭","변박","조바꿈"]},
+  {"no":167,"title":"네 가지 박자의 횃불","level":"고급","key":"Eb","keyLabel":"E♭","meters":"9/8 → 5/8 → 6/8 → 7/8","measures":48,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["9/8","5/8","6/8","7/8","E♭","A♭","변박","조바꿈"]},
+  {"no":168,"title":"아홉 박자의 횃불","level":"고급","key":"F","keyLabel":"F","meters":"9/8 → 5/8 → 6/8","measures":48,"tempo":76,"tonic":349.23,"tonicLabel":"F4","grouping":{"5/8":[3,2]},"tags":["9/8","5/8","6/8","F","B♭","변박","조바꿈"]},
+  {"no":169,"title":"세 박자의 횃불","level":"고급","key":"Ab","keyLabel":"A♭","meters":"5/8 → 3/4 → 7/8","measures":48,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","3/4","7/8","A♭","변박"]},
+  {"no":170,"title":"마지막 횃불","level":"고급","key":"Eb","keyLabel":"E♭","meters":"7/8 → 5/8 → 4/4 → 6/8","measures":42,"tempo":80,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","4/4","6/8","E♭","D♭","변박","조바꿈"]},
+  {"no":171,"title":"네 가지 박자의 파도","level":"고급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 7/8 → 4/4 → 6/8","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","4/4","6/8","E♭","A♭","변박","조바꿈"]},
+  {"no":172,"title":"일곱 박자의 파도","level":"고급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 9/8 → 5/8","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","9/8","5/8","A♭","변박"]},
+  {"no":173,"title":"아홉 박자의 파도","level":"고급","key":"Bb","keyLabel":"B♭","meters":"9/8 → 4/4 → 5/8 → 7/8","measures":42,"tempo":76,"tonic":466.16,"tonicLabel":"B♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["9/8","4/4","5/8","7/8","B♭","E♭","변박","조바꿈"]},
+  {"no":174,"title":"여섯 박자의 파도","level":"고급","key":"Eb","keyLabel":"E♭","meters":"6/8 → 9/8 → 7/8 → 5/8","measures":48,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["6/8","9/8","7/8","5/8","E♭","변박"]},
+  {"no":175,"title":"네 박자의 파도","level":"고급","key":"Db","keyLabel":"D♭","meters":"4/4 → 7/8 → 6/8","measures":42,"tempo":92,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"7/8":[3,2,2]},"tags":["4/4","7/8","6/8","D♭","A♭","변박","조바꿈"]},
+  {"no":176,"title":"세 박자의 파도","level":"고급","key":"Ab","keyLabel":"A♭","meters":"3/4 → 5/8 → 7/8 → 9/8","measures":42,"tempo":92,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["3/4","5/8","7/8","9/8","A♭","E♭","변박","조바꿈"]},
+  {"no":177,"title":"다섯 박자의 물결","level":"고급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 6/8 → 7/8","measures":48,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","6/8","7/8","E♭","변박"]},
+  {"no":178,"title":"변박의 파도","level":"고급","key":"F","keyLabel":"F","meters":"7/8 → 5/8 → 9/8 → 6/8","measures":48,"tempo":88,"tonic":349.23,"tonicLabel":"F4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","9/8","6/8","F","B♭","변박","조바꿈"]},
+  {"no":179,"title":"일곱 박자의 물결","level":"고급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 6/8 → 5/8 → 4/4","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","6/8","5/8","4/4","A♭","변박"]},
+  {"no":180,"title":"아홉 박자의 물결","level":"고급","key":"Eb","keyLabel":"E♭","meters":"9/8 → 7/8 → 5/8","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["9/8","7/8","5/8","E♭","D♭","변박","조바꿈"]},
+  {"no":181,"title":"네 가지 박자의 회오리","level":"고급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 3/4 → 7/8 → 6/8","measures":48,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","3/4","7/8","6/8","E♭","A♭","변박","조바꿈"]},
+  {"no":182,"title":"일곱 박자의 회오리","level":"고급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 9/8 → 4/4 → 5/8","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","9/8","4/4","5/8","A♭","D♭","변박","조바꿈"]},
+  {"no":183,"title":"아홉 박자의 회오리","level":"고급","key":"Bb","keyLabel":"B♭","meters":"9/8 → 5/8 → 7/8","measures":42,"tempo":76,"tonic":466.16,"tonicLabel":"B♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["9/8","5/8","7/8","B♭","E♭","변박","조바꿈"]},
+  {"no":184,"title":"여섯 박자의 회오리","level":"고급","key":"Eb","keyLabel":"E♭","meters":"6/8 → 7/8 → 9/8 → 5/8","measures":48,"tempo":69,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["6/8","7/8","9/8","5/8","E♭","변박"]},
+  {"no":185,"title":"네 박자의 회오리","level":"고급","key":"Db","keyLabel":"D♭","meters":"4/4 → 7/8 → 6/8 → 9/8","measures":42,"tempo":92,"tonic":277.18,"tonicLabel":"D♭4","grouping":{"7/8":[3,2,2]},"tags":["4/4","7/8","6/8","9/8","D♭","A♭","변박","조바꿈"]},
+  {"no":186,"title":"다섯 박자의 회오리","level":"고급","key":"Ab","keyLabel":"A♭","meters":"5/8 → 6/8 → 7/8 → 3/4","measures":48,"tempo":84,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","6/8","7/8","3/4","A♭","변박"]},
+  {"no":187,"title":"일곱 박자의 도전","level":"고급","key":"Eb","keyLabel":"E♭","meters":"7/8 → 4/4 → 9/8","measures":42,"tempo":88,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2]},"tags":["7/8","4/4","9/8","E♭","B♭","변박","조바꿈"]},
+  {"no":188,"title":"아홉 박자의 도전","level":"고급","key":"Eb","keyLabel":"E♭","meters":"9/8 → 5/8 → 7/8 → 6/8","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["9/8","5/8","7/8","6/8","E♭","변박"]},
+  {"no":189,"title":"일곱·다섯의 도전","level":"고급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 4/4 → 5/8 → 6/8","measures":42,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","4/4","5/8","6/8","A♭","E♭","변박","조바꿈"]},
+  {"no":190,"title":"네 가지 박자의 도전","level":"고급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 7/8 → 6/8 → 9/8","measures":48,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","6/8","9/8","E♭","A♭","변박","조바꿈"]},
+  {"no":191,"title":"네 가지 박자의 정점","level":"고급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 7/8 → 4/4 → 6/8","measures":42,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","4/4","6/8","E♭","A♭","변박","조바꿈"]},
+  {"no":192,"title":"일곱 박자의 정점","level":"고급","key":"Ab","keyLabel":"A♭","meters":"7/8 → 9/8 → 5/8 → 6/8","measures":48,"tempo":88,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","9/8","5/8","6/8","A♭","변박"]},
+  {"no":193,"title":"아홉 박자의 정점","level":"고급","key":"Eb","keyLabel":"E♭","meters":"9/8 → 4/4 → 7/8 → 5/8","measures":42,"tempo":76,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["9/8","4/4","7/8","5/8","E♭","D♭","변박","조바꿈"]},
+  {"no":194,"title":"여섯 박자의 정점","level":"고급","key":"Ab","keyLabel":"A♭","meters":"6/8 → 5/8 → 7/8 → 9/8","measures":48,"tempo":69,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["6/8","5/8","7/8","9/8","A♭","E♭","변박","조바꿈"]},
+  {"no":195,"title":"네 박자의 정점","level":"고급","key":"Eb","keyLabel":"E♭","meters":"4/4 → 6/8 → 5/8 → 7/8","measures":42,"tempo":92,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["4/4","6/8","5/8","7/8","E♭","변박"]},
+  {"no":196,"title":"변박의 정점","level":"고급","key":"Gb","keyLabel":"G♭","meters":"7/8 → 5/8 → 9/8 → 6/8","measures":48,"tempo":80,"tonic":369.99,"tonicLabel":"G♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","9/8","6/8","G♭","D♭","변박","조바꿈"]},
+  {"no":197,"title":"올림표의 첫걸음","level":"고급","key":"G","keyLabel":"G","meters":"4/4 → 3/4 → 6/8 → 5/8","measures":42,"tempo":92,"tonic":392.0,"tonicLabel":"G4","grouping":{"5/8":[3,2]},"tags":["4/4","3/4","6/8","5/8","G","D","변박","조바꿈"]},
+  {"no":198,"title":"올림표의 두 번째 걸음","level":"고급","key":"D","keyLabel":"D","meters":"7/8 → 5/8 → 4/4 → 6/8","measures":42,"tempo":88,"tonic":293.66,"tonicLabel":"D4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["7/8","5/8","4/4","6/8","D","G","변박","조바꿈"]},
+  {"no":199,"title":"아홉·일곱의 정점","level":"고급","key":"Ab","keyLabel":"A♭","meters":"9/8 → 7/8 → 5/8 → 6/8","measures":48,"tempo":76,"tonic":415.3,"tonicLabel":"A♭4","grouping":{"7/8":[3,2,2],"5/8":[3,2]},"tags":["9/8","7/8","5/8","6/8","A♭","E♭","변박","조바꿈"]},
+  {"no":200,"title":"200곡의 정점","level":"고급","key":"Eb","keyLabel":"E♭","meters":"5/8 → 7/8 → 9/8 → 6/8","measures":48,"tempo":84,"tonic":311.13,"tonicLabel":"E♭4","grouping":{"5/8":[3,2],"7/8":[3,2,2]},"tags":["5/8","7/8","9/8","6/8","E♭","A♭","변박","조바꿈"]}
 ];
 let PIECES = FALLBACK.slice();
 const store = {
@@ -26,6 +214,10 @@ const store = {
 let progress = store.get();
 const filters = {level:"all", key:"all", meter:"all"};
 let current = null, mockList = [], mockIdx = -1;
+/* 마디 표시(하이라이트) 켬/끔 — localStorage에 기억한다 (기본 켜짐) */
+let measureMarkOn = true;
+/* 실전 테스트 상태: 30초 읽기(read) → 마이너스 스톱워치(run) */
+const liveTest = {on: false, phase: "idle", targetSec: 0, t0: 0, tick: null, no: null};
 let audioCtx = null, droneNodes = null, readTimer = null;
 let undoStack = [];
 let focusSys = 0;
@@ -45,7 +237,7 @@ const tuneName = () => "A4=" + a4 + "Hz";
 /* ---- 3단계: 캐시 버스팅 — pieces.json의 version을 자산 URL에 붙인다 ----
    pieces.json을 읽기 전에는 기본값 3을 쓰고, 읽은 뒤에는 그 version을 쓴다.
    PNG/PDF/timeline/measure-boxes/썸네일 URL이 모두 assetUrl()을 경유한다. */
-const ASSET_VERSION_DEFAULT = "3";
+const ASSET_VERSION_DEFAULT = "7";
 let assetVersion = ASSET_VERSION_DEFAULT;
 function assetUrl(path){ return path + "?v=" + encodeURIComponent(assetVersion); }
 
@@ -153,7 +345,7 @@ function refreshDroneLabel(){
 /* ---- 3단계: 강세 그룹핑 화면 표기 (항목 15) ----
    pieces.json/timeline.json의 grouping을 읽어 "7/8 = 3+2+2"처럼 보여준다.
    메트로놈 피치는 이미 3단계로 나뉘어 있다(clickAt: level 2 마디 첫 박
-   1500Hz, level 1 그룹 첫 박 1200Hz, level 0 약박 1000Hz). 단독 메트로놈과
+   1568Hz, level 1 그룹 첫 박 1245Hz, level 0 약박 1046Hz). 단독 메트로놈과
    가이드 재생 클릭이 buildClickSchedule()을 공유하므로 피치가 일치한다. */
 function groupingText(grouping){
   if(!grouping) return "";
@@ -166,9 +358,9 @@ function renderGrouping(tl){
   const txt = groupingText(g);
   if(txt){
     el.textContent = "강세 그룹핑: " + txt +
-      " · 메트로놈 강(마디 첫 박·1500Hz) · 중강(그룹 첫 박·1200Hz) · 약박(1000Hz)";
+      " · 메트로놈 강(마디 첫 박·1568Hz) · 중강(그룹 첫 박·1245Hz) · 약박(1046Hz)";
   }else{
-    el.textContent = "강세: 마디 첫 박 1500Hz(강) · 나머지 1000Hz(약)";
+    el.textContent = "강세: 마디 첫 박 1568Hz(강) · 나머지 1046Hz(약)";
   }
   el.hidden = false;
 }
@@ -466,13 +658,17 @@ function saveFilters(){
    createElement/textContent로 바꿨다. 곡 제목·태그는 pieces.json 데이터라도
    textContent로만 넣는다. 썸네일 onerror 인라인 속성도 없앴다
    (CSP가 인라인 핸들러를 막으므로 JS 프로퍼티로 연결한다). ---- */
-function renderList(){
-  const grid = $("songGrid");
-  grid.textContent = "";
-  const list = PIECES.filter(p =>
+/* 현재 필터에 맞는 곡 목록 (목록·실전 테스트 랜덤 출제가 같은 기준을 쓴다) */
+function filteredPieces(){
+  return PIECES.filter(p =>
     (filters.level==="all"||p.level===filters.level) &&
     (filters.key==="all"||(p.tags||[]).includes(filters.key)||p.keyLabel===filters.key) &&
     (filters.meter==="all"||(p.tags||[]).includes(filters.meter)));
+}
+function renderList(){
+  const grid = $("songGrid");
+  grid.textContent = "";
+  const list = filteredPieces();
   $("filterCount").textContent = "전체 " + PIECES.length + "곡 중 " + list.length + "곡";
   if(!list.length){
     const p = document.createElement("p");
@@ -547,6 +743,7 @@ function renderList(){
 }
 function openSong(no, fromMock){
   const p = PIECES.find(x=>x.no===no); if(!p) return;
+  if(liveTest.on) endLiveTest(true);   // 곡을 바꾸면 진행 중인 실전 테스트는 끝낸다
   current = p; stopMetro(); stopDrone(); stopStrings(); stopPlayer(); stopReadTimer(); stopMic();
   clearMeasureHighlight(); clearLoopLayer(); loopSelected = false; pendingLoopEnd = false;
   focusSys = 0;
@@ -614,6 +811,124 @@ function startReadTimer(sec){
     setTimeout(()=>{ if(el.classList.contains("done")) hideReadTimer(); }, 8000);
   }, 1000);
 }
+/* ---- 실전 테스트: 30초 읽기 → 신호음 + "시작하세요!" → 마이너스 스톱워치 ----
+   피아노·메트로놈·마디 표시 없이 악보만 보고 첫다. 목표 시간은 이 곡을
+   1배속으로 처음부터 끝까지 치는 시간(타임라인 total_sec)이고, 스톱워치는
+   그 시간에서 0:00까지 줄어드는 마이너스 표시로 보여준다. "다 쳤어요"를
+   누르면 소요 시간과 목표 대비 차이를 기록한다. */
+function fmtClock(sec){
+  const s = Math.max(0, Math.ceil(sec));
+  return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+}
+function liveLockControls(lock){
+  ["playBtn", "metroBtn", "readBtn", "liveTestInSong", "droneBtn", "tonicBtn",
+   "midiStringBtn", "highStringBtn", "tuneSeqBtn", "tuneBothBtn", "micBtn",
+   "firstNoteBtn"].forEach(function(id){
+    const el = $(id); if(el) el.disabled = !!lock;
+  });
+}
+function startLiveTest(no){
+  if(typeof no !== "number"){
+    const pool = filteredPieces();
+    if(!pool.length) return;
+    no = pool[Math.floor(Math.random() * pool.length)].no;  // 현재 필터(없으면 전체)에서 랜덤
+  }
+  if(!current || current.no !== no) openSong(no, false);
+  beginLiveTest();
+}
+async function beginLiveTest(){
+  if(!current) return;
+  stopPlayer(); stopMetro(); stopDrone(); stopStrings(); stopMic(); hideReadTimer();
+  $("liveResult").hidden = true;
+  document.body.classList.add("live");
+  liveTest.on = true; liveTest.phase = "read"; liveTest.no = current.no;
+  clearMeasureHighlight(); clearLoopLayer();
+  liveLockControls(true);
+  const hud = $("liveHud");
+  hud.hidden = false; hud.classList.remove("over");
+  $("liveHint").textContent = "악보를 눈으로만 읽으세요 — 30초 뒤 신호음과 함께 시작합니다";
+  // 목표 시간: 이 곡을 1배속으로 끝까지 치는 시간
+  let target = 60;
+  try{ const tl = await loadTimeline(current.no); target = Math.max(5, Math.round(tl.total_sec)); }catch(e){}
+  if(!liveTest.on) return;   // 기다리는 사이 그만뒀으면 여기서 멈춘다
+  liveTest.targetSec = target;
+  $("liveTime").textContent = "−" + fmtClock(target);
+  // 30초 읽기 (실전 테스트 라벨로 같은 카운트다운을 쓴다)
+  stopReadTimer();
+  const el = $("readTimer"), lbl = $("readTimerLabel"), cnt = $("readTimerCount");
+  el.hidden = false; el.classList.remove("done");
+  let t = 30;
+  lbl.textContent = "🎯 실전 테스트 · 악보를 눈으로 읽으세요 — " + t + "초";
+  cnt.textContent = t;
+  readTimer = setInterval(function(){
+    t--;
+    if(t > 0){ cnt.textContent = t; return; }
+    stopReadTimer();
+    lbl.textContent = "시작하세요!";
+    cnt.textContent = "▶";
+    el.classList.add("done");
+    chime();
+    setTimeout(hideReadTimer, 1500);
+    if(liveTest.on && liveTest.phase === "read") liveStartClock();
+  }, 1000);
+}
+function liveStartClock(){
+  liveTest.phase = "run";
+  liveTest.t0 = Date.now();
+  // 악보가 화면에 보이게 위쪽을 맞춘다 (읽기 단계에서 스크롤했을 수 있다)
+  try{ alignViewerToTop(); }catch(e){}
+  $("liveHint").textContent = "목표 " + fmtClock(liveTest.targetSec) + " — 0:00 안에 끝내면 목표 달성";
+  const tick = function(){
+    if(!liveTest.on || liveTest.phase !== "run") return;
+    const elapsed = (Date.now() - liveTest.t0) / 1000;
+    const remain = liveTest.targetSec - elapsed;
+    const hud = $("liveHud");
+    if(remain > 0){
+      $("liveTime").textContent = "−" + fmtClock(remain);
+    }else{
+      $("liveTime").textContent = "0:00";
+      if(!hud.classList.contains("over")){
+        hud.classList.add("over");
+        $("liveHint").textContent = "기록 초과 — 다 쳤어요를 누르면 기록됩니다";
+        beep(700, 0.16, "triangle", 0.12);
+      }
+    }
+  };
+  tick();
+  liveTest.tick = setInterval(tick, 100);
+}
+function endLiveTest(cancel){
+  if(!liveTest.on) return;
+  const elapsed = liveTest.phase === "run" ? (Date.now() - liveTest.t0) / 1000 : 0;
+  const target = liveTest.targetSec;
+  const no = liveTest.no;
+  liveTest.on = false; liveTest.phase = "idle";
+  if(liveTest.tick){ clearInterval(liveTest.tick); liveTest.tick = null; }
+  stopReadTimer(); hideReadTimer();
+  $("liveHud").hidden = true; $("liveHud").classList.remove("over");
+  liveLockControls(false);
+  document.body.classList.remove("live");
+  if(cancel || elapsed <= 0) return;
+  // 연습 1회 기록 (되돌리기 가능)
+  if(current && current.no === no){
+    pushUndo(no);
+    const pr = progress[no] || {};
+    pr.count = (pr.count || 0) + 1;
+    pr.days = pr.days || {};
+    const d = todayStr();
+    pr.days[d] = (pr.days[d] || 0) + 1;
+    progress[no] = pr;
+    saveProgress();
+    $("countLabel").textContent = "연습 횟수: " + pr.count + "회";
+  }
+  const shown = Math.round(elapsed);
+  const diff = Math.round(target - elapsed);
+  $("liveResultText").textContent = "🎯 실전 테스트 완료 · " + fmtClock(shown) + "에 마침 — " +
+    (diff >= 0 ? "목표 " + fmtClock(target) + "보다 " + diff + "초 남음"
+               : "목표 " + fmtClock(target) + "보다 " + (-diff) + "초 넘김") +
+    " · 연습 1회 기록";
+  $("liveResult").hidden = false;
+}
 /* ---- 오디오 플레이어: 타임라인 기반 피아노 가이드 + 메트로놈 + 예비박 ---- */
 const timelines = {};
 let player = {playing:false, nodes:[], timers:[], poll:null, pieceStart:0, countInSec:0, segStart:0, segEnd:0, speed:1, mode:"piano+metro", loop:false, tl:null, fromM:1, toM:0, curM:0};
@@ -623,12 +938,72 @@ async function loadTimeline(no){
   if(!r.ok) throw new Error("timeline 없음");
   const j = await r.json(); timelines[no]=j; return j;
 }
+/* ---- 피아노 샘플: Salamander Grand Piano 실제 녹음 (Alexander Holm, CC BY 3.0)
+   assets/piano/ 10개 (A3·C4·D#4(E♭4)·F#4(G♭4)·A4·C5·D#5(E♭5)·F#5(G♭5)·A5·C6,
+   MIDI 57·60·63·66·69·72·75·78·81·84). 가장 가까운 샘플을 골라
+   playbackRate로 음높이를 맞춘다. 샘플은 440Hz 기준 녹음이라 조율 기준음
+   (A4, 기본 442Hz)만큼 같이 올리고 내린다. 로딩 전·실패 시에는 기존
+   배음 합성 톤으로 되돌아간다(폴백 — 합성을 샘플인 것처럼 쓰지 않는다). */
+const PIANO_SAMPLES = [57, 60, 63, 66, 69, 72, 75, 78, 81, 84];
+const PIANO_SAMPLE_NAMES = {57:"A3", 60:"C4", 63:"Ds4", 66:"Fs4", 69:"A4",
+                            72:"C5", 75:"Ds5", 78:"Fs5", 81:"A5", 84:"C6"};
+const pianoBuffers = {};
+let pianoSamplesLoading = null, pianoSamplesReady = false;
+function loadPianoSamples(){
+  if(pianoSamplesReady) return Promise.resolve(true);
+  if(pianoSamplesLoading) return pianoSamplesLoading;
+  const ctx = ensureAudio();
+  pianoSamplesLoading = Promise.all(PIANO_SAMPLES.map(function(m){
+    return fetch(assetUrl("assets/piano/" + PIANO_SAMPLE_NAMES[m] + ".mp3"))
+      .then(function(r){ if(!r.ok) throw new Error("sample " + m); return r.arrayBuffer(); })
+      .then(function(buf){ return new Promise(function(ok, no){ ctx.decodeAudioData(buf, ok, no); }); })
+      .then(function(audio){ pianoBuffers[m] = audio; return true; })
+      .catch(function(){ return false; });
+  })).then(function(rs){
+    pianoSamplesReady = rs.some(Boolean);
+    pianoSamplesLoading = null;
+    return pianoSamplesReady;
+  });
+  return pianoSamplesLoading;
+}
+function pianoSampleNoteAt(midi, freq, when, dur){
+  // freq는 이미 조율(A4) 적용된 목표 주파수. 가장 가까운 샘플을 쓴다.
+  let s = PIANO_SAMPLES[0];
+  for(const c of PIANO_SAMPLES){ if(Math.abs(c - midi) < Math.abs(s - midi)) s = c; }
+  const buf = pianoBuffers[s];
+  if(!buf) return null;
+  const ctx = ensureAudio();
+  const src = ctx.createBufferSource();
+  src.buffer = buf;
+  // 샘플은 440Hz 기준 녹음. 목표 주파수 / 샘플 기준 주파수만큼 재생 속도를 바꾼다.
+  // (라운지 player.js와 같은 식: 2^((midi-s)/12) * (a4/440)과 같다.)
+  const baseFreq = 440 * Math.pow(2, (s - 69) / 12);
+  src.playbackRate.value = freq / baseFreq;
+  const g = ctx.createGain();
+  const peak = 0.30, atk = 0.004, rel = 0.18;
+  const sustainEnd = Math.max(when + atk + 0.02, when + dur);
+  g.gain.setValueAtTime(0.0001, when);
+  g.gain.exponentialRampToValueAtTime(peak, when + atk);
+  g.gain.setValueAtTime(peak, sustainEnd - 0.04 > when + atk ? sustainEnd - 0.04 : when + atk);
+  g.gain.exponentialRampToValueAtTime(0.0001, sustainEnd + rel);
+  src.connect(g); g.connect(ctx.destination);
+  src.start(when); src.stop(sustainEnd + rel + 0.05);
+  return [src];
+}
 /* 피아노 음색 (2단계 개선): 단순 사인파가 아니라 배음 합성 고도화.
    - 기본음 + 2~6배음 (높은 배음일수록 작고 빨리 감쇠)
    - 기본음 미세 디튠(+1.8센트) 코러스로 따뜻하게
    - 저역통과 필터(음높이 비례)로 날카로움 제거
-   - 어택 8ms, 지수 감쇠 + 릴리스 꼬리. 외부 샘플 없음. */
-function pianoNoteAt(freq, when, dur){
+   - 어택 8ms, 지수 감쇠 + 릴리스 꼬리. (4단계부터 샘플 폴백으로만 쓴다.)
+   4단계: Salamander 샘플이 준비됐으면 샘플 재생을 먼저 쓰고,
+   이 합성 코드는 샘플 로딩 전·실패 시 폴백으로 남는다. */
+function pianoNoteAt(freq, when, dur, midi){
+  if(pianoSamplesReady){
+    const m = (typeof midi === "number") ? midi
+      : Math.round(69 + 12 * Math.log2(freq / a4));
+    const played = pianoSampleNoteAt(m, freq, when, dur);
+    if(played) return played;
+  }
   const ctx = ensureAudio();
   const out = ctx.createGain(); out.connect(ctx.destination);
   const lp = ctx.createBiquadFilter();
@@ -663,15 +1038,17 @@ function pianoNoteAt(freq, when, dur){
   nodes.push(oD);
   return nodes;
 }
-/* clickAt: 메트로놈 클릭음. level 2=마디 첫 박(강·1500Hz), 1=그룹 첫 박
-   (중강·1200Hz), 0=그 외(약·1000Hz). accent(boolean)만 넘기는 옛 호출도
+/* clickAt: 메트로놈 클릭음. level 2=마디 첫 박(강·1568Hz), 1=그룹 첫 박
+   (중강·1245Hz), 0=그 외(약·1046Hz). accent(boolean)만 넘기는 옛 호출도
    그대로 동작한다(accent=true -> level 2). 가이드 재생과 단독 메트로놈이
-   이 함수를 공유한다. */
+   이 함수를 공유한다.
+   4단계: 3단계 값(1500/1200/1000Hz)을 지시 스펙(1568/1245/1046Hz,
+   라운지와 동일)으로 바꿨다. 파형(square)은 그대로 둔다. */
 function clickAt(when, accent, level){
   const ctx = ensureAudio();
   const lv = (typeof level === "number") ? level : (accent ? 2 : 0);
   const o = ctx.createOscillator(), g = ctx.createGain();
-  o.type="square"; o.frequency.value = lv===2?1500:(lv===1?1200:1000);
+  o.type="square"; o.frequency.value = lv===2?1568:(lv===1?1245:1046);
   g.gain.setValueAtTime(lv===2?0.20:(lv===1?0.15:0.11), when);
   g.gain.exponentialRampToValueAtTime(0.001, when+0.07);
   o.connect(g); g.connect(ctx.destination);
@@ -703,7 +1080,16 @@ function buildClickSchedule(tl, fromM, toM){
   for(let i = lo - 1; i < hi; i++){
     const m = ms[i];
     let offsets = [], levels = [];
-    if(m.unit === "dotted-quarter"){
+    // 4단계: 마디에 grouping이 있으면(혼합 묶음 마디, 또는 5/8·7/8 기본
+    // 묶음 마디) 8분음표 단위로 그룹 첫 박을 계산한다. 12/8 혼합 묶음도
+    // 여기서 처리한다. 점4분음표 박이면 8분음표 = (60/bpm)/3초,
+    // 4분음표 박이면 8분음표 = (60/bpm)/2초이다. 첫 그룹은 강(2),
+    // 나머지 그룹 첫 박은 중강(1)이다.
+    if(Array.isArray(m.grouping) && m.grouping.length){
+      const eighth = m.unit === "dotted-quarter" ? (60 / m.bpm) / 3 : (60 / m.bpm) / 2;
+      let pos = 0;
+      m.grouping.forEach((sz, gi)=>{ offsets.push(pos); levels.push(gi === 0 ? 2 : 1); pos += sz * eighth; });
+    } else if(m.unit === "dotted-quarter"){
       const step = 60 / m.bpm; // 점4분음표 1박
       const n = Math.round((m.beats * (4 / m.beat_type)) / 1.5);
       for(let k = 0; k < n; k++){ offsets.push(k * step); levels.push(k === 0 ? 2 : 1); }
@@ -810,7 +1196,18 @@ async function toggleMetro(){
   updateMetroLabel();
 }
 function countInFor(ms){
-  // 해당 마디의 박자만큼 예비박. 단순박자는 분자 개수, 복합박자는 점4분음표 박 개수.
+  // 해당 마디의 박자만큼 예비박. 4단계: 마디에 grouping이 있으면
+  // 그룹 첫 박마다 예비박을 친다(그룹마다 길이가 달라 클릭 간격이
+  // 일정하지 않다). offsets는 1.0x 기준 초, totalSec은 예비박 전체 길이.
+  // 없으면 예전 방식: 단순박자는 분자 개수, 복합박자는 점4분음표 박 개수.
+  if(Array.isArray(ms.grouping) && ms.grouping.length){
+    const eighth = ms.unit === "dotted-quarter" ? (60 / ms.bpm) / 3 : (60 / ms.bpm) / 2;
+    const offsets = [];
+    let pos = 0;
+    ms.grouping.forEach(function(sz){ offsets.push(pos); pos += sz * eighth; });
+    return {beats: ms.grouping.length, clickSec: eighth,
+            offsets: offsets, totalSec: pos};
+  }
   let beats, clickQ;
   if(ms.unit==="dotted-quarter"){ beats = Math.round((ms.beats*(4/ms.beat_type))/1.5); clickQ = 1.5; }
   else { beats = ms.beats; clickQ = 4/ms.beat_type; }
@@ -845,8 +1242,11 @@ async function playSegment(opts){
   const segStart = ms[fromM-1].start;
   const segEnd = toM < tl.measures ? ms[toM].start : tl.total_sec;
   const ci = countInFor(ms[fromM-1]);
-  const countInSec = ci.beats*ci.clickSec/speed;
+  const countInSec = (ci.totalSec || ci.beats*ci.clickSec)/speed;
   const ctx = ensureAudio();
+  // 4단계: 피아노 샘플을 미리 로딩한다. 로딩이 끝나면 이 재생부터
+  // 샘플로 연주하고, 실패하면 합성 톤 폴백으로 연주한다.
+  try{ await loadPianoSamples(); }catch(e){}
   const t0 = ctx.currentTime + 0.15;
   const pieceStart = t0 + countInSec;
   player.playing = true; player.speed = speed; player.mode = mode;
@@ -858,8 +1258,15 @@ async function playSegment(opts){
   $("playBtn").textContent = "■ 정지";
   requestWakeLock();
   updateLoopStatus();
-  // 예비박 클릭 (강-약-약...)
-  for(let i=0;i<ci.beats;i++) player.nodes.push(clickAt(t0 + i*ci.clickSec/speed, i===0));
+  // 예비박 클릭 (강-약-약...). grouping이 있으면 그룹 첫 박마다 친다
+  // (첫 박 강, 나머지 그룹 첫 박 중강).
+  if(ci.offsets){
+    ci.offsets.forEach(function(off, i){
+      player.nodes.push(clickAt(t0 + off/speed, false, i === 0 ? 2 : 1));
+    });
+  } else {
+    for(let i=0;i<ci.beats;i++) player.nodes.push(clickAt(t0 + i*ci.clickSec/speed, i===0));
+  }
   // 본곡: 음표 + 메트로놈 클릭 (음높이는 선택된 조율 A4 기준으로 비례 이동)
   const ratio = tuneRatio();
   const playNotes = mode!=="metro", playClicks = mode!=="piano";
@@ -867,7 +1274,7 @@ async function playSegment(opts){
     tl.notes.forEach(n=>{
       if(n.start < segStart || n.start >= segEnd) return;
       const when = pieceStart + (n.start-segStart)/speed;
-      player.nodes.push(pianoNoteAt(n.freq*ratio, when, n.dur/speed));
+      player.nodes.push(pianoNoteAt(n.freq*ratio, when, n.dur/speed, n.midi));
     });
   }
   if(playClicks){
@@ -941,6 +1348,8 @@ function boxStyle(el, b, padPct){
 function highlightMeasure(m){
   const hi = $("measureHi");
   const boxes = measureBoxes();
+  // 마디 표시를 꺼 두엇거나 실전 테스트 중이면 항상 숨긴다
+  if(!measureMarkOn || liveTest.on){ hi.hidden = true; return; }
   if(!m || !boxes[m-1]){ hi.hidden = true; return; }
   boxStyle(hi, boxes[m-1], 0.004);
   hi.hidden = false;
@@ -1390,6 +1799,7 @@ function renderWeekChart(){
 /* ---- 다음/이전 곡 (단축키용) ---- */
 function stepSong(d){
   if(!current) return;
+  if(liveTest.on) return;   // 실전 테스트 중에는 곡을 넘기지 않는다
   if(!$("mockNav").hidden){
     if(d < 0) $("mockPrev").click(); else $("mockNext").click();
     return;
@@ -1428,7 +1838,7 @@ $("mockSummaryClose").onclick = ()=>{
   try{ history.replaceState(null, "", location.pathname + location.search); }catch(e){}
 };
 $("mockSummaryRetry").onclick = ()=>{ $("mockSummary").hidden = true; startMock(); };
-$("closeViewer").onclick = ()=>{ stopMetro(); stopDrone(); stopStrings(); stopPlayer(); stopMic(); hideReadTimer(); setFocus(false); $("viewer").hidden = true; try{ history.replaceState(null, "", location.pathname + location.search); }catch(e){} };
+$("closeViewer").onclick = ()=>{ endLiveTest(true); $("liveResult").hidden = true; stopMetro(); stopDrone(); stopStrings(); stopPlayer(); stopMic(); hideReadTimer(); setFocus(false); $("viewer").hidden = true; try{ history.replaceState(null, "", location.pathname + location.search); }catch(e){} };
 $("playBtn").onclick = async ()=>{
   if(player.playing){ stopPlayer(); return; }
   const a = parseInt($("loopA").value)||1, b = parseInt($("loopB").value)||0;
@@ -1441,11 +1851,45 @@ $("playBtn").onclick = async ()=>{
 $("firstNoteBtn").onclick = async ()=>{
   if(!current) return;
   const tl = await loadTimeline(current.no);
-  const n = tl.notes[0];
-  if(n){ const ctx = ensureAudio(); pianoNoteAt(n.freq*tuneRatio(), ctx.currentTime+0.05, 1.2); $("nowPlaying").textContent = "첫 음: "+n.m+"마디 (MIDI "+n.midi+") 미리 듣는 중 · "+tuneName(); }
+  // 첫 음 미리 듣기: 장식음이 앞에 있어도 본음표(첫 소리)를 들려준다
+  const n = tl.notes.find(x=>!x.grace) || tl.notes[0];
+  if(n){ const ctx = ensureAudio(); try{ await loadPianoSamples(); }catch(e){} pianoNoteAt(n.freq*tuneRatio(), ctx.currentTime+0.05, 1.2, n.midi); $("nowPlaying").textContent = "첫 음: "+n.m+"마디 (MIDI "+n.midi+") 미리 듣는 중 · "+tuneName(); }
 };
 $("readBtn").onclick = ()=>startReadTimer(30);
 $("readSkip").onclick = hideReadTimer;
+/* 실전 테스트 */
+$("liveTestBtn").onclick = ()=>startLiveTest();
+$("liveTestInSong").onclick = ()=>{ if(current) startLiveTest(current.no); };
+$("liveDoneBtn").onclick = ()=>endLiveTest(false);
+$("liveCancelBtn").onclick = ()=>endLiveTest(true);
+$("liveRetryBtn").onclick = ()=>{ $("liveResult").hidden = true; startLiveTest(current ? current.no : undefined); };
+$("liveCloseBtn").onclick = ()=>{ $("liveResult").hidden = true; };
+/* 마디 표시 켬/끔 (localStorage hspro-marks) */
+$("measureMarkChk").addEventListener("change", ()=>{
+  measureMarkOn = $("measureMarkChk").checked;
+  try{ localStorage.setItem("hspro-marks", measureMarkOn ? "on" : "off"); }catch(e){}
+  if(!measureMarkOn) clearMeasureHighlight();
+});
+/* 모바일 좌우 스와이프로 곡 넘기기 — 확대 패닝(줌>1)·실전 테스트 중에는 막는다 */
+(function initSwipe(){
+  const stage = $("scoreStage");
+  let sx = 0, sy = 0, st = 0, tracking = false;
+  stage.addEventListener("touchstart", function(e){
+    if(e.touches.length !== 1){ tracking = false; return; }
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY; st = Date.now(); tracking = true;
+  }, {passive: true});
+  stage.addEventListener("touchend", function(e){
+    if(!tracking) return;
+    tracking = false;
+    if(liveTest.on || zoomLevel > 1 || !current) return;
+    const t = e.changedTouches && e.changedTouches[0];
+    if(!t) return;
+    const dx = t.clientX - sx, dy = t.clientY - sy, dt = Date.now() - st;
+    if(dt > 900) return;                                          // 천천히 끄는 건 스크롤
+    if(Math.abs(dx) < 56 || Math.abs(dx) < Math.abs(dy) * 1.6) return;  // 가로로 충분히
+    stepSong(dx < 0 ? 1 : -1);
+  }, {passive: true});
+})();
 $("a4Sel").onchange = e=>{
   const v = parseInt(e.target.value,10);
   if(!(v>=A4_MIN && v<=A4_MAX)) return;
@@ -1609,6 +2053,11 @@ function afterPiecesLoaded(){
       navigator.serviceWorker.register("sw.js").catch(function(){});
     }catch(e){}
   }
+  // 마디 표시 설정 복원 (hspro-marks)
+  try{
+    measureMarkOn = localStorage.getItem("hspro-marks") !== "off";
+    $("measureMarkChk").checked = measureMarkOn;
+  }catch(e){}
   // 속도 복원 (hspro-speed)
   try{
     const sv = parseFloat(localStorage.getItem("hspro-speed") || "");
