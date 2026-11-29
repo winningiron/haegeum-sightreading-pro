@@ -22,7 +22,7 @@ STEP = {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}
 # 단, 이 12곡의 실제 빔 묶음은 7/8이 3+2+2가 지배적이므로
 # scores/pieces.json의 곡별 grouping이 있으면 그 값을 쓴다
 # (build_scores.py PIECES에서 빔 실측으로 채움). pieces.json이 없으면 기본값.
-GROUPING_DEFAULT = {"5/8": [3, 2], "7/8": [2, 2, 3]}
+GROUPING_DEFAULT = {"5/8": [3, 2], "7/8": [3, 2, 2], "12/8": [3, 3, 3, 3]}
 
 
 def load_piece_groupings(scores_dir):
